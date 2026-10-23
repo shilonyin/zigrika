@@ -656,6 +656,7 @@ pub fn afterSceneJoin(
         "assets/scripts/join_scene_patches/global_spawn.js",
         "assets/scripts/join_scene_patches/red_dot_remover.js",
         "assets/scripts/join_scene_patches/chat_limit.js",
+        "assets/scripts/join_scene_patches/lily_is_cute.js",
     };
 
     for (patch_files) |path| {

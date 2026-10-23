@@ -5814,6 +5814,33 @@ pub const RoleSkillQuickLevelUpResponse = struct {
     ErrorCode: ?ErrorCode = null,
     RoleInfo: ?RoleInfo = null,
 };
+pub const TeamRecommendRoleInfo = struct {
+    pub const default: @This() = .{};
+    RoleId: i32 = 0,
+    SkillBranchId: i32 = 0,
+};
+pub const TeamRecommendTeammate = struct {
+    pub const default: @This() = .{};
+    Main: ?TeamRecommendRoleInfo = null,
+    Spares: std.ArrayList(TeamRecommendRoleInfo) = .empty,
+};
+pub const TeamRecommendInfo = struct {
+    pub const default: @This() = .{};
+    SkillBranchId: i32 = 0,
+    Teammates: std.ArrayList(TeamRecommendTeammate) = .empty,
+};
+pub const TeamRecommendRole = struct {
+    pub const default: @This() = .{};
+    RoleId: i32 = 0,
+    Teams: std.ArrayList(TeamRecommendInfo) = .empty,
+};
+pub const TeamRecommendRequest = struct {
+    pub const default: @This() = .{};
+};
+pub const TeamRecommendResponse = struct {
+    pub const default: @This() = .{};
+    TeamRecommendList: std.ArrayList(TeamRecommendRole) = .empty,
+};
 pub const SecGetReportData2FlowRequest = struct {
     pub const default: @This() = .{};
     ReportData: []const u8 = "",
@@ -12016,6 +12043,27 @@ pub const FoundationCoreInfo = struct {
     ElementalType: []const u8 = "",
     Priority: i32 = 0,
     EntityId: i32 = 0,
+};
+pub const ClientEntityInfoPb = struct {
+    pub const default: @This() = .{};
+    DOLLARFy: ?union(enum) {
+        IncId: i64,
+    } = null,
+    WFy: ?union(enum) {
+        ServerRealExist: bool,
+    } = null,
+    EntityConfigId: i32 = 0,
+    IsClientEntityConfig: bool = false,
+};
+pub const ApplySceneClientEntityIncIdRequest = struct {
+    pub const default: @This() = .{};
+    EntityConfigId: std.ArrayList(i32) = .empty,
+};
+pub const ApplySceneClientEntityIncIdResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: i32 = 0,
+    InstId: i32 = 0,
+    ClientEntityInfo: std.ArrayList(ClientEntityInfoPb) = .empty,
 };
 pub const SquadPropComponentPb = struct {
     pub const default: @This() = .{};

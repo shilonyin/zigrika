@@ -547,6 +547,29 @@ pub const RoleSkillQuickLevelUpResponse = struct {
     pub const ErrorCode_field_number: u32 = 10;
     pub const RoleInfo_field_number: u32 = 7;
 };
+pub const TeamRecommendRoleInfo = struct {
+    pub const RoleId_field_number: u32 = 1;
+    pub const SkillBranchId_field_number: u32 = 2;
+};
+pub const TeamRecommendTeammate = struct {
+    pub const Main_field_number: u32 = 1;
+    pub const Spares_field_number: u32 = 2;
+};
+pub const TeamRecommendInfo = struct {
+    pub const SkillBranchId_field_number: u32 = 1;
+    pub const Teammates_field_number: u32 = 2;
+};
+pub const TeamRecommendRole = struct {
+    pub const RoleId_field_number: u32 = 1;
+    pub const Teams_field_number: u32 = 2;
+};
+pub const TeamRecommendRequest = struct {
+    pub const msg_id: u16 = 19191;
+};
+pub const TeamRecommendResponse = struct {
+    pub const msg_id: u16 = 16900;
+    pub const TeamRecommendList_field_number: u32 = 8;
+};
 pub const SecGetReportData2FlowRequest = struct {
     pub const msg_id: u16 = 23542;
     pub const ReportData_field_number: u32 = 7;
@@ -5119,6 +5142,26 @@ pub const FoundationCoreInfo = struct {
     pub const ElementalType_field_number: u32 = 4;
     pub const Priority_field_number: u32 = 5;
     pub const EntityId_field_number: u32 = 6;
+};
+pub const ClientEntityInfoPb = struct {
+    DOLLARFy: ?union(enum) {
+    } = null,
+    WFy: ?union(enum) {
+    } = null,
+    pub const IncId_field_number: u32 = 2;
+    pub const ServerRealExist_field_number: u32 = 3;
+    pub const EntityConfigId_field_number: u32 = 1;
+    pub const IsClientEntityConfig_field_number: u32 = 4;
+};
+pub const ApplySceneClientEntityIncIdRequest = struct {
+    pub const msg_id: u16 = 24599;
+    pub const EntityConfigId_field_number: u32 = 8;
+};
+pub const ApplySceneClientEntityIncIdResponse = struct {
+    pub const msg_id: u16 = 20448;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const InstId_field_number: u32 = 15;
+    pub const ClientEntityInfo_field_number: u32 = 13;
 };
 pub const SquadPropComponentPb = struct {
     pub const Attributes_field_number: u32 = 1;
