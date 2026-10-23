@@ -1,5 +1,5 @@
 # Zigrika
-Server Emulator for Wuthering Waves targeting 3.7 BETA (3.6 LIVE on `lts`).
+Server Emulator for Wuthering Waves targeting 3.8 BETA (3.7 LIVE on `lts`).
 ![title](assets/img/screenshot.png)
 
 # Features
@@ -7,7 +7,6 @@ Server Emulator for Wuthering Waves targeting 3.7 BETA (3.6 LIVE on `lts`).
 - Working Characters
 
 More features are actively being worked on, so stay tuned!
-NOTE: If the game is crashing immediately upon opening while PS is open, try editing `state/cfg/index/aiHbMg6p7W25f2s5lN3w02kAehuaavii/Windows/VideoConfig.json` to have a 12BC418C58914A0769498784F5BB58EC533E9309 in IndexSha1. Report this to a maintainer on the Discord if this occurs, send Client.log in DMs too.
 
 # Getting Started
 ## Requirements
@@ -21,6 +20,8 @@ NOTE: If the game is crashing immediately upon opening while PS is open, try edi
 2. Go to `assets` in `zigrika` and delete the old BinData folder if there is one.
 3. Put the zip in `assets` and unzip it, it should create a BinData folder.
 4. Delete the zip.
+
+It should be "zigrika/assets/BinData" if done correctly.
 ### Building from source
 Make sure Git is installed before running the commands below.
 
@@ -40,6 +41,8 @@ cd zigrika
 
 ### Logging in
 Depending on the version the private server currently targets, you may need to get the client from a third-party (if it's a BETA) OR get the client from Kuro's official launcher (or steam) (if it's LIVE).
+
+NOTE: If the game shows the error "failed to get patch list" upon opening the game while the server is open, try editing `state/cfg/index/aiHbMg6p7W25f2s5lN3w02kAehuaavii/Windows/VideoConfig.json` to have `12BC418C58914A0769498784F5BB58EC533E9309` in IndexSha1. Report this to PeeBee inside the Discord if this occurs.
 
 Next, you have to apply the necessary [client patch](https://git.xeondev.com/WavyRooms/helios). Follow the instructions from the patch's README.
 

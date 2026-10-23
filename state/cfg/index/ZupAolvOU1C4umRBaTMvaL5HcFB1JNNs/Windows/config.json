@@ -1,0 +1,57 @@
+{
+  "PackageVersion": "3.8.0",
+  "ChangeList": "9162983",
+  "CompatibleChangeLists": [],
+  "ResVersions": {
+    "launcher": {
+      "Name": "launcher",
+      "Version": "3.8.1",
+      "IndexSha1": {
+        "3.8.1": "ACF8E9A18E19BB054E2CE162B7389F2B9ABF3528"
+      }
+    },
+    "resource": {
+      "Name": "resource",
+      "Version": "3.8.1",
+      "IndexSha1": {
+        "3.8.1": "D090357E08E8EF227C65E69DBF28D7A21111A046"
+      }
+    },
+    "en": {
+      "Name": "en",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "5A9FDDAB4A56E4C6756DE8A05743361708537D48"
+      }
+    },
+    "ja": {
+      "Name": "ja",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "210F56AA5063F2C1D1A18B63D3A2D82D794AEA9C"
+      }
+    },
+    "ko": {
+      "Name": "ko",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "D9F3848A55C7BF3B4D208C779C0B6544C9D9B67E"
+      }
+    },
+    "zh": {
+      "Name": "zh",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "1E66F9983AB671828D370B3B3DF32ECB3C39BAD7"
+      }
+    },
+    "ManifestAggregated": {
+      "Name": "ManifestAggregated",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "A1E5E3E9B874021543AA6C63ADC9F01C50EAB6D9"
+      }
+    }
+  },
+  "UpdateTime": 1792676778
+}

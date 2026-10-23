@@ -208,7 +208,7 @@ pub fn ensureMotorcycleCompanionEntity(
             .player_id = player_id,
             .summon_cfg_id = summon_cfg.Id,
             .summon_skill_id = 0,
-            .summon_type = .ESummonTypeConcomitantMotorcycle,
+            .summon_type = .ConcomitantMotorcycle,
             .summoner_id = motorcycle_entity.net_id,
         },
         Entity.FollowShooterComponent{
