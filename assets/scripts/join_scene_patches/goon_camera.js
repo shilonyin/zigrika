@@ -180,10 +180,10 @@ setTimeout(() => {
     var e,
       t = this.SpecialSkillComponent.Entity;
     ((this.Hte = t.GetComponent(3)),
-      (this.cBe = t.GetComponent(44)),
+      (this.cBe = t.GetComponent(45)),
       this.Hte?.IsRoleAndCtrlByMe &&
-        ((this.Nce = t.GetComponent(70)),
-        (e = t.GetComponent(225)),
+        ((this.Nce = t.GetComponent(71)),
+        (e = t.GetComponent(227)),
         (this.SMd = e?.ListenForTagAddOrRemove(1519720150, this.IMd)),
         EventSystem_1.EventSystem.Add(
           EventDefine_1.EEventName.OnChangeRole,
@@ -237,7 +237,7 @@ setTimeout(() => {
     const entity = teamItem.Kpo?.Entity;
     if (!entity?.Valid) continue;
 
-    const specialSkillComp = entity.GetComponent(292);
+    const specialSkillComp = entity.GetComponent(294);
     if (!specialSkillComp) continue;
 
     const specialSkill = specialSkillComp.SpecialSkill;
@@ -770,7 +770,7 @@ setTimeout(() => {
       ModelManager_1.ModelManager.SceneTeamModel.GetCurrentEntity?.Entity;
     if (!entity?.Valid) return;
 
-    const weapon_comp = entity.GetComponent(89);
+    const weapon_comp = entity.GetComponent(90);
     if (!weapon_comp) return;
 
     for (const w of weapon_comp.QKr.CharacterWeapons) {
@@ -2035,7 +2035,7 @@ setTimeout(() => {
           if (this.GetRoleMainAnimInstanceType() !== 0) {
             break;
           }
-          r.GetComponent(195).MainAnimInstance.设置头部转向状态(1);
+          r.GetComponent(196).MainAnimInstance.设置头部转向状态(1);
           break;
         }
 

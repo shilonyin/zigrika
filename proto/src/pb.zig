@@ -2628,7 +2628,6 @@ pub const ErrorCode = enum(i32) {
     SurvivorsTaskEmpty = 1100502,
     SurvivorsAllLock = 1100503,
     RogueResNoGlobalConf = 1100504,
-    RogueResLimitedRoles = 1100505,
     SurvivorsNeedPassNormalMode = 1100506,
     SurvivorsOptionIsSelect = 1100507,
     SurvivorsTalentTreeConditionNotMet = 1100508,
@@ -2757,6 +2756,34 @@ pub const ErrorCode = enum(i32) {
     ErrorShortMessageChatThemeNoConf = 1100631,
     ErrorShortMessageChatCharmNoData = 1100632,
     ErrorShortMessageChatCharmNoConf = 1100633,
+    RogueResLimitedRoles = 1100505,
+    RoleTowerNoActivityData = 1100634,
+    RoleTowerNoActivityConf = 1100635,
+    RoleTowerTaskLengthMax = 1100636,
+    RoleTowerTaskNoConf = 1100637,
+    RoleTowerTaskNoFinish = 1100638,
+    RoleTowerTaskIsAward = 1100639,
+    RoleTowerTaskRepeat = 1100640,
+    RoleTowerTaskZero = 1100641,
+    RoleTowerNotInLimitTime = 1100642,
+    RoleTowerContextEmpty = 1100643,
+    RoleTowerMultiModeNotSupported = 1100644,
+    RoleTowerLevelConfigNotExist = 1100645,
+    RoleTowerLevelNotOpen = 1100646,
+    RoleTowerNoLevelData = 1100647,
+    RoleTowerNoRecord = 1100648,
+    RoleTowerRecordLevelNotMatch = 1100649,
+    RoleTowerRoleCountInvalid = 1100650,
+    RoleTowerRoleNotMatch = 1100651,
+    RoleTowerRoleRepeat = 1100652,
+    RoleTowerRoleEnergyNotEnough = 1100653,
+    RoleTowerStageConfigNotExist = 1100654,
+    RoleTowerTokenConfigNotExist = 1100655,
+    RoleTowerTokenActivityNotMatch = 1100656,
+    RoleTowerConsumeItemNotInProgress = 1100666,
+    RoleTowerConsumeItemNotUsable = 1100667,
+    RoleTowerConsumeItemNotEnough = 1100668,
+    RoleTowerRankRequestInCd = 1100669,
     ErrChatNotFriendNorOnline = 1200000,
     ErrChatContentFilterFailed = 1200001,
     ErrChatLockState = 1200002,
@@ -3595,6 +3622,12 @@ pub const ErrorCode = enum(i32) {
     IsMatchingItemUse = 1900420,
     InTeleportSelfPortrait = 1900421,
     IsMatchingSelfPortrait = 1900422,
+    ErrRecallItemUseFail = 1900460,
+    ErrRecallItemUseTypeNotSupport = 1900461,
+    ErrRecallItemTypeNotSupport = 1900462,
+    ErrRecallItemCountInvalid = 1900463,
+    ErrRecallItemCanNotUse = 1900464,
+    ErrWaitingOtherJoinSelfPortrait = 1900467,
     ErrDoCommonRewardConfigError = 2000000,
     InstPlayNotSettle = 2000001,
     InstPlayNotFinishExecute = 2000002,
@@ -4314,6 +4347,9 @@ pub const ErrorCode = enum(i32) {
     DangoBrawlSpeItemLimit = 2500385,
     DangoBrawlCostOverLimit = 2500386,
     DangoBrawlBenchFull = 2500387,
+    CreateCharacterNoContext = 2500388,
+    CreateCharacterStateErr = 2500389,
+    CreateCharacterFlagErr = 2500390,
     ErrAlertAreaId = 2600000,
     ErrAlertAreaEnable = 2600001,
     ErrAlertAreaDisable = 2600002,
@@ -5056,6 +5092,7 @@ pub const ErrorCode = enum(i32) {
     MaterialReplaceTargetMismatch = 3000228,
     MaterialReplaceNoExchangeParamConfig = 3000229,
     ErrMotorParkourNotFound = 3000230,
+    ErrTetrisLevelDropIdNotExist = 3000231,
     PhotoFightLevelNotFound = 3100000,
     PhotoFightActivityNotOpen = 3100001,
     PhotoFightSceneComponentInfoLost = 3100002,
@@ -5348,6 +5385,48 @@ pub const ErrorCode = enum(i32) {
     NewBieCourseV2CfgNotFound = 3100283,
     NewBieCourseV2LevelNotEnough = 3100284,
     NewBieCourseV2RewardAlreadyTaken = 3100285,
+    SolarSchoolInputInvalid = 3100324,
+    SolarSchoolTaskCfgNotFound = 3100325,
+    SolarSchoolTaskCannotReward = 3100326,
+    SolarSchoolActivityDataNotExist = 3100327,
+    SolarSchoolNotInLimitTime = 3100328,
+    SolarSchoolActivityTypeNotMatch = 3100329,
+    SolarSchoolActivityEnd = 3100330,
+    SolarSchoolActivityCfgNotFound = 3100331,
+    SolarSchoolGalleryCfgNotFound = 3100332,
+    SolarSchoolGalleryLock = 3100333,
+    SolarSchoolGalleryCannotReward = 3100334,
+    SolarSchoolSaveInvalid = 3100335,
+    SolarSchoolSaveReasonInvalid = 3100336,
+    SolarSchoolSaveSlotInvalid = 3100337,
+    SolarSchoolSaveSlotNotFound = 3100338,
+    SolarSchoolSaveDataCorrupted = 3100339,
+    SolarSchoolInProgressNotInitialized = 3100340,
+    SolarSchoolBatchSyncCountInvalid = 3100341,
+    SolarSchoolSyncTypeInvalid = 3100342,
+    SolarSchoolSyncPayloadMismatch = 3100343,
+    SolarSchoolGameCfgNotFound = 3100344,
+    SolarSchoolDuplicateInput = 3100345,
+    SolarSchoolNotUnlocked = 3100346,
+    SolarSchoolAlreadyUnlocked = 3100347,
+    SolarSchoolAlreadyCompleted = 3100348,
+    SolarSchoolNpcFavorLevelNotIncreased = 3100349,
+    SolarSchoolValueOutOfRange = 3100350,
+    SolarSchoolItemInsufficient = 3100351,
+    SolarSchoolItemStackLimitExceeded = 3100352,
+    SolarSchoolShopGoodsInvalid = 3100353,
+    SolarSchoolShopBuyLimitExceeded = 3100354,
+    SolarSchoolEndingCfgNotFound = 3100355,
+    SolarSchoolActivityIdNotMatch = 3100356,
+    SolarSchoolLimitAccNotEnough = 3100358,
+    SolarSchoolLimitAccAlreadyRewarded = 3100359,
+    SolarSchoolQuestNotSavable = 3100371,
+    SolarSchoolRewardedBitInvalid = 3100372,
+    SolarSchoolSaveVersionInvalid = 3100378,
+    SolarSchoolShopRecordInvalid = 3100379,
+    SolarSchoolSummaryInvalid = 3100380,
+    SolarSchoolInfluenceLevelInvalid = 3100386,
+    SolarSchoolGiftCountInvalid = 3100387,
     ErrNotGetFightInfoDtType = 3200000,
     ErrFightInfoDtType = 3200001,
     ErrSetFightInfoDtType = 3200002,
@@ -6239,6 +6318,7 @@ pub const GameCtxType = enum(i32) {
     TargetGearActionByHitType = 3701,
     LoopTeleportVolume = 3702,
     LongPressInteract = 3703,
+    LevelPlayActiveConditionCtx = 3801,
 };
 pub const GameCtxPb = struct {
     pub const default: @This() = .{};
@@ -7134,7 +7214,9 @@ pub const ActivityType = enum(i32) {
     QingXiaoPlayThePiano = 114,
     PurePreviewActivity = 115,
     MatchThreeActivity = 116,
+    SolarSchool = 117,
     GiantSystemActivity = 118,
+    RoleTower = 120,
     PureUiactivity = 200,
 };
 pub const ParkourActivityChallenge = struct {
@@ -7385,6 +7467,8 @@ pub const ActivityData = struct {
         QingXiaoActivityInfo: ?QingXiaoActivityInfo,
         MatchThreeActivityInfo: ?MatchThreeActivityInfo,
         GiantActivityInfo: ?GiantActivityInfo,
+        SolarSchoolActivityPb: ?SolarSchoolActivityPb,
+        RoleTowerActivityData: ?RoleTowerActivityData,
     } = null,
     Id: i32 = 0,
     Type: ?ActivityType = null,
@@ -9415,6 +9499,156 @@ pub const MatchThreeLevelInfo = struct {
     UnlockTime: i64 = 0,
     FirstPass: bool = false,
 };
+pub const SolarSchoolActivityPb = struct {
+    pub const default: @This() = .{};
+    TaskType: std.ArrayList(SolarSchoolTaskTypePb) = .empty,
+    Gallery: std.ArrayList(SolarSchoolGalleryPb) = .empty,
+    SavePreview: std.ArrayList(SolarSchoolSavePreviewPb) = .empty,
+    GalleryEntryUnlocked: bool = false,
+    LimitTaskProgressRewarded: bool = false,
+};
+pub const SolarSchoolSavePreviewPb = struct {
+    pub const default: @This() = .{};
+    SlotId: i32 = 0,
+    CycleCount: i32 = 0,
+    Attr: std.ArrayList(SolarSchoolAttrPb) = .empty,
+    GameDay: i32 = 0,
+    LastSaveTime: i64 = 0,
+};
+pub const SolarSchoolAttrPb = struct {
+    pub const default: @This() = .{};
+    AttrType: i32 = 0,
+    Value: i32 = 0,
+};
+pub const SolarSchoolTaskTypePb = struct {
+    pub const default: @This() = .{};
+    TaskType: i32 = 0,
+    Task: std.ArrayList(ConditionTask) = .empty,
+};
+pub const SolarSchoolGalleryPb = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    IsReward: bool = false,
+};
+pub const RoleTowerActivityData = struct {
+    pub const default: @This() = .{};
+    RankRewardSettleTime: i64 = 0,
+    ChallengeInfos: std.ArrayList(RoleTowerChallengeInfo) = .empty,
+    UnlockTokens: std.ArrayList(i32) = .empty,
+    ScoreTasks: std.ArrayList(i32) = .empty,
+    LimitTasks: std.ArrayList(ConditionTask) = .empty,
+    Score: i32 = 0,
+};
+pub const RoleTowerChallengeInfo = struct {
+    pub const default: @This() = .{};
+    RiskHarvestActivityInfo: ?union(enum) {
+        SaveBrief: ?RoleTowerChallengeSaveBrief,
+    } = null,
+    uNS: ?union(enum) {
+        BestRecord: ?RoleTowerBestRecord,
+    } = null,
+    ChallengeId: i32 = 0,
+    IsUnlock: bool = false,
+    UnlockTime: i64 = 0,
+    IsAllPassed: bool = false,
+    HasSave: bool = false,
+    StageInfos: std.ArrayList(RoleTowerStageInfo) = .empty,
+    RoleEnergyInfos: std.ArrayList(RoleTowerRoleEnergyInfo) = .empty,
+    InitialTokens: std.ArrayList(MapEntry(i32, i32)) = .empty,
+};
+pub const RoleTowerRoleEnergyInfo = struct {
+    pub const default: @This() = .{};
+    RoleIdOrTrialRoleId: i32 = 0,
+    TrialRoleId: i32 = 0,
+    CurEnergy: i32 = 0,
+    MaxEnergy: i32 = 0,
+    EnergyCost: i32 = 0,
+};
+pub const RoleTowerChallengeSaveBrief = struct {
+    pub const default: @This() = .{};
+    CurStageId: i32 = 0,
+    PassedFloorCount: i32 = 0,
+    RemainTimeMs: i64 = 0,
+    SaveTime: i64 = 0,
+    InitialTokens: std.ArrayList(MapEntry(i32, i32)) = .empty,
+    RoleList: std.ArrayList(i32) = .empty,
+    RoleEnergyInfos: ?RoleTowerRoleEnergyInfo = null,
+    PhantomAddAttrs: std.ArrayList(MapEntry(i32, i32)) = .empty,
+    PhantomAddAttrInfos: std.ArrayList(RoleTowerPhantomAddAttr) = .empty,
+    RoleTowerRoleEnergyInfos: std.ArrayList(RoleTowerRoleEnergyInfo) = .empty,
+};
+pub const RoleTowerPhantomAddAttr = struct {
+    pub const default: @This() = .{};
+    PhantomId: i32 = 0,
+    SlotIndex: i32 = 0,
+    Attrs: std.ArrayList(MapEntry(i32, i32)) = .empty,
+    RoleIdOrTrialRoleId: i32 = 0,
+};
+pub const RoleTowerStageInfo = struct {
+    pub const default: @This() = .{};
+    StageId: i32 = 0,
+    State: i32 = 0,
+    EnergyCost: i32 = 0,
+    PassRemainTimeMs: i64 = 0,
+    PassRoles: std.ArrayList(RoleTowerRoleBrief) = .empty,
+    FloorInfos: std.ArrayList(RoleTowerFloorInfo) = .empty,
+};
+pub const RoleTowerFloorInfo = struct {
+    pub const default: @This() = .{};
+    FloorId: i32 = 0,
+    FloorType: i32 = 0,
+    HasBranch: bool = false,
+    BranchInfos: std.ArrayList(RoleTowerFloorBranchInfo) = .empty,
+    PassRemainTimeMs: i64 = 0,
+    IsPassed: bool = false,
+};
+pub const RoleTowerFloorBranchInfo = struct {
+    pub const default: @This() = .{};
+    BranchIndex: i32 = 0,
+    MonsterPreviewIds: std.ArrayList(i32) = .empty,
+    TokenRewards: std.ArrayList(RoleTowerTokenCount) = .empty,
+};
+pub const RoleTowerRoleBrief = struct {
+    pub const default: @This() = .{};
+    RoleIdOrTrialRoleId: i32 = 0,
+    SkillBranchId: i32 = 0,
+};
+pub const RoleTowerTokenCount = struct {
+    pub const default: @This() = .{};
+    TokenId: i32 = 0,
+    Count: i32 = 0,
+};
+pub const RoleTowerBestRecord = struct {
+    pub const default: @This() = .{};
+    ChallengeId: i32 = 0,
+    MainRoleId: i32 = 0,
+    PassedFloorCount: i32 = 0,
+    RemainTimeMs: i64 = 0,
+    CostTimeMs: i64 = 0,
+    SettleTime: i64 = 0,
+    IsAllPassed: bool = false,
+    StageRecords: std.ArrayList(RoleTowerStageRecord) = .empty,
+    IsNewRecord: bool = false,
+};
+pub const RoleTowerStageRecord = struct {
+    pub const default: @This() = .{};
+    StageId: i32 = 0,
+    IsPassed: bool = false,
+    GainTimeMs: i64 = 0,
+    CostTimeMs: i64 = 0,
+    RemainTimeMs: i64 = 0,
+    Roles: std.ArrayList(RoleTowerRoleBrief) = .empty,
+    FloorRecords: std.ArrayList(RoleTowerFloorRecord) = .empty,
+};
+pub const RoleTowerFloorRecord = struct {
+    pub const default: @This() = .{};
+    FloorId: i32 = 0,
+    IsPassed: bool = false,
+    BranchIndex: i32 = 0,
+    RemainTimeMs: i64 = 0,
+    CostTimeMs: i64 = 0,
+    GainTimeMs: i64 = 0,
+};
 pub const DetectionType = enum(i32) {
     pub const default: @This() = @field(@This(), std.meta.fieldNames(@This())[0]);
     NormalMonster = 0,
@@ -9841,6 +10075,7 @@ pub const ClientBasicInfo = struct {
     DriverDate: []const u8 = "",
     ClientVersion: []const u8 = "",
     OSVersion: []const u8 = "",
+    QualityVersion: i32 = 0,
 };
 pub const PlayerBasicInfoGetRequest = struct {
     pub const default: @This() = .{};
@@ -10055,6 +10290,54 @@ pub const EClientStorageSystemIdType = enum(i32) {
     MotorSceneHadCheck = 57,
     RoleLangCustomFuncClicked = 58,
     ActivityRecommend2 = 59,
+    ActivityRecallSplashFirstShowTime = 60,
+    ActivityRecallWatchFirstShowTime = 61,
+    ActivityRegressSignLastDailyFirstShowTimeStamp = 62,
+    ActivityRegressShopRedDotCheckedInPeriod = 63,
+    ActivityRegressQuestionnaireRedDotCheckedInPeriod = 64,
+    ActivityRegressSecondQuestionnaireRedDotCheckedInPeriod = 65,
+    ActivityRegressDoubleDropReminderLastShowTime = 66,
+    ActivityRegressDoubleDropFirstRedDotCheckedInPeriod = 67,
+    ActivityRegressBpPayButtonRedDotCheckedInPeriod = 68,
+    ActivityRegressTrialRoleRedDotCheckedInPeriod = 69,
+    ActivityRegressDoubleDropRedDotCheckedInPeriod = 70,
+    ActivityRegressRecommendRedDotCheckedInPeriod = 71,
+    ActivityRegressAdventureRedDotCheckedInPeriod = 72,
+    ShowPersonalTip = 73,
+    FragmentMemoryOpened = 74,
+    PlayerTitleUnlockRedDot = 76,
+    RogueResDungeonNewest = 77,
+    RogueResSkillTreeOpen = 78,
+    RogueResEndingOpen = 79,
+    RogueResTaskOpen = 80,
+    RogueResTrialOpen = 81,
+    RogueResNewRoleFlag = 82,
+    RogueResDungeonSelected = 83,
+    PhantomArenaEntranceShopRefresh = 84,
+    PhantomArenaEntranceGymCheck = 85,
+    PhantomArenaRepeatLastIndex = 86,
+    PhantomArenaEntranceGymRedDotCheck = 87,
+    TrapDefenseLevelReachOpenTime = 88,
+    TrapDefenseRougeModeOpen = 89,
+    TrapDefenseRougeModeOpenSub = 90,
+    TrialRoleGroupUnlock = 91,
+    PhantomArenaChallengeUnlockRedDotCheck = 92,
+    PhantomArenaMapUnlockRedDotCheck = 93,
+    TrapDefenseBdBuffUnlock = 94,
+    TrapDefenseBuildingClicked = 95,
+    TrapDefenseAuxiliaryClicked = 96,
+    DangoMonopolyNewTask = 97,
+    AbyssDangoRoleNew = 98,
+    AbyssDangoFormationNew = 99,
+    AbyssDangoLevelCheck = 100,
+    AbyssDangoEnterNew = 101,
+    InfrRecordObservatoryLevel = 102,
+    InfrRoadMarkUnlockRecord = 103,
+    InfrObservatoryLevelUpSeq = 104,
+    WeatherCentralClicked = 105,
+    RogueResShopRefresh = 106,
+    RogueResShopNewGoods = 107,
+    PhoneMsgLastOpenBigPanelTime = 108,
 };
 pub const PlayerXboxBlockListRequest = struct {
     pub const default: @This() = .{};
@@ -10470,7 +10753,6 @@ pub const EntityPb = struct {
     SoarWingSkinId: i32 = 0,
     ParaglidingSkinId: i32 = 0,
     IsSnapLocation: bool = false,
-    ClientHiddenFlag: bool = false,
 };
 pub const EntityComponentPb = struct {
     pub const default: @This() = .{};
@@ -10568,12 +10850,17 @@ pub const EntityComponentPb = struct {
         DollGrabShowcaseComponentPb: ?DollGrabShowcaseComponentPb,
         GpuEntityComponentPb: ?GpuEntityComponentPb,
         RoverRoguePortalComponentPb: ?RoverRoguePortalComponentPb,
-        DarkTideComponentPb: ?DarkTideComponentPb,
         ElementalHolderComponentPb: ?ElementalHolderComponentPb,
+        SkillAvatarComponentPb: ?SkillAvatarComponentPb,
         EntityFoundationComponentPb: ?EntityFoundationComponentPb,
         SquadPropComponentPb: ?SquadPropComponentPb,
         ConnectorComponentPb: ?ConnectorComponentPb,
     } = null,
+};
+pub const SkillAvatarComponentPb = struct {
+    pub const default: @This() = .{};
+    AvatarIds: std.ArrayList(i32) = .empty,
+    AvatarEntityIds: std.ArrayList(i64) = .empty,
 };
 pub const RoverRoguePortalComponentPb = struct {
     pub const default: @This() = .{};
@@ -11711,12 +11998,6 @@ pub const FurnitureComponentPb = struct {
 pub const PinballKSCRolePbData = struct {
     pub const default: @This() = .{};
 };
-pub const DarkTideComponentPb = struct {
-    pub const default: @This() = .{};
-    DarkTideDropEntityComponentPb: ?DarkTideDropEntityComponentPb = null,
-    DarkTideItemMarkPb: ?DarkTideItemMarkPb = null,
-    SelectVisionIndex: i32 = 0,
-};
 pub const ElementalHolderComponentPb = struct {
     pub const default: @This() = .{};
     Enable: bool = false,
@@ -12289,12 +12570,13 @@ pub const JigsawBaseComponentPb = struct {
 };
 pub const ESummonType = enum(i32) {
     pub const default: @This() = @field(@This(), std.meta.fieldNames(@This())[0]);
-    ESummonTypeDefault = 0,
-    ESummonTypeConcomitantVision = 1,
-    ESummonTypeConcomitantCustom = 2,
-    ESummonTypeConcomitantPhantomRole = 3,
-    ESummonTypeConcomitantWeakVision = 4,
-    ESummonTypeConcomitantMotorcycle = 5,
+    Default = 0,
+    ConcomitantVision = 1,
+    ConcomitantCustom = 2,
+    ConcomitantPhantomRole = 3,
+    ConcomitantWeakVision = 4,
+    ConcomitantMotorcycle = 5,
+    ConcomitantSkillAvatar = 6,
 };
 pub const SummonerComponentPb = struct {
     pub const default: @This() = .{};
@@ -12303,6 +12585,7 @@ pub const SummonerComponentPb = struct {
     SummonSkillId: i32 = 0,
     PlayerId: i32 = 0,
     Type: ?ESummonType = null,
+    AvatarCfgId: i32 = 0,
 };
 pub const SummonsComponentPb = struct {
     pub const default: @This() = .{};
@@ -12533,79 +12816,6 @@ pub const MotorDiyPb = struct {
     MotorOutlookPreset: ?MotorOutlookPlayerPresetPb = null,
     LatestMotorSkinSuit: std.ArrayList(MotorDiyEquippedPb) = .empty,
     SceneInUse: i32 = 0,
-};
-pub const SwitchDarkTideWeaponPush = struct {
-    pub const default: @This() = .{};
-    NewSlotIndex: i32 = 0,
-};
-pub const SwitchDarkTideWeaponSlotNotify = struct {
-    pub const default: @This() = .{};
-    PlayerId: i32 = 0,
-    CurrentWeaponSlotIndex: i32 = 0,
-};
-pub const DarkTideDropEntityComponentPb = struct {
-    pub const default: @This() = .{};
-    uyv: ?union(enum) {
-        Weapon: ?DarkTideDropWeaponEntityCtx,
-        Item: ?DarkTideDropItemEntityCtx,
-    } = null,
-    ConfigId: i32 = 0,
-};
-pub const DarkTideDropItemEntityCtx = struct {
-    pub const default: @This() = .{};
-};
-pub const DarkTideDropWeaponEntityCtx = struct {
-    pub const default: @This() = .{};
-    Level: i32 = 0,
-    Quality: i32 = 0,
-    Affix: std.ArrayList(i32) = .empty,
-};
-pub const DarkTideItemMarkPb = struct {
-    pub const default: @This() = .{};
-    MarkPlayerId: i32 = 0,
-};
-pub const FormationAttr = struct {
-    pub const default: @This() = .{};
-    AttrId: i32 = 0,
-    Ratio: i32 = 0,
-    BaseMaxValue: i32 = 0,
-    MaxValue: i32 = 0,
-    CurrentValue: i32 = 0,
-};
-pub const FormationAttrNotify = struct {
-    pub const default: @This() = .{};
-    Duration: i64 = 0,
-    FormationAttrs: std.ArrayList(FormationAttr) = .empty,
-};
-pub const FormationAttrRequest = struct {
-    pub const default: @This() = .{};
-    Duration: i64 = 0,
-    FormationAttrs: std.ArrayList(FormationAttr) = .empty,
-};
-pub const FormationAttrResponse = struct {
-    pub const default: @This() = .{};
-    ErrorCode: ?ErrorCode = null,
-};
-pub const RecoverPropFromServer = struct {
-    pub const default: @This() = .{};
-    AttrId: i32 = 0,
-    Ratio: i32 = 0,
-    MaxValue: i32 = 0,
-    ValueIncrement: i32 = 0,
-};
-pub const RecoverPropChangedNotify = struct {
-    pub const default: @This() = .{};
-    Attributes: std.ArrayList(RecoverPropFromServer) = .empty,
-    Duration: i64 = 0,
-};
-pub const FragileChangeRequest = struct {
-    pub const default: @This() = .{};
-    EntityId: i64 = 0,
-    Flag: bool = false,
-};
-pub const FragileChangeResponse = struct {
-    pub const default: @This() = .{};
-    ErrorCode: ?ErrorCode = null,
 };
 pub const BirthRoleSelect = struct {
     pub const default: @This() = .{};
@@ -12918,7 +13128,6 @@ pub const CombatPushData = struct {
         QuickHackRamVerifyPush: ?QuickHackRamVerifyPush,
         QuickHackOpenPush: ?QuickHackOpenPush,
         DodgeInfoPush: ?DodgeInfoPush,
-        SwitchDarkTideWeaponPush: ?SwitchDarkTideWeaponPush,
         RoleTrialSceneRollbackPush: ?RoleTrialSceneRollbackPush,
     } = null,
     CombatCommon: ?CombatCommon = null,
@@ -12997,10 +13206,10 @@ pub const CombatNotifyData = struct {
         MotorSummonAndRideNotify: ?MotorSummonAndRideNotify,
         BulletPatternNotify: ?BulletPatternNotify,
         FsmMontageDurationNotify: ?FsmMontageDurationNotify,
-        SwitchDarkTideWeaponSlotNotify: ?SwitchDarkTideWeaponSlotNotify,
         CombatValNotify: ?CombatValNotify,
         CombatValDecayBeginNotify: ?CombatValDecayBeginNotify,
         SquadPropChangedNotify: ?SquadPropChangedNotify,
+        DamageShowNotify: ?DamageShowNotify,
         CombatDataMaxNotify: ?CombatDataMaxNotify,
     } = null,
     CombatCommon: ?CombatCommon = null,
@@ -14543,6 +14752,54 @@ pub const ChangeSummonEntityStateResponse = struct {
 pub const RoleTrialSceneRollbackPush = struct {
     pub const default: @This() = .{};
 };
+pub const DamageShowNotify = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    Damage: i32 = 0,
+};
+pub const FormationAttr = struct {
+    pub const default: @This() = .{};
+    AttrId: i32 = 0,
+    Ratio: i32 = 0,
+    BaseMaxValue: i32 = 0,
+    MaxValue: i32 = 0,
+    CurrentValue: i32 = 0,
+};
+pub const FormationAttrNotify = struct {
+    pub const default: @This() = .{};
+    Duration: i64 = 0,
+    FormationAttrs: std.ArrayList(FormationAttr) = .empty,
+};
+pub const FormationAttrRequest = struct {
+    pub const default: @This() = .{};
+    Duration: i64 = 0,
+    FormationAttrs: std.ArrayList(FormationAttr) = .empty,
+};
+pub const FormationAttrResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+};
+pub const RecoverPropFromServer = struct {
+    pub const default: @This() = .{};
+    AttrId: i32 = 0,
+    Ratio: i32 = 0,
+    MaxValue: i32 = 0,
+    ValueIncrement: i32 = 0,
+};
+pub const RecoverPropChangedNotify = struct {
+    pub const default: @This() = .{};
+    Attributes: std.ArrayList(RecoverPropFromServer) = .empty,
+    Duration: i64 = 0,
+};
+pub const FragileChangeRequest = struct {
+    pub const default: @This() = .{};
+    EntityId: i64 = 0,
+    Flag: bool = false,
+};
+pub const FragileChangeResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+};
 pub const DamageRecordEntity = struct {
     pub const default: @This() = .{};
     EntityId: i64 = 0,
@@ -14570,6 +14827,8 @@ pub const DamageCalculationDetails = struct {
     HitDamageBonusRate: f32 = 0,
     WeakDamageBonusRate: f32 = 0,
     ExceptedDamageValue: f32 = 0,
+    DarkTideAttackValue: f32 = 0,
+    ADamageBonusRate2: f32 = 0,
 };
 pub const DamageRecordNotify = struct {
     pub const default: @This() = .{};
@@ -16532,6 +16791,8 @@ pub const PayShopItem = struct {
     IsShowHaveNum: bool = false,
     IsBuyMaxButton: bool = false,
     ConfirmLimitCount: i32 = 0,
+    ShowBeginTime: i64 = 0,
+    ShowEndTime: i64 = 0,
 };
 pub const PayShopInfo = struct {
     pub const default: @This() = .{};
@@ -16943,11 +17204,13 @@ pub const RefreshVisionEquipGroupData = struct {
 };
 pub const VisionEquipGroupInfoRequest = struct {
     pub const default: @This() = .{};
+    RoleId: i32 = 0,
 };
 pub const VisionEquipGroupInfoResponse = struct {
     pub const default: @This() = .{};
     ErrorCode: ?ErrorCode = null,
     VisionEquipList: std.ArrayList(RefreshVisionEquipGroupData) = .empty,
+    IsOldData: bool = false,
 };
 pub const AddVisionEquipGroupRequest = struct {
     pub const default: @This() = .{};
@@ -16958,10 +17221,12 @@ pub const AddVisionEquipGroupResponse = struct {
     pub const default: @This() = .{};
     ErrorCode: ?ErrorCode = null,
     VisionEquipList: std.ArrayList(RefreshVisionEquipGroupData) = .empty,
+    IsOldData: bool = false,
 };
 pub const DeleteVisionEquipGroupRequest = struct {
     pub const default: @This() = .{};
     Index: i32 = 0,
+    RoleId: i32 = 0,
 };
 pub const DeleteVisionEquipGroupResponse = struct {
     pub const default: @This() = .{};
@@ -16971,6 +17236,7 @@ pub const DeleteVisionEquipGroupResponse = struct {
 pub const PutVisionGroupToTopRequest = struct {
     pub const default: @This() = .{};
     Index: i32 = 0,
+    RoleId: i32 = 0,
 };
 pub const PutVisionGroupToTopResponse = struct {
     pub const default: @This() = .{};
@@ -16981,6 +17247,7 @@ pub const ChangeVisionGroupNameRequest = struct {
     pub const default: @This() = .{};
     Index: i32 = 0,
     Name: []const u8 = "",
+    RoleId: i32 = 0,
 };
 pub const ChangeVisionGroupNameResponse = struct {
     pub const default: @This() = .{};
@@ -17533,6 +17800,7 @@ pub const XboxSettingRequest = struct {
 pub const XboxSettingResponse = struct {
     pub const default: @This() = .{};
     MatchXboxUser: bool = false,
+    XboxBlockUserCreatedContentViewing: bool = false,
 };
 pub const SheriffCriminalInfo = struct {
     pub const default: @This() = .{};

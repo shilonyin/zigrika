@@ -200,6 +200,7 @@ EntityType: enum(u16) {
     SceneBulletTrigger,
     SceneBulletWithMovement,
     SceneItemStateHint,
+    SceneText,
     SequenceDrivenHook,
     SequenceLift,
     SimpleInteract,

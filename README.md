@@ -1,5 +1,5 @@
 # Zigrika
-Server Emulator for Wuthering Waves targeting 3.7 LIVE.
+Server Emulator for Wuthering Waves targeting 3.8 BETA (3.7 LIVE on `lts`).
 ![title](assets/img/screenshot.png)
 
 # Features

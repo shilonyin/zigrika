@@ -129,7 +129,7 @@ pub fn createConcomitantEntity(
             .player_id = player_id,
             .summon_cfg_id = summon_cfg.Id,
             .summon_skill_id = 0,
-            .summon_type = .ESummonTypeConcomitantCustom,
+            .summon_type = .ConcomitantCustom,
             .summoner_id = summoner_id,
         },
         Entity.LogicStateComponent{
@@ -205,7 +205,7 @@ pub fn createVisionEntity(
             .player_id = player_id,
             .summon_cfg_id = summon_cfg.Id,
             .summon_skill_id = summon_skill_id,
-            .summon_type = .ESummonTypeConcomitantVision,
+            .summon_type = .ConcomitantVision,
             .summoner_id = summoner_id,
         },
         Entity.LogicStateComponent{
@@ -284,7 +284,7 @@ pub fn createProjectorVisionEntity(
             .player_id = player_id,
             .summon_cfg_id = summon_cfg.Id,
             .summon_skill_id = summon_skill_id,
-            .summon_type = .ESummonTypeConcomitantVision,
+            .summon_type = .ConcomitantVision,
             .summoner_id = summoner_id,
         },
         Entity.LogicStateComponent{
