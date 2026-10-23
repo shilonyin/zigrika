@@ -9,3 +9,7 @@ state/player/
 
 # BinData
 assets/BinData
+assets/BinData.bak-*
+
+# Local client artifacts (pak patches etc.)
+dist/
