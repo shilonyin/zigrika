@@ -28,8 +28,10 @@ pub fn init(gpa: Allocator, fs: *FileSystem, assets: *const Assets, player_id: i
     if (info.isEmpty()) {
         try info.addDefaults(gpa, assets);
         try save(gpa, fs, player_id, info);
-    } else if (try info.ensureDefaultPhantomSkins(gpa, assets)) {
-        try save(gpa, fs, player_id, info);
+    } else {
+        var changed = try info.ensureDefaultPhantomSkins(gpa, assets);
+        if (try info.ensureAllCosmetics(gpa, assets)) changed = true;
+        if (changed) try save(gpa, fs, player_id, info);
     }
 
     return .{

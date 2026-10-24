@@ -234,6 +234,14 @@ pub fn addDefaults(gpa: Allocator, assets: *const Assets, map: *std.array_hash_m
     }
 }
 
+/// Every role id the loaded asset tables describe, in table order. Used to
+/// backfill roles added by a newer game version into an existing save.
+pub fn assetIds(assets: *const Assets, arena: Allocator) ![]i32 {
+    const ids = try arena.alloc(i32, assets.tables.role_info.items.len);
+    for (assets.tables.role_info.items, 0..) |info, index| ids[index] = info.Id;
+    return ids;
+}
+
 pub fn addDefaultSkills(info: *RoleInfo, gpa: Allocator, assets: *const Assets, id: i32) !void {
     const role_config = assets.tables.role_info.getDataById(id) orelse return error.RoleNotFound;
     const skill_tree_group_id = role_config.SkillTreeGroupId;

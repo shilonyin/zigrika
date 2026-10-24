@@ -55,6 +55,29 @@ pub fn loadItems(
 
             try map.put(gpa, unique_id, item);
         };
+
+        // Existing saves keep only the entries written when the player was first
+        // created, so content added by a later game version (new roles, and the
+        // skins/ornaments attached to them) would never appear. Backfill anything
+        // the current asset tables know about but the save does not yet contain.
+        if (store_type == .by_data_id and @hasDecl(Item, "assetIds") and @hasDecl(Item, "createDefault")) {
+            for (try Item.assetIds(assets, arena)) |data_id| {
+                if (map.contains(data_id)) continue;
+
+                const item = Item.createDefault(gpa, assets, data_id) catch |err| {
+                    std.log.err("failed to backfill {s} with id {}: {s}", .{ @typeName(Item), data_id, @errorName(err) });
+                    continue;
+                };
+
+                try map.put(gpa, data_id, item);
+                try fs.writeFile(
+                    try std.fmt.allocPrint(arena, "player/{}/{s}/{}", .{ player_id, Item.data_dir, data_id }),
+                    try file_util.serializeZon(arena, item),
+                );
+
+                std.log.info("backfilled {s} with id {} for player {}", .{ @typeName(Item), data_id, player_id });
+            }
+        }
     } else {
         try Item.addDefaults(gpa, assets, &map);
 

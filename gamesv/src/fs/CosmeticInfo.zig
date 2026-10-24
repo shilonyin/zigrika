@@ -112,6 +112,105 @@ pub fn ensureDefaultPhantomSkins(info: *CosmeticInfo, gpa: Allocator, assets: *c
     return true;
 }
 
+/// Merge every cosmetic the loaded asset tables describe into an existing save.
+/// A save written by an older game version only lists the ids that existed back
+/// then, so skins and ornaments shipped with a patch stay invisible until they
+/// are added here. Returns whether anything changed.
+pub fn ensureAllCosmetics(info: *CosmeticInfo, gpa: Allocator, assets: *const Assets) !bool {
+    var changed = false;
+
+    if (try mergeList(gpa, &info.role_skins, assets.tables.role_skin.items, idOf, keepAll)) changed = true;
+    if (try mergeList(gpa, &info.fly_skins, assets.tables.fly_skin_config.items, idOf, keepAll)) changed = true;
+    if (try mergeList(gpa, &info.weapon_skins, assets.tables.weapon_skin.items, idOf, skipHiddenWeaponSkin)) changed = true;
+    if (try mergeList(gpa, &info.ornaments, assets.tables.ornament.items, idOf, skipHiddenOrnament)) changed = true;
+    if (try mergeList(gpa, &info.phantom_skins, assets.tables.phantom_item.items, phantomItemId, skipNonPhantom)) changed = true;
+
+    // Ornaments expose one unlock item per accessory; register those ids too so
+    // the ornament view lists them the way a freshly created save does.
+    for (assets.tables.ornament.items) |ornament| {
+        if (ornament.HideInUi) continue;
+        for (ornament.ItemAccess) |id| {
+            if (try mergeOne(gpa, &info.viewed_ornaments, id)) changed = true;
+        }
+        if (try mergeOne(gpa, &info.viewed_ornaments, ornament.Id)) changed = true;
+    }
+
+    return changed;
+}
+
+fn idOf(entry: anytype) i32 {
+    return entry.Id;
+}
+
+fn phantomItemId(entry: anytype) i32 {
+    return entry.ItemId;
+}
+
+fn keepAll(entry: anytype) bool {
+    _ = entry;
+    return false;
+}
+
+fn skipHiddenWeaponSkin(entry: anytype) bool {
+    return entry.HideInSkinView;
+}
+
+fn skipHiddenOrnament(entry: anytype) bool {
+    return entry.HideInUi;
+}
+
+fn skipNonPhantom(entry: anytype) bool {
+    return entry.ParentMonsterId == 0;
+}
+
+fn mergeOne(gpa: Allocator, target: *[]i32, id: i32) !bool {
+    if (id == 0 or has(target.*, id)) return false;
+
+    const merged = try gpa.alloc(i32, target.len + 1);
+    errdefer gpa.free(merged);
+
+    @memcpy(merged[0..target.len], target.*);
+    merged[target.len] = id;
+
+    if (target.len != 0) gpa.free(target.*);
+    target.* = merged;
+    return true;
+}
+
+/// Append every id from `entries` that `target` does not already hold.
+fn mergeList(
+    gpa: Allocator,
+    target: *[]i32,
+    entries: anytype,
+    comptime id_fn: anytype,
+    comptime skip_fn: anytype,
+) !bool {
+    var merged: std.ArrayListUnmanaged(i32) = .empty;
+    errdefer merged.deinit(gpa);
+
+    try merged.appendSlice(gpa, target.*);
+    var added = false;
+
+    for (entries) |entry| {
+        if (skip_fn(entry)) continue;
+
+        const id = id_fn(entry);
+        if (id == 0 or has(merged.items, id)) continue;
+
+        try merged.append(gpa, id);
+        added = true;
+    }
+
+    if (!added) {
+        merged.deinit(gpa);
+        return false;
+    }
+
+    if (target.len != 0) gpa.free(target.*);
+    target.* = try merged.toOwnedSlice(gpa);
+    return true;
+}
+
 pub fn deinit(info: CosmeticInfo, gpa: Allocator) void {
     std.zon.parse.free(gpa, info);
 }
