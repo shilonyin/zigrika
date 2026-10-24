@@ -79,6 +79,30 @@ setTimeout(() => {
 
   const MAX_ID = 9;
 
+  const LT_DIRECTION = MAX_ID + 13;
+  const LT_HL_HUE = MAX_ID + 14;
+  const LT_HL_SAT = MAX_ID + 15;
+  const LT_HL_VAL = MAX_ID + 16;
+  const LT_SH_HUE = MAX_ID + 17;
+  const LT_SH_SAT = MAX_ID + 18;
+  const LT_SH_VAL = MAX_ID + 19;
+  const LT_RM_HUE = MAX_ID + 20;
+  const LT_RM_SAT = MAX_ID + 21;
+  const LT_RM_VAL = MAX_ID + 22;
+
+  const LIGHTING_VALUE_TYPES = new Set([
+    LT_DIRECTION,
+    LT_HL_HUE,
+    LT_HL_SAT,
+    LT_HL_VAL,
+    LT_SH_HUE,
+    LT_SH_SAT,
+    LT_SH_VAL,
+    LT_RM_HUE,
+    LT_RM_SAT,
+    LT_RM_VAL,
+  ]);
+
   const make_photo_setup = (buf) =>
     PhotoSetup.getRootAsPhotoSetup(new ByteBuffer(buf));
 
@@ -407,7 +431,102 @@ setTimeout(() => {
       change_value: 0.1,
       is_local_storage: false,
     }),
+    build_entry({
+      id: MAX_ID + 14,
+      value_type: LT_DIRECTION,
+      name: "CUSTOM_Light Direction",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 15,
+      value_type: LT_HL_HUE,
+      name: "CUSTOM_Highlight Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 16,
+      value_type: LT_HL_SAT,
+      name: "CUSTOM_Highlight Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 17,
+      value_type: LT_HL_VAL,
+      name: "CUSTOM_Highlight Val",
+      type: 1,
+      value_range: [0, 3, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 18,
+      value_type: LT_SH_HUE,
+      name: "CUSTOM_Shadow Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 19,
+      value_type: LT_SH_SAT,
+      name: "CUSTOM_Shadow Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 20,
+      value_type: LT_SH_VAL,
+      name: "CUSTOM_Shadow Val",
+      type: 1,
+      value_range: [0, 3, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 21,
+      value_type: LT_RM_HUE,
+      name: "CUSTOM_Rim Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 22,
+      value_type: LT_RM_SAT,
+      name: "CUSTOM_Rim Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 23,
+      value_type: LT_RM_VAL,
+      name: "CUSTOM_Rim Val",
+      type: 1,
+      value_range: [0, 5, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
   ];
+  globalThis.__lighting_extra_entries = extra_entries;
 
   const get_vt = (e) =>
     typeof e.valueType === "function" ? e.valueType() : e.ValueType;

@@ -121,6 +121,30 @@ setTimeout(() => {
     RouletteExploreSkillController,
   } = require("Game/Module/Roulette/RouletteExploreSkillController.js");
 
+  const LT_DIRECTION = MAX_ID + 13;
+  const LT_HL_HUE = MAX_ID + 14;
+  const LT_HL_SAT = MAX_ID + 15;
+  const LT_HL_VAL = MAX_ID + 16;
+  const LT_SH_HUE = MAX_ID + 17;
+  const LT_SH_SAT = MAX_ID + 18;
+  const LT_SH_VAL = MAX_ID + 19;
+  const LT_RM_HUE = MAX_ID + 20;
+  const LT_RM_SAT = MAX_ID + 21;
+  const LT_RM_VAL = MAX_ID + 22;
+
+  const LIGHTING_VALUE_TYPES = new Set([
+    LT_DIRECTION,
+    LT_HL_HUE,
+    LT_HL_SAT,
+    LT_HL_VAL,
+    LT_SH_HUE,
+    LT_SH_SAT,
+    LT_SH_VAL,
+    LT_RM_HUE,
+    LT_RM_SAT,
+    LT_RM_VAL,
+  ]);
+
   RouletteExploreSkillController.tFm = () => {
     ControllerHolder_1.ControllerHolder.PhotographController.TryOpenPhotograph(
       0,
@@ -528,6 +552,7 @@ setTimeout(() => {
   }
 
   let photo_mode_active = false;
+  let lightingActor = undefined;
 
   const orig_play_sequence_purely =
     LevelSequencePlayer.prototype.PlaySequencePurely;
@@ -670,6 +695,11 @@ setTimeout(() => {
     photo_mode_active = false;
     if (seq.jio?.State === 3) {
       UiManager_1.UiManager.OpenView("PlotSubtitleView");
+    }
+
+    if (lightingActor?.IsValid()) {
+      UE.KuroActorManager.DestroyActor(lightingActor);
+      lightingActor = undefined;
     }
   };
 
@@ -833,6 +863,13 @@ setTimeout(() => {
       t,
       void 0,
     );
+    lightingActor = ActorSystem_1.ActorSystem.Spawn(
+      UE.BP_CameraEffect_C.StaticClass(),
+      new UE.TransformDouble(),
+      undefined,
+    );
+    lightingActor.SetTickableWhenPaused(true);
+    lightingActor.SetActorTickEnabled(true);
 
     // photographer.prototype.MoveUp = function () {
     //   return;
@@ -1899,6 +1936,7 @@ setTimeout(() => {
     });
 
     for (const a of sorted) {
+      if (LIGHTING_VALUE_TYPES.has(a.ValueType)) continue;
       if ((a.ValueType !== 2 || this.Tfm === 0) && (!r || a.IsShowInPS5)) {
         const a_id = typeof a.id === "function" ? a.id() : a.Id;
         o.push(this.gQi(a_id, a.ValueType, a.Type));
@@ -2231,6 +2269,66 @@ setTimeout(() => {
           GameSettingsUtils_1.GameSettingsUtils.ApplyBloomEnable(
             e == true || e === 1 ? 1 : 0,
           );
+          break;
+        case LT_DIRECTION:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照方向(水平)"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
       }
     };
 
@@ -2276,9 +2374,20 @@ setTimeout(() => {
     this._Qi(t === 1);
     this.uQi(t === 0);
     this.cQi(t === 2);
-    // this.w1_(t === 3);
+    this.w1_(t === 3);
   };
-  PhotographSetupView.prototype.R1_ = function () {};
+  PhotographSetupView.prototype.R1_ = async function () {
+    const pending = [];
+    const entries = globalThis.__lighting_extra_entries ?? [];
+    const sorted_lighting = [...entries]
+      .filter((a) => LIGHTING_VALUE_TYPES.has(a.ValueType))
+      .sort((a, b) => a.Id - b.Id);
+
+    for (const cfg of sorted_lighting) {
+      pending.push(this.gQi(cfg.Id, cfg.ValueType, cfg.Type));
+    }
+    await Promise.all(pending);
+  };
   PhotographSetupView.prototype.OnBeforeDestroy = function () {
     this.sQi();
     this.aQi();
@@ -2350,12 +2459,12 @@ setTimeout(() => {
   };
 
   PhotographSetupView.prototype.w1_ = function (t) {
-    this.E1_.SetActive(t);
-    if (t) {
-      this.Xva?.PlayInEditor();
-    } else {
-      this.b1_(false);
+    for (const [vt, item] of this.kKi) {
+      if (LIGHTING_VALUE_TYPES.has(vt)) {
+        item.SetActive(t);
+      }
     }
+    if (t) this.Xva?.PlayInEditor();
   };
 
   // FightPhotographView.prototype.OnAfterHide = function () {
