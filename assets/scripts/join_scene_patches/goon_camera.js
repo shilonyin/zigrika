@@ -780,6 +780,34 @@ setTimeout(() => {
     return cam;
   };
 
+  let photoAnimationStartTransform = undefined;
+
+  function capturePhotoAnimationStart(entity) {
+    const actor = entity?.Entity?.GetComponent(3)?.Actor;
+    if (!actor?.IsValid()) return;
+
+    const location = actor.K2_GetActorLocation();
+    const rotation = actor.K2_GetActorRotation();
+
+    photoAnimationStartTransform = {
+      entity,
+      actor,
+      location: new UE.VectorDouble(location.X, location.Y, location.Z),
+      rotation: new UE.Rotator(rotation.Pitch, rotation.Yaw, rotation.Roll),
+    };
+  }
+
+  function resetPhotoAnimationPosition(entity) {
+    const saved = photoAnimationStartTransform;
+    if (!saved || !entity?.Valid) return;
+
+    const actor = entity.Entity?.GetComponent(3)?.Actor;
+    if (!actor?.IsValid()) return;
+
+    actor.K2_SetActorLocation(saved.location, false, undefined, true);
+    actor.K2_SetActorRotation(saved.rotation, false, undefined, true);
+  }
+
   const _superOnAfterShow =
     PhotographView_1.PhotographView.prototype.OnAfterShow;
 
@@ -788,6 +816,9 @@ setTimeout(() => {
     dilate_time(0);
     detach_sequence();
     detach_plot_camera();
+
+    const entity = ModelManager_1.ModelManager.SceneTeamModel.GetCurrentEntity;
+    capturePhotoAnimationStart(entity);
   };
 
   let last_recorded_style =
@@ -1649,6 +1680,75 @@ setTimeout(() => {
       ].sort((i, t) => i.SortId - t.SortId)),
       await this.UNd.RefreshByDataAsync(i, !0));
   };
+
+  PhotographController_1.PhotographController.PlayPhotoMontageByPath =
+    function (o, t, i) {
+      if (!t) return;
+
+      const assetName = t.split("/").pop()?.split(".")[0] ?? "";
+
+      if (assetName.startsWith("AM_")) {
+        const model = ModelManager_1.ModelManager.PhotographModel;
+        this.PWi(model.PlayMontageEntity);
+        model.PlayMontageEntity = o;
+
+        ResourceSystem_1.ResourceSystem.LoadAsync(
+          t,
+          UE.AnimMontage,
+          (montage) => {
+            if (!montage?.IsValid() || !o?.Valid) return;
+
+            resetPhotoAnimationPosition(o);
+
+            const animInstance = o.Entity.GetComponent(196).MainAnimInstance;
+
+            if (i) animInstance.OnMontageEnded.Add(this.Kue);
+
+            animInstance.OnMontageEnded.Add((endedMontage, interrupted) => {
+              if (
+                endedMontage?.GetName() === montage.GetName() &&
+                photo_mode_active === true
+              ) {
+                resetPhotoAnimationPosition(o);
+              }
+            });
+
+            animInstance.Montage_Play(montage);
+          },
+          100,
+          "Ui.PhotographUi",
+        );
+
+        return;
+      }
+
+      ResourceSystem_1.ResourceSystem.LoadAsync(
+        t,
+        UE.AnimationAsset,
+        (seq) => {
+          if (!seq?.IsValid() || !o?.Valid) return;
+
+          const animInstance = o.Entity?.GetComponent(196)?.MainAnimInstance;
+
+          if (!animInstance) return;
+
+          resetPhotoAnimationPosition(o);
+
+          const result = animInstance.PlaySlotAnimationAsDynamicMontage(
+            seq,
+            new UE.FName("DefaultSlot"),
+            0.0,
+            0.15,
+            1.0,
+            1,
+          );
+
+          logger.log("SeqTest:", assetName, "result:", result);
+        },
+        100,
+        "Ui.PhotographUi",
+      );
+    };
 
   PhotographView_1.PhotographView.prototype.dSl = function (t) {
     let e;
