@@ -185,3 +185,69 @@ pub fn onMovePackagePush(
         }
     }
 }
+
+pub fn onApplySceneClientEntityIncIdRequest(
+    txn: *Transaction(pb.ApplySceneClientEntityIncIdRequest),
+    scene: *Scene,
+    alloc: mem.Alloc,
+    fs: *FileSystem,
+    sender: @import("../../logic/PlayerID.zig"),
+    config_entities: Scene.Query(&.{ Scene.Entity, *Scene.Entity.ConfigComponent }),
+) !void {
+    const log = std.log.scoped(.apply_scene_client_entity_inc_id);
+    for (txn.message.EntityConfigId.items, 0..) |config_id, i| {
+        log.debug("received entity config id [{d}]: {d}", .{ i, config_id });
+    }
+
+    var client_entity_info_list: std.ArrayList(pb.ClientEntityInfoPb) = .empty;
+
+    for (txn.message.EntityConfigId.items) |config_id| {
+        var found_net_id: ?i64 = null;
+
+        var it = config_entities.iterator;
+        while (it.next()) |comps| {
+            const entity = comps[0];
+            const config = comps[1];
+            if (config.config_id == config_id) {
+                found_net_id = entity.net_id;
+                break;
+            }
+        }
+
+        if (found_net_id == null) {
+            const entity = try scene.spawn(alloc.gpa, fs, .{
+                Scene.Entity.ConfigComponent{
+                    .camp = 0,
+                    .state = .default,
+                    .entity_type = .scene_entity,
+                    .config_type = .template,
+                    .config_id = config_id,
+                },
+                Scene.Entity.PositionComponent{
+                    .location = [_]f32{ -10000.0, -10000.0, -10000.0 },
+                    .rotation = [_]f32{ 0.0, 0.0, 0.0 },
+                },
+                Scene.Entity.PlayerIDComponent{ .id = sender.id },
+                Scene.Entity.ActorVisibleMarker{},
+            });
+            log.debug("spawned client entity config_id={d} net_id={d}", .{ config_id, entity.net_id });
+            found_net_id = entity.net_id;
+        }
+
+        const net_id = found_net_id.?;
+        const info: pb.ClientEntityInfoPb = .{
+            .EntityConfigId = config_id,
+            .IsClientEntityConfig = true,
+            .DOLLARFy = .{ .IncId = net_id },
+            .WFy = .{ .ServerRealExist = true },
+        };
+
+        try client_entity_info_list.append(alloc.arena, info);
+    }
+
+    txn.respond(.{
+        .ErrorCode = 0,
+        .InstId = scene.instance_id,
+        .ClientEntityInfo = client_entity_info_list,
+    });
+}
