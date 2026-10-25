@@ -12767,6 +12767,15 @@ pub const MotorUseSkinResponse = struct {
     pub const default: @This() = .{};
     ErrorCode: ?ErrorCode = null,
 };
+pub const MotorUseSceneRequest = struct {
+    pub const default: @This() = .{};
+    SceneId: i32 = 0,
+};
+pub const MotorUseSceneResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+    SceneInUse: i32 = 0,
+};
 pub const MotorChangeOutlookRequest = struct {
     pub const default: @This() = .{};
     StickerEquipped: std.ArrayList(i32) = .empty,

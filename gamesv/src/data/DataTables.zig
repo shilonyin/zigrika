@@ -67,11 +67,13 @@ pub const Motion = @import("tables/Motion.zig");
 pub const GuideGroup = @import("tables/GuideGroup.zig");
 pub const CharacterInitInfo = @import("tables/CharacterInitInfo.zig");
 pub const SkillBranchBuff = @import("tables/SkillBranchBuff.zig");
+pub const PhonographAlbum = @import("tables/PhonographAlbum.zig");
 pub const PhonographMusic = @import("tables/PhonographMusic.zig");
 pub const BackgroundCard = @import("tables/BackgroundCard.zig");
 pub const PlayerHeadRe = @import("tables/PlayerHeadRe.zig");
 pub const PlayerTitle = @import("tables/PlayerTitle.zig");
 pub const MotorTechTree = @import("tables/MotorTechTree.zig");
+pub const MotorScene = @import("tables/MotorScene.zig");
 pub const MotorLvl = @import("tables/MotorLvl.zig");
 pub const MotorTech = @import("tables/MotorTech.zig");
 pub const MotorTechLv = @import("tables/MotorTechLv.zig");
@@ -175,11 +177,13 @@ motion: Table(Motion, "Id"),
 guide_group: Table(GuideGroup, "Id"),
 char_init_info: Table(CharacterInitInfo, "RoleId"),
 skill_branch_buff: Table(SkillBranchBuff, "BranchId"),
+phonograph_album: Table(PhonographAlbum, "Id"),
 phonograph_music: Table(PhonographMusic, "Id"),
 background_card: Table(BackgroundCard, "Id"),
 player_head_re: Table(PlayerHeadRe, "Id"),
 player_title: Table(PlayerTitle, "Id"),
 motor_tech_tree: Table(MotorTechTree, "Id"),
+motor_scene: Table(MotorScene, "Id"),
 motor_lvl: Table(MotorLvl, "Level"),
 motor_tech: Table(MotorTech, "Id"),
 motor_tech_lv: Table(MotorTechLv, "Id"),

@@ -25,8 +25,18 @@ pub fn init(gpa: Allocator, fs: *FileSystem, assets: *const Assets, player_id: i
         .{ player_id, MotorInfo.data_path },
     ) orelse MotorInfo{};
 
+    var should_save = false;
     if (info.isEmpty()) {
         try info.addDefaults(gpa, assets);
+        should_save = true;
+    }
+
+    if (info.scene_in_use == 0) {
+        info.scene_in_use = MotorInfo.defaultSceneId(assets);
+        should_save = should_save or info.scene_in_use != 0;
+    }
+
+    if (should_save) {
         const path = try std.fmt.allocPrint(arena, "player/{}/{s}", .{ player_id, MotorInfo.data_path });
         const serialized = try file_util.serializeZon(arena, info);
         try fs.writeFile(path, serialized);
