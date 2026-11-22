@@ -27,7 +27,7 @@ const Entity = Scene.Entity;
 const Io = std.Io;
 const lahai_roi_dungeon_id = 906;
 const roulette_slot_count = 8;
-const default_formation_roles = [_]i32{ 1211, 1108, 1506 };
+const default_formation_roles = [_]i32{ 1506, 1512, 1108 };
 
 fn ensureValidFormation(formation_info: *FormationInfo) void {
     const first = &formation_info.formations[0];
