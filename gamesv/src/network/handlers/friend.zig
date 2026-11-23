@@ -6,7 +6,7 @@ const State = @import("../State.zig");
 
 pub const bot_details: pb.PlayerDetails = .{
     .PlayerId = 1337,
-    .Name = "Zigrika",
+    .Name = "zizzy",
     .Level = 90,
     .OriginWorldLevel = 8,
     .CurWorldLevel = 8,

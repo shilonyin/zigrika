@@ -1,5 +1,5 @@
 @echo off
-title Zigrika
+title zizzy
 setlocal EnableExtensions DisableDelayedExpansion
 pushd "%~dp0" || exit /b 1
 

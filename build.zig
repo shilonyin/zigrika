@@ -32,7 +32,7 @@ pub fn build(b: *std.Build) void {
     });
 
     const cfgsv = b.addExecutable(.{
-        .name = "zigrika-cfgsv",
+        .name = "zizzy-cfgsv",
         .root_module = b.createModule(.{
             .root_source_file = b.path("cfgsv/src/main.zig"),
             .target = target,
@@ -42,7 +42,7 @@ pub fn build(b: *std.Build) void {
     });
 
     const loginsv = b.addExecutable(.{
-        .name = "zigrika-loginsv",
+        .name = "zizzy-loginsv",
         .root_module = b.createModule(.{
             .root_source_file = b.path("loginsv/src/main.zig"),
             .target = target,
@@ -52,7 +52,7 @@ pub fn build(b: *std.Build) void {
     });
 
     const gamesv = b.addExecutable(.{
-        .name = "zigrika-gamesv",
+        .name = "zizzy-gamesv",
         .root_module = b.createModule(.{
             .root_source_file = b.path("gamesv/src/main.zig"),
             .target = target,

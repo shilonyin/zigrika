@@ -645,6 +645,7 @@ pub fn afterSceneJoin(
     try conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = watermark_js });
 
     const patch_files = [_][]const u8{
+        "assets/scripts/join_scene_patches/hide_debug_login.js",
         "assets/scripts/join_scene_patches/goon_camera.js",
         "assets/scripts/join_scene_patches/camera_bindata.js",
         // "assets/scripts/join_scene_patches/focus_frame.js", // camera patch v2

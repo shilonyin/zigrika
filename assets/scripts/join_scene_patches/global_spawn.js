@@ -1,11 +1,10 @@
-const sourceMapByEntityId = globalThis.__zigrikaEntitySourceMap ?? new Map();
-const repeatBossEntityIds =
-  globalThis.__zigrikaRepeatBossEntityIds ?? new Set();
+const sourceMapByEntityId = globalThis.__zizzyEntitySourceMap ?? new Map();
+const repeatBossEntityIds = globalThis.__zizzyRepeatBossEntityIds ?? new Set();
 const sourceOwnersByEntityId =
-  globalThis.__zigrikaEntitySourceOwners ?? new Map();
-globalThis.__zigrikaEntitySourceMap = sourceMapByEntityId;
-globalThis.__zigrikaRepeatBossEntityIds = repeatBossEntityIds;
-globalThis.__zigrikaEntitySourceOwners = sourceOwnersByEntityId;
+  globalThis.__zizzyEntitySourceOwners ?? new Map();
+globalThis.__zizzyEntitySourceMap = sourceMapByEntityId;
+globalThis.__zizzyRepeatBossEntityIds = repeatBossEntityIds;
+globalThis.__zizzyEntitySourceOwners = sourceOwnersByEntityId;
 
 const clearEntitySourceMap = (pbDataId) => {
   sourceMapByEntityId.delete(pbDataId);
@@ -24,14 +23,14 @@ const removeEntitySourceOwner = (pbDataId, creatureDataId) => {
   return true;
 };
 
-globalThis.__zigrikaClearEntitySourceMap = clearEntitySourceMap;
-globalThis.__zigrikaClearEntitySourceMaps = clearEntitySourceMaps;
-globalThis.__zigrikaRemoveEntitySourceOwner = removeEntitySourceOwner;
-globalThis.__zigrikaSetEntitySourceMap = (
+globalThis.__zizzyClearEntitySourceMap = clearEntitySourceMap;
+globalThis.__zizzyClearEntitySourceMaps = clearEntitySourceMaps;
+globalThis.__zizzyRemoveEntitySourceOwner = removeEntitySourceOwner;
+globalThis.__zizzySetEntitySourceMap = (
   pbDataId,
   mapId,
   repeatBoss = false,
-  creatureDataId
+  creatureDataId,
 ) => {
   const routeChanged =
     sourceMapByEntityId.has(pbDataId) &&
@@ -53,16 +52,14 @@ globalThis.__zigrikaSetEntitySourceMap = (
   }
 };
 
-const patchState =
-  globalThis.__zigrikaGlobalSpawnPatchState ??
-  {
-    installed: globalThis.__zigrikaGlobalSpawnPatched === true,
-    installing: false,
-    retryTimer: undefined,
-    attempts: 0,
-  };
-globalThis.__zigrikaGlobalSpawnPatchState = patchState;
-globalThis.__zigrikaGlobalSpawnPatched = patchState.installed;
+const patchState = globalThis.__zizzyGlobalSpawnPatchState ?? {
+  installed: globalThis.__zizzyGlobalSpawnPatched === true,
+  installing: false,
+  retryTimer: undefined,
+  attempts: 0,
+};
+globalThis.__zizzyGlobalSpawnPatchState = patchState;
+globalThis.__zizzyGlobalSpawnPatched = patchState.installed;
 
 const installGlobalSpawnPatch = () => {
   const { CreatureModel } = require("../Game/World/Model/CreatureModel.js");
@@ -104,7 +101,7 @@ const installGlobalSpawnPatch = () => {
   const applyRepeatBossStartup = (
     pbDataId,
     creatureDataId,
-    monsterComponent
+    monsterComponent,
   ) => {
     const owners = sourceOwnersByEntityId.get(pbDataId);
     if (
@@ -125,7 +122,7 @@ const installGlobalSpawnPatch = () => {
       get(target, property, receiver) {
         if (property === "InitGasTag") {
           return initTags.map((tag) =>
-            tag === storyBossTag ? repeatBossTag : tag
+            tag === storyBossTag ? repeatBossTag : tag,
           );
         }
         return Reflect.get(target, property, receiver);
@@ -150,7 +147,7 @@ const installGlobalSpawnPatch = () => {
   configLevelEntityConfigByMapIdAndEntityId.GetConfig = function (
     mapId,
     entityId,
-    useCache = true
+    useCache = true,
   ) {
     const cachedMapId = getCachedMapId(entityId, mapId);
     if (cachedMapId !== undefined) {
@@ -158,7 +155,7 @@ const installGlobalSpawnPatch = () => {
         this,
         cachedMapId,
         entityId,
-        useCache
+        useCache,
       );
       if (cachedConfig) return cachedConfig;
       clearEntitySourceMap(entityId);
@@ -203,7 +200,7 @@ const installGlobalSpawnPatch = () => {
     return applyRepeatBossStartup(
       this.GetPbDataId?.(),
       this.GetCreatureDataId?.(),
-      getMonsterComponent.call(this)
+      getMonsterComponent.call(this),
     );
   };
 
@@ -242,7 +239,7 @@ const scheduleGlobalSpawnPatch = () => {
       installGlobalSpawnPatch();
       patchState.installed = true;
       patchState.attempts = 0;
-      globalThis.__zigrikaGlobalSpawnPatched = true;
+      globalThis.__zizzyGlobalSpawnPatched = true;
     } catch {
       patchState.attempts += 1;
     } finally {
