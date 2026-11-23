@@ -1,8 +1,9 @@
 # zizzy
-Server Emulator for Wuthering Waves targeting 3.8 BETA (3.7 LIVE on `lts`).
+Server Emulator for Wuthering Waves targeting 3.8 LIVE
 ![title](assets/img/screenshot.png)
 
 # Features
+- Gacha
 - Exploration
 - Working Characters
 
