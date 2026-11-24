@@ -17,7 +17,7 @@ More features are actively being worked on, so stay tuned!
 
 ## Setup
 ### BinData Setup
-1. Go to [BinData repository's releases](https://git.xeondev.com/WavyRooms/zizzy-bindata/releases) and grab the latest release corresponding to the server's/client's version.
+1. Go to [BinData repository's releases](https://git.xeondev.com/WavyRooms/bindata/releases) and grab the latest release corresponding to the server's/client's version.
 2. Go to `assets` in `zizzy` and delete the old BinData folder if there is one.
 3. Put the zip in `assets` and unzip it, it should create a BinData folder.
 4. Delete the zip.
