@@ -76,6 +76,7 @@ pub fn onVisionExploreSkillSetRequest(
         });
     }
 
+    try scene.save(fs, alloc.gpa);
     txn.respond(.{ .SkillId = txn.message.SkillId });
 }
 

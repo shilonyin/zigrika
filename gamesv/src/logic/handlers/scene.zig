@@ -169,7 +169,7 @@ pub fn exploreSkillNotify(alloc: mem.Alloc, scene: *Scene, conn: *Connection, io
     });
 
     const vision_explore_notify: pb.VisionExploreSkillNotify = .{
-        .ExploreSkill = 1001,
+        .ExploreSkill = scene.explore_tools_info.active_explore_skill,
     };
     try conn.push(alloc.gpa, io, pb.ExploreToolAllNotify{
         .ExploreSkill = scene.explore_tools_info.active_explore_skill,
@@ -312,10 +312,8 @@ pub fn onInitialSceneJoin(
             }
             break :blk try list.toOwnedSlice(alloc.gpa);
         };
-        scene.explore_tools_info.active_explore_skill = 1001;
-        scene.explore_tools_info.active_function_skill = 0;
+
         scene.explore_tools_info.motorcycle_roulette = try alloc.gpa.dupe(i32, &[_]i32{ 6001, 6003, 6007, 6011, 6012, 6020, 0, 0 });
-        scene.explore_tools_info.active_motorcycle_skill = 6001;
     }
 
     ensureValidFormation(&scene.formation_info);
@@ -599,7 +597,7 @@ pub fn afterSceneJoin(
     fs: *FileSystem,
     assets: *const Assets,
     io: Io,
-    player_id: PlayerID,
+    // player_id: PlayerID,
     alloc: mem.Alloc,
 ) !void {
     try conn.push(alloc.gpa, io, pb.AfterJoinSceneNotify{});
@@ -634,37 +632,37 @@ pub fn afterSceneJoin(
     };
     try conn.push(alloc.gpa, io, formation_attr_notify);
 
-    const no_uid_watermark = try Io.Dir.readFileAlloc(Io.Dir.cwd(), fs.io, "assets/scripts/join_scene_patches/uid_watermark.js", alloc.gpa, Io.Limit.unlimited);
-    defer alloc.gpa.free(no_uid_watermark);
+    // const no_uid_watermark = try Io.Dir.readFileAlloc(Io.Dir.cwd(), fs.io, "assets/scripts/join_scene_patches/uid_watermark.js", alloc.gpa, Io.Limit.unlimited);
+    // defer alloc.gpa.free(no_uid_watermark);
 
-    const uid_str = try std.fmt.allocPrint(alloc.gpa, "{d}", .{player_id.id});
-    defer alloc.gpa.free(uid_str);
+    // const uid_str = try std.fmt.allocPrint(alloc.gpa, "{d}", .{player_id.id});
+    // defer alloc.gpa.free(uid_str);
 
-    const watermark_js = try std.mem.replaceOwned(u8, alloc.gpa, no_uid_watermark, "{PLR_UID}", uid_str);
-    defer alloc.gpa.free(watermark_js);
-    try conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = watermark_js });
+    // const watermark_js = try std.mem.replaceOwned(u8, alloc.gpa, no_uid_watermark, "{PLR_UID}", uid_str);
+    // defer alloc.gpa.free(watermark_js);
+    // try conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = watermark_js });
 
-    const patch_files = [_][]const u8{
-        "assets/scripts/join_scene_patches/hide_debug_login.js",
-        "assets/scripts/join_scene_patches/goon_camera.js",
-        "assets/scripts/join_scene_patches/camera_bindata.js",
-        // "assets/scripts/join_scene_patches/focus_frame.js", // camera patch v2
-        "assets/scripts/join_scene_patches/censorshipfix.js",
-        "assets/scripts/join_scene_patches/debug_disable.js",
-        "assets/scripts/join_scene_patches/main_watermask_disable.js",
-        "assets/scripts/join_scene_patches/flight_fix.js",
-        "assets/scripts/join_scene_patches/motorcycle.js",
-        "assets/scripts/join_scene_patches/global_spawn.js",
-        "assets/scripts/join_scene_patches/red_dot_remover.js",
-        "assets/scripts/join_scene_patches/chat_limit.js",
-        "assets/scripts/join_scene_patches/lily_is_cute.js",
-    };
+    // const patch_files = [_][]const u8{
+    //     "assets/scripts/join_scene_patches/hide_debug_login.js",
+    //     "assets/scripts/join_scene_patches/goon_camera.js",
+    //     "assets/scripts/join_scene_patches/camera_bindata.js",
+    //     // "assets/scripts/join_scene_patches/focus_frame.js", // camera patch v2
+    //     "assets/scripts/join_scene_patches/censorshipfix.js",
+    //     "assets/scripts/join_scene_patches/debug_disable.js",
+    //     "assets/scripts/join_scene_patches/main_watermask_disable.js",
+    //     "assets/scripts/join_scene_patches/flight_fix.js",
+    //     "assets/scripts/join_scene_patches/motorcycle.js",
+    //     "assets/scripts/join_scene_patches/global_spawn.js",
+    //     "assets/scripts/join_scene_patches/red_dot_remover.js",
+    //     "assets/scripts/join_scene_patches/chat_limit.js",
+    //     "assets/scripts/join_scene_patches/lily_is_cute.js",
+    // };
 
-    for (patch_files) |path| {
-        const content = try Io.Dir.readFileAlloc(Io.Dir.cwd(), fs.io, path, alloc.gpa, Io.Limit.unlimited);
-        defer alloc.gpa.free(content);
-        try conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = content });
-    }
+    // for (patch_files) |path| {
+    //     const content = try Io.Dir.readFileAlloc(Io.Dir.cwd(), fs.io, path, alloc.gpa, Io.Limit.unlimited);
+    //     defer alloc.gpa.free(content);
+    //     try conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = content });
+    // }
 
     // shitty solution for a shitty problem...
     if (event.data.pending_flow) |flow| {
