@@ -597,7 +597,7 @@ pub fn afterSceneJoin(
     fs: *FileSystem,
     assets: *const Assets,
     io: Io,
-    // player_id: PlayerID,
+    player_id: PlayerID,
     alloc: mem.Alloc,
 ) !void {
     try conn.push(alloc.gpa, io, pb.AfterJoinSceneNotify{});
