@@ -13362,6 +13362,32 @@ pub const MotorDiyPb = struct {
     LatestMotorSkinSuit: std.ArrayList(MotorDiyEquippedPb) = .empty,
     SceneInUse: i32 = 0,
 };
+pub const MechaGrowthPb = struct {
+    pub const default: @This() = .{};
+    ModelId: i32 = 0,
+    Level: i32 = 0,
+    SkillLevels: std.ArrayList(MapEntry(i32, i32)) = .empty,
+    LevelsProp: std.ArrayList(MechaLevelPropPb) = .empty,
+    AddProp: std.ArrayList(ArrayIntInt) = .empty,
+    FreeStuntSlots: std.ArrayList(i32) = .empty,
+    DynamicStunts: std.ArrayList(i32) = .empty,
+    UnlockedFreeStunts: std.ArrayList(i32) = .empty,
+    UnlockedDynamicStunts: std.ArrayList(i32) = .empty,
+};
+pub const MechaLevelPropPb = struct {
+    pub const default: @This() = .{};
+    Level: i32 = 0,
+    Prop: std.ArrayList(ArrayIntInt) = .empty,
+};
+pub const MechaGrowthInfoRequest = struct {
+    pub const default: @This() = .{};
+};
+pub const MechaGrowthInfoResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+    Growths: std.ArrayList(MechaGrowthPb) = .empty,
+    ExpItemGainDaily: i32 = 0,
+};
 pub const MechaDyePaintPb = struct {
     pub const default: @This() = .{};
     ZoneColors: std.ArrayList(i32) = .empty,
@@ -13383,6 +13409,36 @@ pub const MechaSuitPb = struct {
     ModelId: i32 = 0,
     Parts: std.ArrayList(i32) = .empty,
     PartPaints: std.ArrayList(MechaPartPaintPb) = .empty,
+};
+pub const MechaPresetPlanPb = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    Name: []const u8 = "",
+    ModelId: i32 = 0,
+    Parts: std.ArrayList(MechaPartPaintPb) = .empty,
+};
+pub const MechaOwnedPb = struct {
+    pub const default: @This() = .{};
+    ModelOwned: std.ArrayList(i32) = .empty,
+    PartOwned: std.ArrayList(i32) = .empty,
+    DyeColorOwned: std.ArrayList(i32) = .empty,
+    ChromaOwned: std.ArrayList(i32) = .empty,
+};
+pub const MechaDiyPb = struct {
+    pub const default: @This() = .{};
+    ModelEquipped: i32 = 0,
+    Suits: std.ArrayList(MechaSuitPb) = .empty,
+    PresetPlans: std.ArrayList(MechaPresetPlanPb) = .empty,
+    Owned: ?MechaOwnedPb = null,
+    SceneUnlocked: std.ArrayList(i32) = .empty,
+};
+pub const MechaDiyInfoRequest = struct {
+    pub const default: @This() = .{};
+};
+pub const MechaDiyInfoResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+    MechaDiy: ?MechaDiyPb = null,
 };
 pub const BirthRoleSelect = struct {
     pub const default: @This() = .{};
@@ -18633,6 +18689,40 @@ pub const TutorialUnlockResponse = struct {
     ErrorCode: ?ErrorCode = null,
     ErrorParams: std.ArrayList([]const u8) = .empty,
     UnLockInfo: ?TutorialInfo = null,
+};
+pub const WanderingTrailsState = enum(i32) {
+    pub const default: @This() = @field(@This(), std.meta.fieldNames(@This())[0]);
+    WanderingTrailsLocked = 0,
+    WanderingTrailsUnlocked = 1,
+    WanderingTrailsCompleted = 2,
+};
+pub const WanderingTrailsZoneInfo = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    State: ?WanderingTrailsState = null,
+    FinishedConditionIds: std.ArrayList(i32) = .empty,
+};
+pub const WanderingTrailsBranchInfo = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    State: ?WanderingTrailsState = null,
+    FinishedConditionIds: std.ArrayList(i32) = .empty,
+};
+pub const WanderingTrailsFunFactInfo = struct {
+    pub const default: @This() = .{};
+    Id: i32 = 0,
+    State: ?WanderingTrailsState = null,
+    UnlockFinishedConditionIds: std.ArrayList(i32) = .empty,
+};
+pub const WanderingTrailsDataRequest = struct {
+    pub const default: @This() = .{};
+};
+pub const WanderingTrailsDataResponse = struct {
+    pub const default: @This() = .{};
+    ErrorCode: ?ErrorCode = null,
+    Zones: std.ArrayList(WanderingTrailsZoneInfo) = .empty,
+    Branches: std.ArrayList(WanderingTrailsBranchInfo) = .empty,
+    FunFacts: std.ArrayList(WanderingTrailsFunFactInfo) = .empty,
 };
 pub const WeaponConsumeItem = struct {
     pub const default: @This() = .{};

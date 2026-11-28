@@ -6063,6 +6063,30 @@ pub const MotorDiyPb = struct {
     pub const LatestMotorSkinSuit_field_number: u32 = 4;
     pub const SceneInUse_field_number: u32 = 5;
 };
+pub const MechaGrowthPb = struct {
+    pub const ModelId_field_number: u32 = 1;
+    pub const Level_field_number: u32 = 2;
+    pub const SkillLevels_field_number: u32 = 3;
+    pub const LevelsProp_field_number: u32 = 4;
+    pub const AddProp_field_number: u32 = 5;
+    pub const FreeStuntSlots_field_number: u32 = 6;
+    pub const DynamicStunts_field_number: u32 = 7;
+    pub const UnlockedFreeStunts_field_number: u32 = 8;
+    pub const UnlockedDynamicStunts_field_number: u32 = 9;
+};
+pub const MechaLevelPropPb = struct {
+    pub const Level_field_number: u32 = 1;
+    pub const Prop_field_number: u32 = 2;
+};
+pub const MechaGrowthInfoRequest = struct {
+    pub const msg_id: u16 = 19955;
+};
+pub const MechaGrowthInfoResponse = struct {
+    pub const msg_id: u16 = 18463;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const Growths_field_number: u32 = 9;
+    pub const ExpItemGainDaily_field_number: u32 = 1;
+};
 pub const MechaDyePaintPb = struct {
     pub const ZoneColors_field_number: u32 = 1;
 };
@@ -6080,6 +6104,33 @@ pub const MechaSuitPb = struct {
     pub const ModelId_field_number: u32 = 1;
     pub const Parts_field_number: u32 = 2;
     pub const PartPaints_field_number: u32 = 3;
+};
+pub const MechaPresetPlanPb = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const Name_field_number: u32 = 2;
+    pub const ModelId_field_number: u32 = 3;
+    pub const Parts_field_number: u32 = 4;
+};
+pub const MechaOwnedPb = struct {
+    pub const ModelOwned_field_number: u32 = 1;
+    pub const PartOwned_field_number: u32 = 2;
+    pub const DyeColorOwned_field_number: u32 = 3;
+    pub const ChromaOwned_field_number: u32 = 4;
+};
+pub const MechaDiyPb = struct {
+    pub const ModelEquipped_field_number: u32 = 1;
+    pub const Suits_field_number: u32 = 2;
+    pub const PresetPlans_field_number: u32 = 3;
+    pub const Owned_field_number: u32 = 4;
+    pub const SceneUnlocked_field_number: u32 = 5;
+};
+pub const MechaDiyInfoRequest = struct {
+    pub const msg_id: u16 = 19088;
+};
+pub const MechaDiyInfoResponse = struct {
+    pub const msg_id: u16 = 28526;
+    pub const ErrorCode_field_number: u32 = 2;
+    pub const MechaDiy_field_number: u32 = 11;
 };
 pub const BirthRoleSelect = struct {
     pub const Year_field_number: u32 = 1;
@@ -10815,6 +10866,31 @@ pub const TutorialUnlockResponse = struct {
     pub const ErrorCode_field_number: u32 = 6;
     pub const ErrorParams_field_number: u32 = 11;
     pub const UnLockInfo_field_number: u32 = 12;
+};
+pub const WanderingTrailsZoneInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const State_field_number: u32 = 2;
+    pub const FinishedConditionIds_field_number: u32 = 3;
+};
+pub const WanderingTrailsBranchInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const State_field_number: u32 = 2;
+    pub const FinishedConditionIds_field_number: u32 = 3;
+};
+pub const WanderingTrailsFunFactInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const State_field_number: u32 = 2;
+    pub const UnlockFinishedConditionIds_field_number: u32 = 3;
+};
+pub const WanderingTrailsDataRequest = struct {
+    pub const msg_id: u16 = 24070;
+};
+pub const WanderingTrailsDataResponse = struct {
+    pub const msg_id: u16 = 20222;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const Zones_field_number: u32 = 11;
+    pub const Branches_field_number: u32 = 10;
+    pub const FunFacts_field_number: u32 = 2;
 };
 pub const WeaponConsumeItem = struct {
     pub const IncId_field_number: u32 = 1;
