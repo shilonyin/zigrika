@@ -27,7 +27,7 @@ const Entity = Scene.Entity;
 const Io = std.Io;
 const lahai_roi_dungeon_id = 906;
 const roulette_slot_count = 8;
-const default_formation_roles = [_]i32{ 1211, 1108, 1506 };
+const default_formation_roles = [_]i32{ 1506, 1512, 1108 };
 
 fn ensureValidFormation(formation_info: *FormationInfo) void {
     const first = &formation_info.formations[0];
@@ -169,7 +169,7 @@ pub fn exploreSkillNotify(alloc: mem.Alloc, scene: *Scene, conn: *Connection, io
     });
 
     const vision_explore_notify: pb.VisionExploreSkillNotify = .{
-        .ExploreSkill = 1001,
+        .ExploreSkill = scene.explore_tools_info.active_explore_skill,
     };
     try conn.push(alloc.gpa, io, pb.ExploreToolAllNotify{
         .ExploreSkill = scene.explore_tools_info.active_explore_skill,
@@ -312,10 +312,8 @@ pub fn onInitialSceneJoin(
             }
             break :blk try list.toOwnedSlice(alloc.gpa);
         };
-        scene.explore_tools_info.active_explore_skill = 1001;
-        scene.explore_tools_info.active_function_skill = 0;
+
         scene.explore_tools_info.motorcycle_roulette = try alloc.gpa.dupe(i32, &[_]i32{ 6001, 6003, 6007, 6011, 6012, 6020, 0, 0 });
-        scene.explore_tools_info.active_motorcycle_skill = 6001;
     }
 
     ensureValidFormation(&scene.formation_info);

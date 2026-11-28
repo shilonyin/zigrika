@@ -1,0 +1,166 @@
+{
+  "PackageVersion": "3.8.0",
+  "ChangeList": "9534983",
+  "CompatibleChangeLists": [],
+  "ResVersions": {
+    "launcher": {
+      "Name": "launcher",
+      "Version": "3.8.0",
+      "IndexSha1": {}
+    },
+    "resource": {
+      "Name": "resource",
+      "Version": "3.8.13",
+      "IndexSha1": {
+        "3.8.1": "13C895A8F6CB81BDCCBD154C11828757F0D6C492",
+        "3.8.2": "D0333703D3699006CC6B1826A98C8C636833598A",
+        "3.8.3": "1672727CEDC9543CD65B48559866306EC05D3B9C",
+        "3.8.4": "32554579AA92B9541B67FA1C589C49E9E53FE622",
+        "3.8.6": "2C8C0D92E82781B1D3E911B7726610D9BB352E82",
+        "3.8.7": "7F9CC34D267FB42F7934F8553D451762BE96C8AF",
+        "3.8.8": "00713B6A5FE084E24461CD17C1ADA5FDBD7B1250",
+        "3.8.10": "210286F47F8D0B5AD65D00B5565981765E5AF498",
+        "3.8.12": "E09A7E0E0080B472A16A4D71D9E28A10ED6EC96F",
+        "3.8.13": "2EA592DFC24415D8994B7838006068176E5F8CAA"
+      }
+    },
+    "en": {
+      "Name": "en",
+      "Version": "3.8.0",
+      "IndexSha1": {}
+    },
+    "ja": {
+      "Name": "ja",
+      "Version": "3.8.0",
+      "IndexSha1": {}
+    },
+    "ko": {
+      "Name": "ko",
+      "Version": "3.8.0",
+      "IndexSha1": {}
+    },
+    "zh": {
+      "Name": "zh",
+      "Version": "3.8.0",
+      "IndexSha1": {}
+    },
+    "Option_Pack_DianDaoTa": {
+      "Name": "Option_Pack_DianDaoTa",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "F9A95524482816F2A40777750BC2321666A3A1BC"
+      }
+    },
+    "Option_Pack_HaiDiShiYanChang": {
+      "Name": "Option_Pack_HaiDiShiYanChang",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "F64976DE9A110FCCA594B9847738E55F27BC82AA"
+      }
+    },
+    "Option_Pack_HHA_Underground": {
+      "Name": "Option_Pack_HHA_Underground",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "D1E2586D0784AFEF263682FF9FBEB3F31A65AA45"
+      }
+    },
+    "Option_Pack_HL": {
+      "Name": "Option_Pack_HL",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "38D6CB35ACC706D6DFE80DD8D31B7056C37136DB"
+      }
+    },
+    "Option_Pack_JK_Underground": {
+      "Name": "Option_Pack_JK_Underground",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "6438009B952E87F93F1958E467C0C414F5E09702"
+      }
+    },
+    "Option_Pack_LGN": {
+      "Name": "Option_Pack_LGN",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "A65956B21D3DECF99A82F27CD090F4D5420F5AAA"
+      }
+    },
+    "Option_Pack_LY": {
+      "Name": "Option_Pack_LY",
+      "Version": "3.8.13",
+      "IndexSha1": {
+        "3.8.0": "A43FDCD3541DC633BB4AC80B00821731030635DF",
+        "3.8.1": "0FEDC1EEC18C0493B0424B82249008ADA44F7F02",
+        "3.8.2": "7A466BAF0CA5D47B4DABEC24B9E0AEB3CF9BE6A6",
+        "3.8.3": "228DD4650B15FB62BF3CFD076922105D059DECFB",
+        "3.8.5": "F2E37345B4B98231D1085078D68CBCD8CA3A1052",
+        "3.8.8": "DDF3AE8D5D111B316DAB5D8B699EC28D418FC7C2",
+        "3.8.10": "4A862346C4318276B184F48252BEA5186B6000CD",
+        "3.8.12": "3313EAAB8CB0CA75FE679778520C7282B25242F3",
+        "3.8.13": "F7EE5E943C5169C7B4EF659B97123B6CF930B317"
+      }
+    },
+    "Option_Pack_MZ": {
+      "Name": "Option_Pack_MZ",
+      "Version": "3.8.13",
+      "IndexSha1": {
+        "3.8.0": "BFB9E1712800CF7F016D4278A0A032B42F2AE3DD",
+        "3.8.1": "20CAD63CA13D09C7E03F11ACA7BFA62700BF62F4",
+        "3.8.2": "6C64811711DB46A5D4459A085E7969DD1C3D279D",
+        "3.8.3": "B6D6818EC013C2FC260A604B31841981A6DEA17D",
+        "3.8.4": "F1422E6A7A0E48A76F6D6509F75CC4FAF493689C",
+        "3.8.5": "90F85425C136E45A1AC8C1DE0FADE702788218DD",
+        "3.8.6": "E19BC60E1E39F508B856A215E9F20D587BBEAF51",
+        "3.8.7": "D34BC48BD7EB204FC35A384796E886EB76D316BA",
+        "3.8.8": "8D1BED2D71D762AA3EC1DDFFA7F9984973FF0EC1",
+        "3.8.10": "8787542B3ABAC2CFB7BD60A79C08C4ABABE957B9",
+        "3.8.12": "C5E9EE317B57C5A87AF797DC3BF4D6A15BA607FA",
+        "3.8.13": "04A27204C66CF3FC057B1D2AAA6B158173A2121B"
+      }
+    },
+    "Option_Pack_QQ": {
+      "Name": "Option_Pack_QQ",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "AEC83A91CE1384D5A7FE5A56D50C0CE3D92127BF"
+      }
+    },
+    "Option_Pack_RLG": {
+      "Name": "Option_Pack_RLG",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "24461A40820C103E8F86B18FFAFFE30FBCEE5654"
+      }
+    },
+    "Option_Pack_SuiBo": {
+      "Name": "Option_Pack_SuiBo",
+      "Version": "3.8.0",
+      "IndexSha1": {
+        "3.8.0": "D963D608EA75113C41FC2A49E86EC04FB38F4F5F"
+      }
+    },
+    "Option_Pack_WXSG": {
+      "Name": "Option_Pack_WXSG",
+      "Version": "3.8.10",
+      "IndexSha1": {
+        "3.8.0": "E59595C3FA574E5BA65DE60BD9C322505A612D9C",
+        "3.8.1": "64A3033827593ABD8C9196FB45B6B731B1C1A512",
+        "3.8.3": "1B0F42F29F7892FA60D9605F1D51EAD11F96E253",
+        "3.8.6": "26F6E9D40EBD86D998C31F4FFF7036D63148269B",
+        "3.8.8": "16D0A731F2FD500447FCD8F092AE0856FF4E5005",
+        "3.8.10": "6E42E414320F8862B008DAF98C6621B524C2638D"
+      }
+    },
+    "Option_Pack_Xueyuan": {
+      "Name": "Option_Pack_Xueyuan",
+      "Version": "3.8.13",
+      "IndexSha1": {
+        "3.8.0": "B0CA63F139C6565F88A789A76CCFE8CF79BD0498",
+        "3.8.1": "0317DFD3E9C52F2338E621B6A15589D9EBB657EA",
+        "3.8.13": "DBD4FA1BD6B27409EC284DD4B9D76BDFA576A78C"
+      }
+    }
+  },
+  "UpdateTime": 1795245288
+}

@@ -1,7 +1,7 @@
 .{
-    .name = .zigrika,
+    .name = .zizzy,
     .version = "0.0.1",
     .minimum_zig_version = "0.16.0",
     .paths = .{""},
-    .fingerprint = 0xeb11dece3f690b25,
+    .fingerprint = 0x960102982890f726,
 }

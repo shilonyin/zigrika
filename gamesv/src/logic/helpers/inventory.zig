@@ -32,6 +32,10 @@ pub fn addDefaultProgressionItems(info: *InventoryInfo, gpa: std.mem.Allocator, 
         try ensureNormalItem(info, gpa, entry.TpItemId, 777);
     }
 
+    for (assets.tables.motor_scene.items) |scene| {
+        if (scene.UnlockItem != 0) try ensureNormalItem(info, gpa, scene.UnlockItem, 1);
+    }
+
     try addDefaultEchoMaterials(info, gpa, assets);
 }
 

@@ -1,4 +1,5 @@
 setTimeout(() => {
+  const UE = require("ue");
   const { Builder } = require("../RunTimeLibs/FlatBuffers/builder");
   const { ByteBuffer } = require("../RunTimeLibs/FlatBuffers/byte-buffer");
   const {
@@ -78,6 +79,30 @@ setTimeout(() => {
   );
 
   const MAX_ID = 9;
+
+  const LT_DIRECTION = MAX_ID + 13;
+  const LT_HL_HUE = MAX_ID + 14;
+  const LT_HL_SAT = MAX_ID + 15;
+  const LT_HL_VAL = MAX_ID + 16;
+  const LT_SH_HUE = MAX_ID + 17;
+  const LT_SH_SAT = MAX_ID + 18;
+  const LT_SH_VAL = MAX_ID + 19;
+  const LT_RM_HUE = MAX_ID + 20;
+  const LT_RM_SAT = MAX_ID + 21;
+  const LT_RM_VAL = MAX_ID + 22;
+
+  const LIGHTING_VALUE_TYPES = new Set([
+    LT_DIRECTION,
+    LT_HL_HUE,
+    LT_HL_SAT,
+    LT_HL_VAL,
+    LT_SH_HUE,
+    LT_SH_SAT,
+    LT_SH_VAL,
+    LT_RM_HUE,
+    LT_RM_SAT,
+    LT_RM_VAL,
+  ]);
 
   const make_photo_setup = (buf) =>
     PhotoSetup.getRootAsPhotoSetup(new ByteBuffer(buf));
@@ -407,7 +432,102 @@ setTimeout(() => {
       change_value: 0.1,
       is_local_storage: false,
     }),
+    build_entry({
+      id: MAX_ID + 14,
+      value_type: LT_DIRECTION,
+      name: "CUSTOM_Light Direction",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 15,
+      value_type: LT_HL_HUE,
+      name: "CUSTOM_Highlight Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 16,
+      value_type: LT_HL_SAT,
+      name: "CUSTOM_Highlight Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 17,
+      value_type: LT_HL_VAL,
+      name: "CUSTOM_Highlight Val",
+      type: 1,
+      value_range: [0, 3, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 18,
+      value_type: LT_SH_HUE,
+      name: "CUSTOM_Shadow Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 19,
+      value_type: LT_SH_SAT,
+      name: "CUSTOM_Shadow Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 20,
+      value_type: LT_SH_VAL,
+      name: "CUSTOM_Shadow Val",
+      type: 1,
+      value_range: [0, 3, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 21,
+      value_type: LT_RM_HUE,
+      name: "CUSTOM_Rim Hue",
+      type: 1,
+      value_range: [0, 360, 0],
+      change_value: 1,
+      digits: 0,
+      unit: "°",
+    }),
+    build_entry({
+      id: MAX_ID + 22,
+      value_type: LT_RM_SAT,
+      name: "CUSTOM_Rim Sat",
+      type: 1,
+      value_range: [0, 1, 0],
+      change_value: 0.01,
+      digits: 2,
+    }),
+    build_entry({
+      id: MAX_ID + 23,
+      value_type: LT_RM_VAL,
+      name: "CUSTOM_Rim Val",
+      type: 1,
+      value_range: [0, 5, 1],
+      change_value: 0.05,
+      digits: 2,
+    }),
   ];
+  globalThis.__lighting_extra_entries = extra_entries;
 
   const get_vt = (e) =>
     typeof e.valueType === "function" ? e.valueType() : e.ValueType;
@@ -579,4 +699,229 @@ setTimeout(() => {
       return orig(id, ...args);
     }
   )(photograph_config.GetPhotoSetupConfigById.bind(photograph_config));
+
+  const {
+    configPhotoMontageBySkinIdAndMainAnimInstanceType,
+  } = require("../Core/Define/ConfigQuery/PhotoMontageBySkinIdAndMainAnimInstanceType.js");
+
+  const orig_GetConfigList =
+    configPhotoMontageBySkinIdAndMainAnimInstanceType.GetConfigList.bind(
+      configPhotoMontageBySkinIdAndMainAnimInstanceType,
+    );
+
+  const syntheticMontageRegistry = new Map();
+  const scanCache = new Map();
+  const cleanResultsCache = new Map();
+
+  function buildInjectedEntries(skinId, mainAnimInstanceType, existing) {
+    const samplePath = existing[0]?.MontagePath ?? existing[0]?.montagepath?.();
+    if (!samplePath) return [];
+
+    const commonAnimMatch = samplePath.match(
+      /^(\/Game\/Aki\/Character\/Role\/[^/]+\/[^/]+\/CommonAnim\/)/,
+    );
+    if (!commonAnimMatch) return [];
+
+    const gameAnimDir = commonAnimMatch[1];
+
+    let contentDir;
+    try {
+      contentDir = UE.BlueprintPathsLibrary.ProjectContentDir().replace(
+        /\\/g,
+        "/",
+      );
+      if (!contentDir.endsWith("/")) contentDir += "/";
+    } catch {
+      return [];
+    }
+
+    const diskAnimDir = contentDir + gameAnimDir.replace("/Game/", "");
+
+    let files;
+    try {
+      files = UE.KuroStaticLibrary.GetFilesRecursive(
+        diskAnimDir,
+        "*.uasset",
+        true,
+        false,
+      );
+    } catch {
+      return [];
+    }
+
+    if (!files || files.Num() === 0) return [];
+
+    const normalizeAssetPath = (path) =>
+      String(path ?? "")
+        .replace(/\\/g, "/")
+        .replace(/\.uasset$/i, "")
+        .replace(/\.[^/.]+$/, "");
+
+    const animationKey = (path) => {
+      const normalized = normalizeAssetPath(path);
+      const commonIdx = normalized.indexOf("/CommonAnim/");
+      const relative =
+        commonIdx !== -1
+          ? normalized.slice(commonIdx + "/CommonAnim/".length)
+          : normalized.split("/").pop();
+
+      return (relative.split("/").pop() ?? "")
+        .replace(/^AM_/, "")
+        .toLowerCase();
+    };
+
+    const existingPaths = new Set(
+      existing.map((e) =>
+        normalizeAssetPath(e.MontagePath ?? e.montagepath?.()),
+      ),
+    );
+
+    const existingIds = new Set(existing.map((e) => e.Id ?? e.id?.()));
+
+    const roleId = existing[0].RoleId ?? existing[0].roleid?.();
+    let syntheticId = 900000000 + (skinId % 100000) * 1000;
+    let sortIndex = 100;
+
+    const existingAnimationTypes = new Map();
+
+    for (const entry of existing) {
+      const path = entry.MontagePath ?? entry.montagepath?.();
+      if (!path) continue;
+
+      const assetName = normalizeAssetPath(path).split("/").pop() ?? "";
+      const key = animationKey(path);
+      const isMontage = assetName.startsWith("AM_");
+      const previous = existingAnimationTypes.get(key);
+
+      if (!previous || (isMontage && !previous.isMontage)) {
+        existingAnimationTypes.set(key, { isMontage });
+      }
+    }
+
+    const candidates = [];
+
+    for (let i = 0; i < files.Num(); i++) {
+      const diskPath = files.Get(i).replace(/\\/g, "/");
+
+      if (diskPath.includes("/UiAnim/")) continue;
+
+      const contentIdx = diskPath.indexOf("Content/");
+      if (contentIdx === -1) continue;
+
+      const relPath = diskPath
+        .slice(contentIdx + "Content/".length)
+        .replace(/\.uasset$/i, "");
+
+      const gamePath = "/Game/" + relPath;
+      const assetName = gamePath.split("/").pop() ?? "";
+      const assetPath = `${gamePath}.${assetName}`;
+
+      if (existingPaths.has(normalizeAssetPath(assetPath))) continue;
+
+      candidates.push({
+        assetPath,
+        assetName,
+        key: animationKey(assetPath),
+        isMontage: assetName.startsWith("AM_"),
+      });
+    }
+
+    const preferred = new Map();
+
+    for (const candidate of candidates) {
+      const existingType = existingAnimationTypes.get(candidate.key);
+
+      if (existingType?.isMontage && !candidate.isMontage) continue;
+
+      const previous = preferred.get(candidate.key);
+
+      if (!previous || (candidate.isMontage && !previous.isMontage)) {
+        preferred.set(candidate.key, candidate);
+      }
+    }
+
+    const injected = [];
+
+    for (const { assetPath, assetName, isMontage } of preferred.values()) {
+      const displayName =
+        "CUSTOM_" + assetName + (isMontage ? " [Montage]" : " [Sequence]");
+
+      while (existingIds.has(syntheticId)) syntheticId++;
+      const id = syntheticId++;
+      const currentSort = sortIndex++;
+
+      const entry = {
+        Id: id,
+        id: () => id,
+        RoleId: roleId,
+        roleid: () => roleId,
+        SkinId: skinId,
+        skinid: () => skinId,
+        Sort: currentSort,
+        sort: () => currentSort,
+        Morph: 0,
+        morph: () => 0,
+        MainAnimInstanceType: mainAnimInstanceType,
+        mainaniminstancetype: () => mainAnimInstanceType,
+        Name: displayName,
+        name: () => displayName,
+        IsLoop: true,
+        isloop: () => true,
+        MontagePath: assetPath,
+        montagepath: () => assetPath,
+        IconType: 0,
+        icontype: () => 0,
+        MotionType: 0,
+        motiontype: () => 0,
+        UnLockConditionGroup: 0,
+        unlockconditiongroup: () => 0,
+        ConditionTipsId: "",
+        conditiontipsid: () => "",
+      };
+
+      syntheticMontageRegistry.set(id, entry);
+      existingIds.add(id);
+      injected.push(entry);
+    }
+
+    return injected;
+  }
+
+  configPhotoMontageBySkinIdAndMainAnimInstanceType.GetConfigList = function (
+    skinId,
+    mainAnimInstanceType,
+    useCache,
+  ) {
+    const cacheKey = `${skinId}_${mainAnimInstanceType}`;
+    let cleanResults = cleanResultsCache.get(cacheKey);
+    if (!cleanResults) {
+      cleanResults =
+        orig_GetConfigList(skinId, mainAnimInstanceType, false) ?? [];
+      cleanResultsCache.set(cacheKey, cleanResults);
+    }
+
+    if (cleanResults.length === 0) return cleanResults;
+
+    if (!scanCache.has(skinId)) {
+      const injected = buildInjectedEntries(
+        skinId,
+        mainAnimInstanceType,
+        cleanResults,
+      );
+      scanCache.set(skinId, injected);
+    }
+
+    const injected = scanCache.get(skinId);
+    return injected.length > 0 ? [...cleanResults, ...injected] : cleanResults;
+  };
+
+  const photographConfig = ConfigManager.PhotographConfig;
+  const _orig_GetPhotoMontageConfig =
+    photographConfig.GetPhotoMontageConfig.bind(photographConfig);
+  photographConfig.GetPhotoMontageConfig = function (id) {
+    if (syntheticMontageRegistry.has(id)) {
+      return syntheticMontageRegistry.get(id);
+    }
+    return _orig_GetPhotoMontageConfig(id);
+  };
 }, 0);

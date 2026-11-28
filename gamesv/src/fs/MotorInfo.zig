@@ -39,6 +39,7 @@ level: i32 = 1,
 exp: i32 = 0,
 rewarded_max_level: i32 = 0,
 tree_in_use: i32 = 0,
+scene_in_use: i32 = 0,
 daily_exp_gain: i32 = 0,
 daily_exp_limit: i32 = 0,
 tech_nodes: []TechNode = &.{},
@@ -54,8 +55,16 @@ equipped_decorations: []i32 = &.{},
 presets: []Preset = &.{},
 next_preset_id: i32 = 1,
 
+pub fn defaultSceneId(assets: *const Assets) i32 {
+    for (assets.tables.motor_scene.items) |scene| {
+        if (scene.DefaultFlag) return scene.Id;
+    }
+    return 0;
+}
+
 pub fn isEmpty(info: MotorInfo) bool {
-    return info.tech_nodes.len == 0 and
+    return info.scene_in_use == 0 and
+        info.tech_nodes.len == 0 and
         info.task_nodes.len == 0 and
         info.owned_skins.len == 0 and
         info.owned_stickers.len == 0 and
@@ -96,6 +105,7 @@ pub fn addDefaults(info: *MotorInfo, gpa: Allocator, assets: *const Assets) !voi
         0
     else
         assets.tables.motor_tech_tree.items[0].Id;
+    info.scene_in_use = defaultSceneId(assets);
 
     for (assets.tables.motor_tech.items) |tech| {
         const level: i32 = @intCast(@min(@as(usize, @intCast(@max(tech.InitLevel, 0))), tech.TechLv.len));

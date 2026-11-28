@@ -35,6 +35,7 @@ pub fn processConnection(
 pub const Path = enum {
     @"/health",
     @"/api/login",
+    @"/api/CopyUserLogin", // 1 more example of kuro games being the most retarded piece of shit company there is like holy shit what the fuck is this for
 };
 
 fn serveRequest(
@@ -63,7 +64,7 @@ fn serveRequest(
 
     switch (path) {
         .@"/health" => response = .{ .status = .OK },
-        .@"/api/login" => {
+        .@"/api/login", .@"/api/CopyUserLogin" => {
             const parameters = parseQuery(LoginParameters, request.query) catch |err| {
                 log.warn("bad request: {t}, query string: '{s}'", .{ err, request.query });
                 response = .bad_request;
@@ -96,6 +97,8 @@ const LoginParameters = struct {
     userData: i32,
     deviceId: ?[]const u8,
     loginTraceId: ?[]const u8,
+    sourceAccount: ?[]const u8,
+    copyUserLoginMode: ?i32,
 };
 
 fn parseQuery(comptime Repr: type, query: []const u8) !Repr {

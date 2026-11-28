@@ -6,6 +6,7 @@ const Transaction = @import("../handlers.zig").Transaction;
 const Connection = @import("../Connection.zig");
 const MotorInfo = @import("../../fs/MotorInfo.zig");
 const PlayerMotorComponent = @import("../../logic/component/player/PlayerMotorComponent.zig");
+const PlayerInventoryComponent = @import("../../logic/component/player/PlayerInventoryComponent.zig");
 const PlayerRoleComponent = @import("../../logic/component/player/PlayerRoleComponent.zig");
 const Scene = @import("../../logic/Scene.zig");
 const Assets = @import("../../data/Assets.zig");
@@ -508,6 +509,7 @@ fn buildMotorDiy(motor_comp: *PlayerMotorComponent, alloc: mem.Alloc) !pb.MotorD
             .FrameEquipped = motor_comp.info.equipped_frame,
         },
         .MotorOutlookPreset = try buildCleanPresetList(motor_comp, alloc),
+        .SceneInUse = motor_comp.info.scene_in_use,
     };
 }
 
@@ -548,6 +550,33 @@ pub fn onMotorDiyInfoRequest(
     txn.respond(.{
         .ErrorCode = .Success,
         .MotorDiy = try buildMotorDiy(motor_comp, alloc),
+    });
+}
+
+pub fn onMotorUseSceneRequest(
+    txn: *Transaction(pb.MotorUseSceneRequest),
+    alloc: mem.Alloc,
+    fs: *FileSystem,
+    motor_comp: *PlayerMotorComponent,
+    inventory_comp: *PlayerInventoryComponent,
+    assets: *const Assets,
+) !void {
+    const scene = assets.tables.motor_scene.getDataById(txn.message.SceneId) orelse {
+        txn.respond(.{ .ErrorCode = .MotorSceneCfgNotFound });
+        return;
+    };
+
+    if (scene.UnlockItem != 0 and inventory_comp.info.normalItemCount(scene.UnlockItem) <= 0) {
+        txn.respond(.{ .ErrorCode = .RequestParamError });
+        return;
+    }
+
+    motor_comp.info.scene_in_use = scene.Id;
+    try motor_comp.save(fs, alloc.arena);
+
+    txn.respond(.{
+        .ErrorCode = .Success,
+        .SceneInUse = scene.Id,
     });
 }
 

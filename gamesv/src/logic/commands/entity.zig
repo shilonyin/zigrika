@@ -259,7 +259,7 @@ fn publishDebugSpawn(
     try conn.push(alloc.gpa, io, pb.JSPatchNotify{
         .Content = try std.fmt.allocPrint(
             alloc.arena,
-            "globalThis.__zigrikaSetEntitySourceMap?.({d},{d},{s},{d});",
+            "globalThis.__zizzySetEntitySourceMap?.({d},{d},{s},{d});",
             .{ config_id, source_map_id, if (repeat_boss) "true" else "false", entity.net_id },
         ),
     });
@@ -277,7 +277,7 @@ fn removeClientDebugSpawnOwner(
 ) void {
     const content = std.fmt.allocPrint(
         alloc.arena,
-        "globalThis.__zigrikaRemoveEntitySourceOwner?.({d},{d});",
+        "globalThis.__zizzyRemoveEntitySourceOwner?.({d},{d});",
         .{ config_id, net_id },
     ) catch return;
     conn.push(alloc.gpa, io, pb.JSPatchNotify{ .Content = content }) catch {};

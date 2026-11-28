@@ -1,0 +1,114 @@
+{
+  "default": {
+    "CdnEvalCfg": {
+      "Broadband": {
+        "Shuffle": false,
+        "EvalTime": 3,
+        "SkipSize": 180
+      },
+      "Cellular": {
+        "Shuffle": false,
+        "EvalTime": 3,
+        "SkipSize": 90
+      }
+    },
+    "CdnUrl": [
+      {
+        "url": "http://127.0.0.1:5500/",
+        "weight": "100"
+      },
+      {
+        "url": "https://cdn-aws-hw-mc.aki-game.net/prod/client/",
+        "weight": "0"
+      }
+    ],
+    "CdnScoreCfg": {
+      "UsedCandidate": "legacy_linear",
+      "Candidates": [
+        {
+          "Name": "legacy_linear",
+          "Steps": [
+            {
+              "Let": "speedScore",
+              "Op": "mul",
+              "A": "speed",
+              "B": 1
+            },
+            {
+              "Let": "priceCost",
+              "Op": "mul",
+              "A": "weight",
+              "B": 1
+            },
+            {
+              "Let": "score",
+              "Op": "sub",
+              "A": "speedScore",
+              "B": "priceCost"
+            }
+          ],
+          "Output": "score",
+          "Order": "desc"
+        }
+      ]
+    },
+    "SecondaryUrl": [],
+    "PriceRatio": 1,
+    "SpeedRatio": 1,
+    "GachaUrl": {
+      "GachaRecord": "http://127.0.0.1:10001/gacha/record",
+      "GachaPoolDetail": "http://127.0.0.1:10001/gacha/detail"
+    },
+    "LogReport": {
+      "name": "aki-upload-log-1319073642",
+      "region": "dev-reversedrooms"
+    },
+    "PackageUpdateDescUrl": {
+      "MainUrl": "http://127.0.0.1:10001/force_update/UpdateDesc.html",
+      "SubUrl": "http://127.0.0.1:10001/force_update/UpdateDesc.html"
+    },
+    "ParallelPackageDescUrl": {
+      "MainUrl": "http://127.0.0.1:10001/force_update/OptionalUpdate.json",
+      "SubUrl": "http://127.0.0.1:10001/force_update/OptionalUpdate.json"
+    },
+    "PackageUpdateUrl": {
+      "MainUrl": "http://127.0.0.1:10001/force_update/UpdateJs.html",
+      "SubUrl": "http://127.0.0.1:10001/force_update/UpdateJs.html"
+    },
+    "GARUrl": "http://127.0.0.1:10001",
+    "TDCfg": {
+      "AppID": "bf3f44edc6cf43c582e347ba660876c0",
+      "URL": "http://127.0.0.1:10001/TDCfg"
+    },
+    "GmOpen": false,
+    "RptOpen": false,
+    "IosAuditFirstDownloadTip": false,
+    "SDKEnvironment": {
+      "PS5": "Product"
+    },
+    "NoticeUrl": "http://127.0.0.1:10001/notice",
+    "MixUri": "zXGBurT1FHY5eBpEhgbCw7n85imvi3XR",
+    "ResUri": "zXGBurT1FHY5eBpEhgbCw7n85imvi3XR",
+    "GrayBox": {
+      "Items": []
+    },
+    "LoginServers": [
+      {
+        "id": "76402e5b20be2c39f095a152090afddc",
+        "ip": "http://127.0.0.1:10001",
+        "name": "zizzy"
+      }
+    ],
+    "UdpPort": [
+      7777
+    ],
+    "PrivateServers": {
+      "enable": false,
+      "serverUrl": ""
+    }
+  },
+  "p1": {
+    "IosAuditFirstDownloadTip": false
+  },
+  "ModifyTime": 1799054678
+}

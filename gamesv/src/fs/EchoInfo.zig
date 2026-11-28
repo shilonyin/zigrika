@@ -100,6 +100,7 @@ pub fn toProto(item: EchoInfo, incr_id: i32, arena: Allocator) !pb.PhantomItem {
     return .{
         .Id = item.id,
         .IncrId = incr_id,
+        .StackCount = 1,
         .FuncValue = item.func_value,
         .PhantomLevel = item.level,
         .PhantomExp = item.exp,

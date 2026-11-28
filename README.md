@@ -1,8 +1,9 @@
-# Zigrika
-Server Emulator for Wuthering Waves targeting 3.8 BETA (3.7 LIVE on `lts`).
+# zizzy
+Server Emulator for Wuthering Waves targeting 3.8 LIVE
 ![title](assets/img/screenshot.png)
 
 # Features
+- Gacha
 - Exploration
 - Working Characters
 
@@ -16,27 +17,27 @@ More features are actively being worked on, so stay tuned!
 
 ## Setup
 ### BinData Setup
-1. Go to [BinData repository's releases](https://git.xeondev.com/WavyRooms/zigrika-bindata/releases) and grab the latest release corresponding to the server's/client's version.
-2. Go to `assets` in `zigrika` and delete the old BinData folder if there is one.
+1. Go to [BinData repository's releases](https://git.xeondev.com/WavyRooms/bindata/releases) and grab the latest release corresponding to the server's/client's version.
+2. Go to `assets` in `zizzy` and delete the old BinData folder if there is one.
 3. Put the zip in `assets` and unzip it, it should create a BinData folder.
 4. Delete the zip.
 
-It should be "zigrika/assets/BinData" if done correctly.
+It should be "zizzy/assets/BinData" if done correctly.
 ### Building from source
 Make sure Git is installed before running the commands below.
 
 #### Linux
 ```sh
-git clone https://git.xeondev.com/WavyRooms/zigrika
-cd zigrika
+git clone https://git.xeondev.com/WavyRooms/zizzy
+cd zizzy
 . ./envrc # In case you don't have zig installed, `envrc` can do this for you.
 zig build serve-all
 ```
 #### Windows
 ```sh
-git clone https://git.xeondev.com/WavyRooms/zigrika
-cd zigrika
-.\start-zigrika.cmd
+git clone https://git.xeondev.com/WavyRooms/zizzy
+cd zizzy
+.\start-zizzy.cmd
 ```
 
 ### Logging in

@@ -5774,6 +5774,15 @@ pub const MotorUseSkinResponse = struct {
     pub const msg_id: u16 = 22488;
     pub const ErrorCode_field_number: u32 = 9;
 };
+pub const MotorUseSceneRequest = struct {
+    pub const msg_id: u16 = 15459;
+    pub const SceneId_field_number: u32 = 14;
+};
+pub const MotorUseSceneResponse = struct {
+    pub const msg_id: u16 = 26625;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const SceneInUse_field_number: u32 = 1;
+};
 pub const MotorChangeOutlookRequest = struct {
     pub const msg_id: u16 = 27172;
     pub const StickerEquipped_field_number: u32 = 15;

@@ -16,6 +16,40 @@ fn appendUnlockedMusicIds(assets: *const Assets, arena: std.mem.Allocator) !std.
     return ids;
 }
 
+fn appendAlbumTimeInfos(assets: *const Assets, arena: std.mem.Allocator) !std.ArrayList(pb.PhonographAlbumTimeInfo) {
+    var albums: std.ArrayList(pb.PhonographAlbumTimeInfo) = .empty;
+    for (assets.tables.phonograph_music.items) |music| {
+        for (music.Album) |album_id| {
+            var index: ?usize = null;
+            for (albums.items, 0..) |album, i| {
+                if (album.AlbumId == album_id) {
+                    index = i;
+                    break;
+                }
+            }
+
+            const album_index = index orelse blk: {
+                try albums.append(arena, .{ .AlbumId = album_id });
+                break :blk albums.items.len - 1;
+            };
+            try albums.items[album_index].MusicIds.append(arena, music.Id);
+        }
+    }
+
+    for (assets.tables.phonograph_album.items) |album| {
+        if (!std.mem.eql(u8, album.Title, "MotorMusicFavourite")) continue;
+
+        for (albums.items) |existing| {
+            if (existing.AlbumId == album.Id) break;
+        } else {
+            try albums.append(arena, .{ .AlbumId = album.Id });
+        }
+        break;
+    }
+
+    return albums;
+}
+
 fn containsId(ids: []const i32, id: i32) bool {
     for (ids) |existing| {
         if (existing == id) return true;
@@ -34,16 +68,22 @@ fn appendFavoriteMusicIds(arena: std.mem.Allocator, source: []const i32, valid_i
 
 pub fn onGetMusicInfoRequest(
     txn: *Transaction(pb.GetMusicInfoRequest),
+    music_comp: *PlayerMusicComponent,
     assets: *const Assets,
     alloc: mem.Alloc,
 ) !void {
     const music_ids = try appendUnlockedMusicIds(assets, alloc.arena);
+    const album_time_infos = try appendAlbumTimeInfos(assets, alloc.arena);
+    const favorite_music_ids = try appendFavoriteMusicIds(
+        alloc.arena,
+        music_comp.info.favorite_music_ids,
+        music_ids.items,
+    );
 
     txn.respond(.{
         .ErrorCode = .Success,
-        // TODO: fix this later
-        // .TotalMusicIds = music_ids,
-        .CollectMusicIds = music_ids,
+        .AlbumTimeInfos = album_time_infos,
+        .CollectMusicIds = favorite_music_ids,
     });
 }
 

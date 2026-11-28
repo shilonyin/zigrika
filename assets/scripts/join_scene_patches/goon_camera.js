@@ -121,6 +121,30 @@ setTimeout(() => {
     RouletteExploreSkillController,
   } = require("Game/Module/Roulette/RouletteExploreSkillController.js");
 
+  const LT_DIRECTION = MAX_ID + 13;
+  const LT_HL_HUE = MAX_ID + 14;
+  const LT_HL_SAT = MAX_ID + 15;
+  const LT_HL_VAL = MAX_ID + 16;
+  const LT_SH_HUE = MAX_ID + 17;
+  const LT_SH_SAT = MAX_ID + 18;
+  const LT_SH_VAL = MAX_ID + 19;
+  const LT_RM_HUE = MAX_ID + 20;
+  const LT_RM_SAT = MAX_ID + 21;
+  const LT_RM_VAL = MAX_ID + 22;
+
+  const LIGHTING_VALUE_TYPES = new Set([
+    LT_DIRECTION,
+    LT_HL_HUE,
+    LT_HL_SAT,
+    LT_HL_VAL,
+    LT_SH_HUE,
+    LT_SH_SAT,
+    LT_SH_VAL,
+    LT_RM_HUE,
+    LT_RM_SAT,
+    LT_RM_VAL,
+  ]);
+
   RouletteExploreSkillController.tFm = () => {
     ControllerHolder_1.ControllerHolder.PhotographController.TryOpenPhotograph(
       0,
@@ -528,6 +552,7 @@ setTimeout(() => {
   }
 
   let photo_mode_active = false;
+  let lightingActor = undefined;
 
   const orig_play_sequence_purely =
     LevelSequencePlayer.prototype.PlaySequencePurely;
@@ -671,6 +696,11 @@ setTimeout(() => {
     if (seq.jio?.State === 3) {
       UiManager_1.UiManager.OpenView("PlotSubtitleView");
     }
+
+    if (lightingActor?.IsValid()) {
+      UE.KuroActorManager.DestroyActor(lightingActor);
+      lightingActor = undefined;
+    }
   };
 
   const toggle_photo_mode = (_, state) => {
@@ -750,6 +780,34 @@ setTimeout(() => {
     return cam;
   };
 
+  let photoAnimationStartTransform = undefined;
+
+  function capturePhotoAnimationStart(entity) {
+    const actor = entity?.Entity?.GetComponent(3)?.Actor;
+    if (!actor?.IsValid()) return;
+
+    const location = actor.K2_GetActorLocation();
+    const rotation = actor.K2_GetActorRotation();
+
+    photoAnimationStartTransform = {
+      entity,
+      actor,
+      location: new UE.VectorDouble(location.X, location.Y, location.Z),
+      rotation: new UE.Rotator(rotation.Pitch, rotation.Yaw, rotation.Roll),
+    };
+  }
+
+  function resetPhotoAnimationPosition(entity) {
+    const saved = photoAnimationStartTransform;
+    if (!saved || !entity?.Valid) return;
+
+    const actor = entity.Entity?.GetComponent(3)?.Actor;
+    if (!actor?.IsValid()) return;
+
+    actor.K2_SetActorLocation(saved.location, false, undefined, true);
+    actor.K2_SetActorRotation(saved.rotation, false, undefined, true);
+  }
+
   const _superOnAfterShow =
     PhotographView_1.PhotographView.prototype.OnAfterShow;
 
@@ -758,6 +816,9 @@ setTimeout(() => {
     dilate_time(0);
     detach_sequence();
     detach_plot_camera();
+
+    const entity = ModelManager_1.ModelManager.SceneTeamModel.GetCurrentEntity;
+    capturePhotoAnimationStart(entity);
   };
 
   let last_recorded_style =
@@ -833,6 +894,13 @@ setTimeout(() => {
       t,
       void 0,
     );
+    lightingActor = ActorSystem_1.ActorSystem.Spawn(
+      UE.BP_CameraEffect_C.StaticClass(),
+      new UE.TransformDouble(),
+      undefined,
+    );
+    lightingActor.SetTickableWhenPaused(true);
+    lightingActor.SetActorTickEnabled(true);
 
     // photographer.prototype.MoveUp = function () {
     //   return;
@@ -1613,6 +1681,75 @@ setTimeout(() => {
       await this.UNd.RefreshByDataAsync(i, !0));
   };
 
+  PhotographController_1.PhotographController.PlayPhotoMontageByPath =
+    function (o, t, i) {
+      if (!t) return;
+
+      const assetName = t.split("/").pop()?.split(".")[0] ?? "";
+
+      if (assetName.startsWith("AM_")) {
+        const model = ModelManager_1.ModelManager.PhotographModel;
+        this.PWi(model.PlayMontageEntity);
+        model.PlayMontageEntity = o;
+
+        ResourceSystem_1.ResourceSystem.LoadAsync(
+          t,
+          UE.AnimMontage,
+          (montage) => {
+            if (!montage?.IsValid() || !o?.Valid) return;
+
+            resetPhotoAnimationPosition(o);
+
+            const animInstance = o.Entity.GetComponent(196).MainAnimInstance;
+
+            if (i) animInstance.OnMontageEnded.Add(this.Kue);
+
+            animInstance.OnMontageEnded.Add((endedMontage, interrupted) => {
+              if (
+                endedMontage?.GetName() === montage.GetName() &&
+                photo_mode_active === true
+              ) {
+                resetPhotoAnimationPosition(o);
+              }
+            });
+
+            animInstance.Montage_Play(montage);
+          },
+          100,
+          "Ui.PhotographUi",
+        );
+
+        return;
+      }
+
+      ResourceSystem_1.ResourceSystem.LoadAsync(
+        t,
+        UE.AnimationAsset,
+        (seq) => {
+          if (!seq?.IsValid() || !o?.Valid) return;
+
+          const animInstance = o.Entity?.GetComponent(196)?.MainAnimInstance;
+
+          if (!animInstance) return;
+
+          resetPhotoAnimationPosition(o);
+
+          const result = animInstance.PlaySlotAnimationAsDynamicMontage(
+            seq,
+            new UE.FName("DefaultSlot"),
+            0.0,
+            0.15,
+            1.0,
+            1,
+          );
+
+          logger.log("SeqTest:", assetName, "result:", result);
+        },
+        100,
+        "Ui.PhotographUi",
+      );
+    };
+
   PhotographView_1.PhotographView.prototype.dSl = function (t) {
     let e;
 
@@ -1899,6 +2036,7 @@ setTimeout(() => {
     });
 
     for (const a of sorted) {
+      if (LIGHTING_VALUE_TYPES.has(a.ValueType)) continue;
       if ((a.ValueType !== 2 || this.Tfm === 0) && (!r || a.IsShowInPS5)) {
         const a_id = typeof a.id === "function" ? a.id() : a.Id;
         o.push(this.gQi(a_id, a.ValueType, a.Type));
@@ -2231,6 +2369,66 @@ setTimeout(() => {
           GameSettingsUtils_1.GameSettingsUtils.ApplyBloomEnable(
             e == true || e === 1 ? 1 : 0,
           );
+          break;
+        case LT_DIRECTION:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照方向(水平)"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_HL_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照亮部Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_SH_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照暗部Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_HUE:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Hue"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_SAT:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Saturation"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
+          break;
+        case LT_RM_VAL:
+          if (lightingActor?.IsValid()) {
+            lightingActor["角色光照边缘光Value"] = e;
+            lightingActor.UpdateCharacterLight();
+          }
       }
     };
 
@@ -2276,9 +2474,20 @@ setTimeout(() => {
     this._Qi(t === 1);
     this.uQi(t === 0);
     this.cQi(t === 2);
-    // this.w1_(t === 3);
+    this.w1_(t === 3);
   };
-  PhotographSetupView.prototype.R1_ = function () {};
+  PhotographSetupView.prototype.R1_ = async function () {
+    const pending = [];
+    const entries = globalThis.__lighting_extra_entries ?? [];
+    const sorted_lighting = [...entries]
+      .filter((a) => LIGHTING_VALUE_TYPES.has(a.ValueType))
+      .sort((a, b) => a.Id - b.Id);
+
+    for (const cfg of sorted_lighting) {
+      pending.push(this.gQi(cfg.Id, cfg.ValueType, cfg.Type));
+    }
+    await Promise.all(pending);
+  };
   PhotographSetupView.prototype.OnBeforeDestroy = function () {
     this.sQi();
     this.aQi();
@@ -2350,12 +2559,12 @@ setTimeout(() => {
   };
 
   PhotographSetupView.prototype.w1_ = function (t) {
-    this.E1_.SetActive(t);
-    if (t) {
-      this.Xva?.PlayInEditor();
-    } else {
-      this.b1_(false);
+    for (const [vt, item] of this.kKi) {
+      if (LIGHTING_VALUE_TYPES.has(vt)) {
+        item.SetActive(t);
+      }
     }
+    if (t) this.Xva?.PlayInEditor();
   };
 
   // FightPhotographView.prototype.OnAfterHide = function () {

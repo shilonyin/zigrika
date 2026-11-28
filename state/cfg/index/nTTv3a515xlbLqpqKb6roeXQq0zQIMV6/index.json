@@ -66,10 +66,12 @@
       {
         "id": "76402e5b20be2c39f095a152090afddc",
         "ip": "http://127.0.0.1:10001",
-        "name": "Zigrika"
+        "name": "zizzy"
       }
     ],
-    "UdpPort": [7777],
+    "UdpPort": [
+      7777
+    ],
     "PrivateServers": {
       "enable": false,
       "serverUrl": ""
