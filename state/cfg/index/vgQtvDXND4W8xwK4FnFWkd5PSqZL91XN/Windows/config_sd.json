@@ -1,0 +1,49 @@
+{
+  "PackageVersion": "4.0.0",
+  "ChangeList": "",
+  "CompatibleChangeLists": [],
+  "ResVersions": {
+    "launcher": {
+      "Name": "launcher",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "resource": {
+      "Name": "resource",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "en": {
+      "Name": "en",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "ja": {
+      "Name": "ja",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "ko": {
+      "Name": "ko",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    "zh": {
+      "Name": "zh",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}

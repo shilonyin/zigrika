@@ -1,0 +1,53 @@
+{
+  "PackageVersion": "4.0.0",
+  "ChangeList": "9672083",
+  "CompatibleChangeLists": [],
+  "ResVersions": {
+    "launcher": {
+      "Name": "launcher",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "resource": {
+      "Name": "resource",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "en": {
+      "Name": "en",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "54BDE22B4EF741F119DD13494C8A2A378F3255C2"
+      }
+    },
+    "ja": {
+      "Name": "ja",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "382666E876CF0101E6C55A7DE53E6CAE15B2CF98"
+      }
+    },
+    "ko": {
+      "Name": "ko",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "6F488D676B32556093C85691703D2ED11E0A5F55"
+      }
+    },
+    "zh": {
+      "Name": "zh",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "670169C90285FB0D09ED8F5629DDA3120FE4382E"
+      }
+    },
+    "ManifestAggregated": {
+      "Name": "ManifestAggregated",
+      "Version": "4.0.0",
+      "IndexSha1": {
+        "4.0.0": "00F7C2A6D8F8B2D63996BD5534AC8D30E3094777"
+      }
+    }
+  },
+  "UpdateTime": 1795866603
+}

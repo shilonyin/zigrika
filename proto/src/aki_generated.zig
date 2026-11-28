@@ -42,13 +42,13 @@ pub const AddCountItemInfo = struct {
     pub const IncrId_field_number: u32 = 3;
 };
 pub const ItemLockRequest = struct {
-    pub const msg_id: u16 = 26312;
-    pub const ItemId_field_number: u32 = 13;
-    pub const IncrId_field_number: u32 = 4;
+    pub const msg_id: u16 = 15008;
+    pub const ItemId_field_number: u32 = 5;
+    pub const IncrId_field_number: u32 = 11;
 };
 pub const ItemLockResponse = struct {
-    pub const msg_id: u16 = 22732;
-    pub const ErrorCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 21764;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const RewardItemInfo = struct {
     pub const ShowPlanId_field_number: u32 = 1;
@@ -57,53 +57,53 @@ pub const RewardItemInfo = struct {
     pub const IncrId_field_number: u32 = 4;
 };
 pub const ItemRewardNotify = struct {
-    pub const msg_id: u16 = 22096;
-    pub const DropId_field_number: u32 = 2;
-    pub const Reason_field_number: u32 = 14;
-    pub const Magnification_field_number: u32 = 4;
-    pub const DropFrom_field_number: u32 = 9;
-    pub const RewardItems_field_number: u32 = 7;
+    pub const msg_id: u16 = 29445;
+    pub const DropId_field_number: u32 = 7;
+    pub const Reason_field_number: u32 = 1;
+    pub const Magnification_field_number: u32 = 14;
+    pub const DropFrom_field_number: u32 = 6;
+    pub const RewardItems_field_number: u32 = 10;
 };
 pub const RewardItemInfoList = struct {
     pub const ItemList_field_number: u32 = 1;
 };
 pub const NormalItemRequest = struct {
-    pub const msg_id: u16 = 17423;
+    pub const msg_id: u16 = 18882;
 };
 pub const NormalItemResponse = struct {
-    pub const msg_id: u16 = 22771;
-    pub const NormalItemList_field_number: u32 = 8;
+    pub const msg_id: u16 = 17824;
+    pub const NormalItemList_field_number: u32 = 3;
 };
 pub const NormalItemUpdateNotify = struct {
-    pub const msg_id: u16 = 27265;
-    pub const NormalItemList_field_number: u32 = 8;
-    pub const NoTips_field_number: u32 = 4;
+    pub const msg_id: u16 = 24142;
+    pub const NormalItemList_field_number: u32 = 4;
+    pub const NoTips_field_number: u32 = 14;
 };
 pub const NormalItemAddNotify = struct {
-    pub const msg_id: u16 = 24714;
-    pub const NormalItemList_field_number: u32 = 1;
-    pub const NoTips_field_number: u32 = 15;
+    pub const msg_id: u16 = 20615;
+    pub const NormalItemList_field_number: u32 = 5;
+    pub const NoTips_field_number: u32 = 9;
     pub const Reason_field_number: u32 = 12;
 };
 pub const WeaponItemRequest = struct {
-    pub const msg_id: u16 = 28901;
+    pub const msg_id: u16 = 25867;
 };
 pub const WeaponItemResponse = struct {
-    pub const msg_id: u16 = 24074;
-    pub const WeaponItemList_field_number: u32 = 10;
+    pub const msg_id: u16 = 24350;
+    pub const WeaponItemList_field_number: u32 = 2;
 };
 pub const WeaponItemAddNotify = struct {
-    pub const msg_id: u16 = 22519;
-    pub const WeaponItemList_field_number: u32 = 2;
-    pub const AddFromRole_field_number: u32 = 7;
-    pub const Reason_field_number: u32 = 5;
+    pub const msg_id: u16 = 26478;
+    pub const WeaponItemList_field_number: u32 = 8;
+    pub const AddFromRole_field_number: u32 = 3;
+    pub const Reason_field_number: u32 = 10;
 };
 pub const WeaponItemRemoveNotify = struct {
-    pub const msg_id: u16 = 19935;
-    pub const WeaponItemIncrIdList_field_number: u32 = 7;
+    pub const msg_id: u16 = 19768;
+    pub const WeaponItemIncrIdList_field_number: u32 = 8;
 };
 pub const PhantomItemRequest = struct {
-    pub const msg_id: u16 = 24954;
+    pub const msg_id: u16 = 15670;
 };
 pub const RolePhantomEquipInfo = struct {
     pub const RoleId_field_number: u32 = 1;
@@ -115,27 +115,27 @@ pub const RolePhantomPropInfo = struct {
     pub const AddProp_field_number: u32 = 3;
 };
 pub const PhantomItemResponse = struct {
-    pub const msg_id: u16 = 24418;
-    pub const PhantomItemList_field_number: u32 = 9;
-    pub const EquipInfoList_field_number: u32 = 15;
-    pub const PropInfo_field_number: u32 = 4;
-    pub const MaxCost_field_number: u32 = 2;
-    pub const PhantomSkinList_field_number: u32 = 6;
-    pub const DirectRefineWeekTimes_field_number: u32 = 5;
+    pub const msg_id: u16 = 20277;
+    pub const PhantomItemList_field_number: u32 = 6;
+    pub const EquipInfoList_field_number: u32 = 3;
+    pub const PropInfo_field_number: u32 = 12;
+    pub const MaxCost_field_number: u32 = 1;
+    pub const PhantomSkinList_field_number: u32 = 5;
+    pub const DirectRefineWeekTimes_field_number: u32 = 15;
 };
 pub const PhantomItemAddNotify = struct {
-    pub const msg_id: u16 = 25657;
+    pub const msg_id: u16 = 19009;
     pub const PhantomItemList_field_number: u32 = 15;
-    pub const Reason_field_number: u32 = 7;
+    pub const Reason_field_number: u32 = 13;
 };
 pub const PhantomItemRemoveNotify = struct {
-    pub const msg_id: u16 = 15222;
-    pub const PhantomItemIncrIdList_field_number: u32 = 11;
+    pub const msg_id: u16 = 23961;
+    pub const PhantomItemIncrIdList_field_number: u32 = 13;
 };
 pub const ItemFuncValueUpdateNotify = struct {
-    pub const msg_id: u16 = 25472;
-    pub const IncrId_field_number: u32 = 5;
-    pub const FuncValue_field_number: u32 = 15;
+    pub const msg_id: u16 = 25010;
+    pub const IncrId_field_number: u32 = 3;
+    pub const FuncValue_field_number: u32 = 7;
 };
 pub const WeaponItem = struct {
     pub const Id_field_number: u32 = 1;
@@ -172,11 +172,11 @@ pub const PhantomPropInfo = struct {
     pub const Value_field_number: u32 = 2;
 };
 pub const ItemPkgOpenNotify = struct {
-    pub const msg_id: u16 = 17095;
-    pub const OpenPkg_field_number: u32 = 9;
+    pub const msg_id: u16 = 23188;
+    pub const OpenPkg_field_number: u32 = 6;
 };
 pub const ValidTimeItemRequest = struct {
-    pub const msg_id: u16 = 17241;
+    pub const msg_id: u16 = 17800;
 };
 pub const ValidTimeItem = struct {
     pub const Id_field_number: u32 = 1;
@@ -185,8 +185,8 @@ pub const ValidTimeItem = struct {
     pub const ExpireTime_field_number: u32 = 4;
 };
 pub const ValidTimeItemResponse = struct {
-    pub const msg_id: u16 = 16298;
-    pub const ItemList_field_number: u32 = 12;
+    pub const msg_id: u16 = 24683;
+    pub const ItemList_field_number: u32 = 1;
 };
 pub const RobotRoleInfo = struct {
     pub const RoleId_field_number: u32 = 1;
@@ -195,25 +195,25 @@ pub const RobotRoleInfo = struct {
     pub const RoleEquipmentPropData_field_number: u32 = 4;
 };
 pub const RobotRolePropRequest = struct {
-    pub const msg_id: u16 = 29283;
-    pub const RoleIds_field_number: u32 = 13;
+    pub const msg_id: u16 = 16206;
+    pub const RoleIds_field_number: u32 = 4;
 };
 pub const RobotRolePropResponse = struct {
-    pub const msg_id: u16 = 16928;
-    pub const Error_field_number: u32 = 5;
-    pub const RobotRoleInfo_field_number: u32 = 1;
+    pub const msg_id: u16 = 21978;
+    pub const Error_field_number: u32 = 6;
+    pub const RobotRoleInfo_field_number: u32 = 11;
 };
 pub const ItemDeprecateRequest = struct {
-    pub const msg_id: u16 = 20767;
-    pub const ItemId_field_number: u32 = 1;
-    pub const IncrId_field_number: u32 = 12;
+    pub const msg_id: u16 = 29617;
+    pub const ItemId_field_number: u32 = 13;
+    pub const IncrId_field_number: u32 = 2;
 };
 pub const ItemDeprecateResponse = struct {
-    pub const msg_id: u16 = 28866;
-    pub const ErrorCode_field_number: u32 = 6;
+    pub const msg_id: u16 = 20832;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const AccessPathTimeServerConfigRequest = struct {
-    pub const msg_id: u16 = 28506;
+    pub const msg_id: u16 = 17988;
 };
 pub const AccessPathTimeServerConfig = struct {
     pub const Id_field_number: u32 = 1;
@@ -221,57 +221,57 @@ pub const AccessPathTimeServerConfig = struct {
     pub const EndTime_field_number: u32 = 3;
 };
 pub const AccessPathTimeServerConfigResponse = struct {
-    pub const msg_id: u16 = 22626;
-    pub const AccessPathTimeServerConfig_field_number: u32 = 4;
+    pub const msg_id: u16 = 17253;
+    pub const AccessPathTimeServerConfig_field_number: u32 = 10;
 };
 pub const DErrorResult = struct {
     pub const ErrorCode_field_number: u32 = 1;
     pub const ErrorParams_field_number: u32 = 2;
 };
 pub const PbGetRoleListNotify = struct {
-    pub const msg_id: u16 = 23798;
-    pub const RoleList_field_number: u32 = 5;
+    pub const msg_id: u16 = 17182;
+    pub const RoleList_field_number: u32 = 6;
 };
 pub const PbUpLevelRoleRequest = struct {
-    pub const msg_id: u16 = 17360;
-    pub const RoleId_field_number: u32 = 14;
-    pub const ItemList_field_number: u32 = 5;
+    pub const msg_id: u16 = 22518;
+    pub const RoleId_field_number: u32 = 9;
+    pub const ItemList_field_number: u32 = 2;
 };
 pub const PbUpLevelRoleResponse = struct {
-    pub const msg_id: u16 = 24873;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const RoleId_field_number: u32 = 10;
-    pub const Exp_field_number: u32 = 13;
-    pub const Level_field_number: u32 = 14;
-    pub const ItemMap_field_number: u32 = 8;
+    pub const msg_id: u16 = 23120;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const RoleId_field_number: u32 = 11;
+    pub const Exp_field_number: u32 = 14;
+    pub const Level_field_number: u32 = 4;
+    pub const ItemMap_field_number: u32 = 15;
 };
 pub const PbOverRoleRequest = struct {
-    pub const msg_id: u16 = 17152;
-    pub const RoleId_field_number: u32 = 7;
+    pub const msg_id: u16 = 19795;
+    pub const RoleId_field_number: u32 = 13;
 };
 pub const PbOverRoleResponse = struct {
-    pub const msg_id: u16 = 25986;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const RoleId_field_number: u32 = 6;
-    pub const Breakthrough_field_number: u32 = 1;
+    pub const msg_id: u16 = 18578;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const RoleId_field_number: u32 = 2;
+    pub const Breakthrough_field_number: u32 = 5;
 };
 pub const PbUpLevelSkillRequest = struct {
-    pub const msg_id: u16 = 25868;
-    pub const RoleId_field_number: u32 = 2;
-    pub const SkillId_field_number: u32 = 12;
-    pub const UseBox_field_number: u32 = 9;
+    pub const msg_id: u16 = 19397;
+    pub const RoleId_field_number: u32 = 13;
+    pub const SkillId_field_number: u32 = 14;
+    pub const UseBox_field_number: u32 = 15;
 };
 pub const PbUpLevelSkillResponse = struct {
-    pub const msg_id: u16 = 26023;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const RoleId_field_number: u32 = 10;
-    pub const SkillInfo_field_number: u32 = 1;
+    pub const msg_id: u16 = 27981;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const RoleId_field_number: u32 = 7;
+    pub const SkillInfo_field_number: u32 = 5;
 };
 pub const PbRolePropsNotify = struct {
-    pub const msg_id: u16 = 17579;
-    pub const RoleId_field_number: u32 = 14;
-    pub const BaseProp_field_number: u32 = 10;
-    pub const AddProp_field_number: u32 = 1;
+    pub const msg_id: u16 = 27346;
+    pub const RoleId_field_number: u32 = 1;
+    pub const BaseProp_field_number: u32 = 3;
+    pub const AddProp_field_number: u32 = 10;
 };
 pub const ArrayIntInt = struct {
     pub const Key_field_number: u32 = 1;
@@ -313,9 +313,9 @@ pub const RoleInfo = struct {
     pub const EnableSelfBgm_field_number: u32 = 22;
 };
 pub const PbRoleSkillLevelNotify = struct {
-    pub const msg_id: u16 = 16361;
-    pub const RoleId_field_number: u32 = 12;
-    pub const SkillInfo_field_number: u32 = 6;
+    pub const msg_id: u16 = 20474;
+    pub const RoleId_field_number: u32 = 8;
+    pub const SkillInfo_field_number: u32 = 5;
 };
 pub const SkillEffect = struct {
     pub const Level_field_number: u32 = 1;
@@ -326,155 +326,155 @@ pub const OneSkillEffect = struct {
     pub const Desc_field_number: u32 = 3;
 };
 pub const RoleLevelUpViewRequest = struct {
-    pub const msg_id: u16 = 21169;
-    pub const RoleId_field_number: u32 = 2;
+    pub const msg_id: u16 = 23782;
+    pub const RoleId_field_number: u32 = 12;
     pub const MaxItemId_field_number: u32 = 3;
-    pub const ItemList_field_number: u32 = 9;
+    pub const ItemList_field_number: u32 = 11;
 };
 pub const RoleLevelUpViewResponse = struct {
-    pub const msg_id: u16 = 17361;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const Level_field_number: u32 = 2;
-    pub const LevelExpInfo_field_number: u32 = 7;
-    pub const Exp_field_number: u32 = 14;
-    pub const AddExp_field_number: u32 = 8;
-    pub const FinalProp_field_number: u32 = 15;
-    pub const CostList_field_number: u32 = 3;
-    pub const OverflowList_field_number: u32 = 13;
-    pub const ItemList_field_number: u32 = 9;
+    pub const msg_id: u16 = 25230;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const Level_field_number: u32 = 14;
+    pub const LevelExpInfo_field_number: u32 = 3;
+    pub const Exp_field_number: u32 = 15;
+    pub const AddExp_field_number: u32 = 2;
+    pub const FinalProp_field_number: u32 = 9;
+    pub const CostList_field_number: u32 = 8;
+    pub const OverflowList_field_number: u32 = 10;
+    pub const ItemList_field_number: u32 = 13;
 };
 pub const RoleBreakThroughViewRequest = struct {
-    pub const msg_id: u16 = 22171;
-    pub const RoleId_field_number: u32 = 8;
+    pub const msg_id: u16 = 22819;
+    pub const RoleId_field_number: u32 = 11;
 };
 pub const RoleBreakThroughViewResponse = struct {
-    pub const msg_id: u16 = 29247;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const LevelLimit_field_number: u32 = 14;
+    pub const msg_id: u16 = 23460;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const LevelLimit_field_number: u32 = 13;
     pub const UnLockSkillId_field_number: u32 = 9;
-    pub const CostList_field_number: u32 = 8;
-    pub const RewardList_field_number: u32 = 11;
-    pub const FinalProp_field_number: u32 = 2;
+    pub const CostList_field_number: u32 = 11;
+    pub const RewardList_field_number: u32 = 1;
+    pub const FinalProp_field_number: u32 = 4;
     pub const IsConditionFinish_field_number: u32 = 15;
 };
 pub const RoleSkillLevelUpViewRequest = struct {
-    pub const msg_id: u16 = 28071;
-    pub const RoleId_field_number: u32 = 12;
-    pub const SkillId_field_number: u32 = 8;
+    pub const msg_id: u16 = 18473;
+    pub const RoleId_field_number: u32 = 15;
+    pub const SkillId_field_number: u32 = 9;
 };
 pub const RoleSkillLevelUpViewResponse = struct {
-    pub const msg_id: u16 = 23907;
+    pub const msg_id: u16 = 19547;
     pub const ErrorCode_field_number: u32 = 2;
     pub const SkillEffectList_field_number: u32 = 12;
-    pub const CostList_field_number: u32 = 6;
+    pub const CostList_field_number: u32 = 3;
 };
 pub const RoleSkillViewRequest = struct {
-    pub const msg_id: u16 = 22013;
-    pub const RoleId_field_number: u32 = 7;
-    pub const SkillId_field_number: u32 = 3;
+    pub const msg_id: u16 = 25314;
+    pub const RoleId_field_number: u32 = 1;
+    pub const SkillId_field_number: u32 = 10;
 };
 pub const RoleSkillViewResponse = struct {
-    pub const msg_id: u16 = 17396;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const SkillEffectList_field_number: u32 = 4;
-    pub const PreSkillEffectList_field_number: u32 = 1;
-    pub const IsConditionFinish_field_number: u32 = 3;
+    pub const msg_id: u16 = 28376;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const SkillEffectList_field_number: u32 = 6;
+    pub const PreSkillEffectList_field_number: u32 = 12;
+    pub const IsConditionFinish_field_number: u32 = 13;
 };
 pub const RoleActivateSkillRequest = struct {
-    pub const msg_id: u16 = 17616;
-    pub const RoleId_field_number: u32 = 6;
-    pub const SkillNodeId_field_number: u32 = 1;
+    pub const msg_id: u16 = 21550;
+    pub const RoleId_field_number: u32 = 12;
+    pub const SkillNodeId_field_number: u32 = 9;
 };
 pub const RoleActivateSkillResponse = struct {
-    pub const msg_id: u16 = 17055;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const RoleId_field_number: u32 = 11;
-    pub const SkillInfo_field_number: u32 = 2;
+    pub const msg_id: u16 = 15009;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const RoleId_field_number: u32 = 5;
+    pub const SkillInfo_field_number: u32 = 10;
 };
 pub const RoleSkillNodeNotify = struct {
-    pub const msg_id: u16 = 24848;
-    pub const RoleId_field_number: u32 = 11;
-    pub const SkillNodeState_field_number: u32 = 6;
+    pub const msg_id: u16 = 19963;
+    pub const RoleId_field_number: u32 = 14;
+    pub const SkillNodeState_field_number: u32 = 10;
 };
 pub const ResonantChainUnlockRequest = struct {
-    pub const msg_id: u16 = 17339;
-    pub const RoleId_field_number: u32 = 1;
+    pub const msg_id: u16 = 15231;
+    pub const RoleId_field_number: u32 = 7;
 };
 pub const ResonantChainUnlockResponse = struct {
-    pub const msg_id: u16 = 21735;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const RoleId_field_number: u32 = 10;
-    pub const ResonantChainGroupIndex_field_number: u32 = 11;
+    pub const msg_id: u16 = 28622;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const RoleId_field_number: u32 = 1;
+    pub const ResonantChainGroupIndex_field_number: u32 = 4;
 };
 pub const RoleSexChangeRequest = struct {
-    pub const msg_id: u16 = 17543;
-    pub const Sex_field_number: u32 = 7;
+    pub const msg_id: u16 = 21755;
+    pub const Sex_field_number: u32 = 2;
 };
 pub const RoleSexChangeResponse = struct {
-    pub const msg_id: u16 = 23208;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const Sex_field_number: u32 = 15;
+    pub const msg_id: u16 = 27894;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const Sex_field_number: u32 = 8;
 };
 pub const RoleElementChangeRequest = struct {
-    pub const msg_id: u16 = 29639;
-    pub const ElementType_field_number: u32 = 2;
+    pub const msg_id: u16 = 17226;
+    pub const ElementType_field_number: u32 = 6;
 };
 pub const RoleElementChangeResponse = struct {
-    pub const msg_id: u16 = 17531;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 17262;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const RoleChangeNotify = struct {
-    pub const msg_id: u16 = 18718;
-    pub const SourceRoleId_field_number: u32 = 5;
-    pub const RoleInfo_field_number: u32 = 2;
+    pub const msg_id: u16 = 15440;
+    pub const SourceRoleId_field_number: u32 = 11;
+    pub const RoleInfo_field_number: u32 = 5;
 };
 pub const RoleChangeUnlockNotify = struct {
-    pub const msg_id: u16 = 20322;
-    pub const UnlockRoleIds_field_number: u32 = 3;
-    pub const NextAllowChangeTime_field_number: u32 = 14;
+    pub const msg_id: u16 = 20853;
+    pub const UnlockRoleIds_field_number: u32 = 7;
+    pub const NextAllowChangeTime_field_number: u32 = 11;
 };
 pub const RoleSkinChangeRequest = struct {
-    pub const msg_id: u16 = 26398;
-    pub const RoleId_field_number: u32 = 9;
-    pub const SkinId_field_number: u32 = 8;
-    pub const IsWearWeaponSkin_field_number: u32 = 4;
+    pub const msg_id: u16 = 15511;
+    pub const RoleId_field_number: u32 = 2;
+    pub const SkinId_field_number: u32 = 11;
+    pub const IsWearWeaponSkin_field_number: u32 = 15;
 };
 pub const RoleSkinChangeResponse = struct {
-    pub const msg_id: u16 = 27229;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 16387;
+    pub const ErrorCode_field_number: u32 = 1;
 };
 pub const UnlockRoleSkinListRequest = struct {
-    pub const msg_id: u16 = 26601;
+    pub const msg_id: u16 = 19809;
 };
 pub const UnlockRoleSkinListResponse = struct {
-    pub const msg_id: u16 = 15433;
-    pub const RoleSkinList_field_number: u32 = 11;
+    pub const msg_id: u16 = 24527;
+    pub const RoleSkinList_field_number: u32 = 9;
 };
 pub const UnlockRoleSkinListNofity = struct {
-    pub const msg_id: u16 = 20442;
-    pub const RoleSkinList_field_number: u32 = 3;
+    pub const msg_id: u16 = 15606;
+    pub const RoleSkinList_field_number: u32 = 12;
 };
 pub const RoleOperateSelfBgmRequest = struct {
-    pub const msg_id: u16 = 19564;
-    pub const RoleId_field_number: u32 = 15;
-    pub const IsOpen_field_number: u32 = 3;
+    pub const msg_id: u16 = 29441;
+    pub const RoleId_field_number: u32 = 8;
+    pub const IsOpen_field_number: u32 = 1;
 };
 pub const RoleOperateSelfBgmResponse = struct {
-    pub const msg_id: u16 = 25411;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const RoleId_field_number: u32 = 3;
-    pub const IsOpen_field_number: u32 = 4;
+    pub const msg_id: u16 = 19750;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const RoleId_field_number: u32 = 5;
+    pub const IsOpen_field_number: u32 = 8;
 };
 pub const RoleDevelopConfigRequest = struct {
-    pub const msg_id: u16 = 29877;
+    pub const msg_id: u16 = 22622;
     aVersion: ?union(enum) {
     } = null,
-    pub const Version_field_number: u32 = 2;
+    pub const Version_field_number: u32 = 8;
 };
 pub const RoleDevelopConfigResponse = struct {
-    pub const msg_id: u16 = 23021;
-    pub const Configs_field_number: u32 = 2;
-    pub const ErrorCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 16500;
+    pub const Configs_field_number: u32 = 10;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const RoleDevelopConfigs = struct {
     pub const DevPropsList_field_number: u32 = 1;
@@ -515,37 +515,37 @@ pub const SpecialGachaPair = struct {
     pub const GachaId_field_number: u32 = 2;
 };
 pub const RoleConfigInfoNotify = struct {
-    pub const msg_id: u16 = 18911;
-    pub const RoleConfigs_field_number: u32 = 14;
+    pub const msg_id: u16 = 21082;
+    pub const RoleConfigs_field_number: u32 = 1;
 };
 pub const RoleConfigInfo = struct {
     pub const RoleId_field_number: u32 = 1;
     pub const SkillBranch_field_number: u32 = 2;
 };
 pub const RoleSkillBranchModifyRequest = struct {
-    pub const msg_id: u16 = 26316;
-    pub const RoleId_field_number: u32 = 14;
-    pub const SkillBranch_field_number: u32 = 15;
+    pub const msg_id: u16 = 18270;
+    pub const RoleId_field_number: u32 = 6;
+    pub const SkillBranch_field_number: u32 = 9;
 };
 pub const RoleSkillBranchModifyResponse = struct {
-    pub const msg_id: u16 = 23107;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 19894;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const RoleConfigInfoUpdateNotify = struct {
-    pub const msg_id: u16 = 16265;
-    pub const RoleConfigs_field_number: u32 = 12;
+    pub const msg_id: u16 = 23308;
+    pub const RoleConfigs_field_number: u32 = 2;
 };
 pub const RoleSkillQuickLevelUpRequest = struct {
-    pub const msg_id: u16 = 29438;
-    pub const RoleId_field_number: u32 = 11;
-    pub const SkillId_field_number: u32 = 1;
-    pub const TargetLevel_field_number: u32 = 7;
-    pub const UseBox_field_number: u32 = 5;
+    pub const msg_id: u16 = 21741;
+    pub const RoleId_field_number: u32 = 4;
+    pub const SkillId_field_number: u32 = 6;
+    pub const TargetLevel_field_number: u32 = 10;
+    pub const UseBox_field_number: u32 = 11;
 };
 pub const RoleSkillQuickLevelUpResponse = struct {
-    pub const msg_id: u16 = 24928;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const RoleInfo_field_number: u32 = 7;
+    pub const msg_id: u16 = 23241;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const RoleInfo_field_number: u32 = 1;
 };
 pub const TeamRecommendRoleInfo = struct {
     pub const RoleId_field_number: u32 = 1;
@@ -564,18 +564,18 @@ pub const TeamRecommendRole = struct {
     pub const Teams_field_number: u32 = 2;
 };
 pub const TeamRecommendRequest = struct {
-    pub const msg_id: u16 = 19191;
+    pub const msg_id: u16 = 24257;
 };
 pub const TeamRecommendResponse = struct {
-    pub const msg_id: u16 = 16900;
-    pub const TeamRecommendList_field_number: u32 = 8;
+    pub const msg_id: u16 = 29920;
+    pub const TeamRecommendList_field_number: u32 = 6;
 };
 pub const SecGetReportData2FlowRequest = struct {
-    pub const msg_id: u16 = 23542;
-    pub const ReportData_field_number: u32 = 7;
+    pub const msg_id: u16 = 21829;
+    pub const ReportData_field_number: u32 = 1;
 };
 pub const SecGetReportData2FlowResponse = struct {
-    pub const msg_id: u16 = 20463;
+    pub const msg_id: u16 = 23527;
     pub const Error_field_number: u32 = 12;
 };
 pub const Vector = struct {
@@ -728,31 +728,31 @@ pub const AchievementGroupInfo = struct {
     pub const AchievementEntryList_field_number: u32 = 2;
 };
 pub const AchievementInfoRequest = struct {
-    pub const msg_id: u16 = 22315;
+    pub const msg_id: u16 = 23333;
 };
 pub const AchievementInfoResponse = struct {
-    pub const msg_id: u16 = 19753;
-    pub const AchievementGroupInfoList_field_number: u32 = 12;
-    pub const AchievementFinishedStar_field_number: u32 = 10;
-    pub const FinishedAchievementNum_field_number: u32 = 2;
+    pub const msg_id: u16 = 22380;
+    pub const AchievementGroupInfoList_field_number: u32 = 4;
+    pub const AchievementFinishedStar_field_number: u32 = 8;
+    pub const FinishedAchievementNum_field_number: u32 = 3;
 };
 pub const UpdateAchievementInfoRequest = struct {
-    pub const msg_id: u16 = 28975;
+    pub const msg_id: u16 = 28259;
 };
 pub const UpdateAchievementInfoResponse = struct {
-    pub const msg_id: u16 = 22115;
+    pub const msg_id: u16 = 28639;
     pub const ErrorCode_field_number: u32 = 2;
-    pub const AchievementEntryList_field_number: u32 = 11;
+    pub const AchievementEntryList_field_number: u32 = 12;
 };
 pub const LevelEventNotify = struct {
-    pub const msg_id: u16 = 27631;
-    pub const PlayerId_field_number: u32 = 6;
-    pub const IncId_field_number: u32 = 12;
-    pub const GameCtx_field_number: u32 = 1;
+    pub const msg_id: u16 = 20238;
+    pub const PlayerId_field_number: u32 = 7;
+    pub const IncId_field_number: u32 = 13;
+    pub const GameCtx_field_number: u32 = 8;
     pub const TotalCount_field_number: u32 = 2;
-    pub const StartIndex_field_number: u32 = 8;
-    pub const EndIndex_field_number: u32 = 10;
-    pub const NeedFinishReq_field_number: u32 = 11;
+    pub const StartIndex_field_number: u32 = 9;
+    pub const EndIndex_field_number: u32 = 12;
+    pub const NeedFinishReq_field_number: u32 = 10;
 };
 pub const GameCtxPb = struct {
     CtxInfo: ?union(enum) {
@@ -829,6 +829,8 @@ pub const GameCtxPb = struct {
     pub const FoundationOperateAction_field_number: u32 = 3502;
     pub const TargetGearActionByHitTypeAction_field_number: u32 = 3701;
     pub const LongPressInteractActionCtxPb_field_number: u32 = 3702;
+    pub const FollowShooterInteractPointAction_field_number: u32 = 4001;
+    pub const ExploreSkillActionGroup_field_number: u32 = 4002;
     pub const CtxType_field_number: u32 = 1;
 };
 pub const EntityCtxPb = struct {
@@ -945,6 +947,15 @@ pub const DynamicEntityRewardCtxPb = struct {
 };
 pub const ExploreSkillActionCtxPb = struct {
     pub const EntityCtx_field_number: u32 = 1;
+};
+pub const FollowShooterInteractPointActionCtxPb = struct {
+    pub const EntityCtx_field_number: u32 = 1;
+    pub const Type_field_number: u32 = 2;
+    pub const FollowShooterEntityIncId_field_number: u32 = 3;
+};
+pub const ExploreSkillActionGroupCtxPb = struct {
+    pub const EntityCtx_field_number: u32 = 1;
+    pub const Type_field_number: u32 = 2;
 };
 pub const BehaviorTreeCtxPb = struct {
     pub const IncId_field_number: u32 = 1;
@@ -1099,45 +1110,46 @@ pub const LongPressInteractActionCtxPb = struct {
     pub const OptionIndex_field_number: u32 = 2;
 };
 pub const TeleportUpdateNotify = struct {
-    pub const msg_id: u16 = 25294;
-    pub const Ids_field_number: u32 = 14;
+    pub const msg_id: u16 = 27723;
+    pub const Ids_field_number: u32 = 2;
 };
 pub const TeleportDataRequest = struct {
-    pub const msg_id: u16 = 18464;
+    pub const msg_id: u16 = 23390;
 };
 pub const TeleportDataResponse = struct {
-    pub const msg_id: u16 = 24608;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 17547;
+    pub const ErrorCode_field_number: u32 = 15;
     pub const Ids_field_number: u32 = 3;
 };
 pub const TeleportTransferRequest = struct {
-    pub const msg_id: u16 = 24606;
-    pub const Id_field_number: u32 = 4;
+    pub const msg_id: u16 = 26385;
+    pub const Id_field_number: u32 = 10;
 };
 pub const TeleportTransferResponse = struct {
-    pub const msg_id: u16 = 29947;
-    pub const ErrorCode_field_number: u32 = 11;
-    pub const MapId_field_number: u32 = 14;
-    pub const PosX_field_number: u32 = 9;
-    pub const PosY_field_number: u32 = 3;
-    pub const PosZ_field_number: u32 = 2;
-    pub const Pitch_field_number: u32 = 7;
-    pub const Yaw_field_number: u32 = 15;
-    pub const Roll_field_number: u32 = 12;
+    pub const msg_id: u16 = 23218;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const MapId_field_number: u32 = 7;
+    pub const PosX_field_number: u32 = 10;
+    pub const PosY_field_number: u32 = 11;
+    pub const PosZ_field_number: u32 = 3;
+    pub const Pitch_field_number: u32 = 14;
+    pub const Yaw_field_number: u32 = 2;
+    pub const Roll_field_number: u32 = 15;
 };
 pub const TeleportNotify = struct {
-    pub const msg_id: u16 = 25575;
+    pub const msg_id: u16 = 17553;
     v70: ?union(enum) {
     } = null,
-    pub const TransferEffectId_field_number: u32 = 1;
-    pub const MapId_field_number: u32 = 15;
-    pub const Pos_field_number: u32 = 2;
+    pub const TransferEffectId_field_number: u32 = 15;
+    pub const MapId_field_number: u32 = 5;
+    pub const Pos_field_number: u32 = 7;
     pub const Rot_field_number: u32 = 13;
-    pub const Gravity_field_number: u32 = 8;
-    pub const Reason_field_number: u32 = 7;
-    pub const GameCtx_field_number: u32 = 9;
-    pub const TransitionOption_field_number: u32 = 5;
-    pub const DisableAutoFade_field_number: u32 = 12;
+    pub const Gravity_field_number: u32 = 6;
+    pub const Reason_field_number: u32 = 14;
+    pub const GameCtx_field_number: u32 = 4;
+    pub const TransitionOption_field_number: u32 = 9;
+    pub const DisableAutoFade_field_number: u32 = 8;
+    pub const IsBanMapSound_field_number: u32 = 10;
 };
 pub const TransitionOptionPb = struct {
     Option: ?union(enum) {
@@ -1212,11 +1224,11 @@ pub const SeamlessTeleportFinishConfigPb = struct {
     pub const EffectExtraState_field_number: u32 = 2;
 };
 pub const TeleportFinishRequest = struct {
-    pub const msg_id: u16 = 28614;
+    pub const msg_id: u16 = 16649;
 };
 pub const TeleportFinishResponse = struct {
-    pub const msg_id: u16 = 24577;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 20416;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const TransitionWithSpineLoadingPb = struct {
     BackgroundFadeInEffectPb: ?union(enum) {
@@ -1543,8 +1555,13 @@ pub const ActivityData = struct {
     pub const QingXiaoActivityInfo_field_number: u32 = 118;
     pub const MatchThreeActivityInfo_field_number: u32 = 120;
     pub const GiantActivityInfo_field_number: u32 = 121;
-    pub const SolarSchoolActivityPb_field_number: u32 = 122;
-    pub const RoleTowerActivityData_field_number: u32 = 123;
+    pub const DiceGameActivityData_field_number: u32 = 122;
+    pub const SolarSchoolActivityPb_field_number: u32 = 123;
+    pub const RoleTowerActivityData_field_number: u32 = 125;
+    pub const ArchipelagoActivityInfo_field_number: u32 = 126;
+    pub const MechaSyncActivityInfo_field_number: u32 = 127;
+    pub const GeographActivityInfo_field_number: u32 = 128;
+    pub const MainlineRewardActivityInfo_field_number: u32 = 132;
     pub const Id_field_number: u32 = 1;
     pub const Type_field_number: u32 = 2;
     pub const BeginShowTime_field_number: u32 = 3;
@@ -1563,12 +1580,12 @@ pub const ActivityData = struct {
     pub const EndRewardTimeInternal_field_number: u32 = 70;
 };
 pub const ActivityRequest = struct {
-    pub const msg_id: u16 = 16076;
+    pub const msg_id: u16 = 24362;
 };
 pub const ActivityResponse = struct {
-    pub const msg_id: u16 = 15999;
-    pub const Activities_field_number: u32 = 6;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 16547;
+    pub const Activities_field_number: u32 = 12;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const ActivityTurnTableData = struct {
     pub const IsAllFinish_field_number: u32 = 1;
@@ -1733,10 +1750,10 @@ pub const RogueResTaskData = struct {
     pub const RogueResCollectionState_field_number: u32 = 2;
 };
 pub const PermanentRogueData = struct {
-    pub const msg_id: u16 = 24660;
+    pub const msg_id: u16 = 22206;
     Data: ?union(enum) {
     } = null,
-    pub const RogueResTaskThemeData_field_number: u32 = 13;
+    pub const RogueResTaskThemeData_field_number: u32 = 12;
 };
 pub const RogueResTaskThemeData = struct {
     pub const RogueSignReward_field_number: u32 = 1;
@@ -1944,13 +1961,13 @@ pub const ActivitySoarData = struct {
     pub const QuestId_field_number: u32 = 1;
 };
 pub const InitHonamiActivityRequest = struct {
-    pub const msg_id: u16 = 20790;
-    pub const ActivityId_field_number: u32 = 11;
+    pub const msg_id: u16 = 21740;
+    pub const ActivityId_field_number: u32 = 14;
 };
 pub const InitHonamiActivityResponse = struct {
-    pub const msg_id: u16 = 24959;
-    pub const ErrorCode_field_number: u32 = 8;
-    pub const HonamiStoryActivityData_field_number: u32 = 2;
+    pub const msg_id: u16 = 17522;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const HonamiStoryActivityData_field_number: u32 = 3;
 };
 pub const HonamiStoryActivityData = struct {
     pub const PlayerBagInfo_field_number: u32 = 1;
@@ -2061,6 +2078,8 @@ pub const ConditionTask = struct {
     pub const Current_field_number: u32 = 2;
     pub const Target_field_number: u32 = 3;
     pub const Status_field_number: u32 = 4;
+    pub const FinishTimes_field_number: u32 = 5;
+    pub const TotalFinishTimes_field_number: u32 = 6;
 };
 pub const ActivityTimePointRewarData = struct {
     pub const Rewards_field_number: u32 = 1;
@@ -2430,8 +2449,8 @@ pub const LevelData = struct {
     pub const IsUnlocked_field_number: u32 = 5;
 };
 pub const FightPhotoLevelDataUpdateNotify = struct {
-    pub const msg_id: u16 = 18787;
-    pub const levels_field_number: u32 = 12;
+    pub const msg_id: u16 = 25629;
+    pub const levels_field_number: u32 = 11;
 };
 pub const TaskData = struct {
     pub const Id_field_number: u32 = 1;
@@ -2656,6 +2675,7 @@ pub const NewTowerClimbingLevelRecord = struct {
     pub const IsUnlock_field_number: u32 = 8;
     pub const RoleEnergyDict_field_number: u32 = 9;
     pub const HistoryScore_field_number: u32 = 10;
+    pub const SpecialBuffRestTimes_field_number: u32 = 11;
 };
 pub const MonsterInfoPreview = struct {
     pub const WaveConfigId_field_number: u32 = 1;
@@ -2675,6 +2695,7 @@ pub const TeamChallengeInfo = struct {
     pub const BuffIds_field_number: u32 = 2;
     pub const LastMonsterInfoPreview_field_number: u32 = 3;
     pub const TeamScore_field_number: u32 = 4;
+    pub const BurnRoleIds_field_number: u32 = 5;
 };
 pub const NewPlayerSupportActivityV2Pb = struct {
     pub const TrialRoleInfoList_field_number: u32 = 1;
@@ -2955,15 +2976,15 @@ pub const EdgeRunnerLordGymPassRecord = struct {
     pub const PassTime_field_number: u32 = 2;
 };
 pub const LordGymInfoRequest = struct {
-    pub const msg_id: u16 = 24178;
+    pub const msg_id: u16 = 20473;
 };
 pub const LordGymInfoResponse = struct {
-    pub const msg_id: u16 = 24508;
-    pub const UnlockLoadGymIds_field_number: u32 = 13;
-    pub const ReadLoadGymIds_field_number: u32 = 11;
-    pub const LordGymPassRecords_field_number: u32 = 15;
-    pub const LordGymEntranceInfos_field_number: u32 = 5;
-    pub const LordGymGroupInfos_field_number: u32 = 12;
+    pub const msg_id: u16 = 18714;
+    pub const UnlockLoadGymIds_field_number: u32 = 15;
+    pub const ReadLoadGymIds_field_number: u32 = 7;
+    pub const LordGymPassRecords_field_number: u32 = 11;
+    pub const LordGymEntranceInfos_field_number: u32 = 6;
+    pub const LordGymGroupInfos_field_number: u32 = 14;
 };
 pub const LordGymEntranceInfo = struct {
     pub const ConfigId_field_number: u32 = 1;
@@ -3086,6 +3107,19 @@ pub const RealmBetweenMotorcycleInfo = struct {
     pub const HistorySoarScore_field_number: u32 = 2;
     pub const ReceiveIds_field_number: u32 = 3;
 };
+pub const ArchipelagoActivityInfo = struct {
+    pub const ActivityTasks_field_number: u32 = 1;
+    pub const MonsterGain_field_number: u32 = 2;
+    pub const GetFullReward_field_number: u32 = 3;
+    pub const ArchipelagoLevel_field_number: u32 = 4;
+    pub const UnLockAreas_field_number: u32 = 5;
+    pub const SoarLevels_field_number: u32 = 6;
+};
+pub const ArchipelagoMotorcycleInfo = struct {
+    pub const MotorcyclePlayId_field_number: u32 = 1;
+    pub const HistorySoarScore_field_number: u32 = 2;
+    pub const ReceiveIds_field_number: u32 = 3;
+};
 pub const NewbieMainActivityPb = struct {
     pub const NewbieMainTabs_field_number: u32 = 2;
     pub const TakenScoreRewardIds_field_number: u32 = 3;
@@ -3191,6 +3225,7 @@ pub const SolarSchoolSavePreviewPb = struct {
 pub const SolarSchoolAttrPb = struct {
     pub const AttrType_field_number: u32 = 1;
     pub const Value_field_number: u32 = 2;
+    pub const Important_field_number: u32 = 3;
 };
 pub const SolarSchoolTaskTypePb = struct {
     pub const TaskType_field_number: u32 = 1;
@@ -3199,6 +3234,65 @@ pub const SolarSchoolTaskTypePb = struct {
 pub const SolarSchoolGalleryPb = struct {
     pub const Id_field_number: u32 = 1;
     pub const IsReward_field_number: u32 = 2;
+};
+pub const DiceGameRankInfo = struct {
+    pub const RankLevel_field_number: u32 = 1;
+    pub const IsMax_field_number: u32 = 2;
+    pub const kpE_field_number: u32 = 3;
+};
+pub const DiceGameDiceInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const Num_field_number: u32 = 2;
+};
+pub const DiceGameBadgeInfo = struct {
+    pub const Id_field_number: u32 = 1;
+};
+pub const DiceGameCoreBadgeInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const Level_field_number: u32 = 2;
+};
+pub const DiceGameLoadout = struct {
+    pub const Name_field_number: u32 = 1;
+    pub const CoreBadgeId_field_number: u32 = 2;
+    pub const BadgeIds_field_number: u32 = 3;
+    pub const DiceConfIds_field_number: u32 = 4;
+};
+pub const DiceGameNpcDungeonInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const ChallengeType_field_number: u32 = 2;
+    pub const RankLevel_field_number: u32 = 3;
+    pub const ChallengeStatus_field_number: u32 = 4;
+    pub const RewardPool_field_number: u32 = 5;
+    pub const HasCost_field_number: u32 = 6;
+    pub const CostCurrency_field_number: u32 = 7;
+    pub const Loadout_field_number: u32 = 8;
+};
+pub const DiceGameNpcEntry = struct {
+    pub const NpcId_field_number: u32 = 1;
+    pub const DungeonInfo_field_number: u32 = 2;
+};
+pub const DiceGameActivityData = struct {
+    pub const ActivityId_field_number: u32 = 1;
+    pub const RankInfo_field_number: u32 = 2;
+    pub const BpInfo_field_number: u32 = 3;
+    pub const DiceList_field_number: u32 = 4;
+    pub const BadgeList_field_number: u32 = 5;
+    pub const CoreBadges_field_number: u32 = 6;
+    pub const UnlockDiceConfig_field_number: u32 = 7;
+    pub const UnlockBadgeConfig_field_number: u32 = 8;
+    pub const UnlockCoreBadgeConfig_field_number: u32 = 9;
+    pub const UnlockWeather_field_number: u32 = 10;
+    pub const Loadouts_field_number: u32 = 11;
+    pub const CurLoadoutIndex_field_number: u32 = 12;
+    pub const NpcList_field_number: u32 = 13;
+    pub const Tasks_field_number: u32 = 14;
+    pub const UnfinishedMatchInsId_field_number: u32 = 15;
+};
+pub const ActivityBpInfo = struct {
+    pub const ActivityId_field_number: u32 = 1;
+    pub const BpLevel_field_number: u32 = 2;
+    pub const BpExp_field_number: u32 = 3;
+    pub const NextNeedExp_field_number: u32 = 4;
 };
 pub const RoleTowerActivityData = struct {
     pub const RankRewardSettleTime_field_number: u32 = 1;
@@ -3242,6 +3336,8 @@ pub const RoleTowerChallengeSaveBrief = struct {
     pub const PhantomAddAttrs_field_number: u32 = 10;
     pub const PhantomAddAttrInfos_field_number: u32 = 11;
     pub const RoleTowerRoleEnergyInfos_field_number: u32 = 12;
+    pub const TeamStarInfo_field_number: u32 = 13;
+    pub const PhantomInfo_field_number: u32 = 14;
 };
 pub const RoleTowerPhantomAddAttr = struct {
     pub const PhantomId_field_number: u32 = 1;
@@ -3256,6 +3352,7 @@ pub const RoleTowerStageInfo = struct {
     pub const PassRemainTimeMs_field_number: u32 = 4;
     pub const PassRoles_field_number: u32 = 5;
     pub const FloorInfos_field_number: u32 = 6;
+    pub const RoleSnapshots_field_number: u32 = 7;
 };
 pub const RoleTowerFloorInfo = struct {
     pub const FloorId_field_number: u32 = 1;
@@ -3273,6 +3370,17 @@ pub const RoleTowerFloorBranchInfo = struct {
 pub const RoleTowerRoleBrief = struct {
     pub const RoleIdOrTrialRoleId_field_number: u32 = 1;
     pub const SkillBranchId_field_number: u32 = 2;
+};
+pub const RoleTowerRoleSnapshot = struct {
+    pub const RoleIdOrTrialRoleId_field_number: u32 = 1;
+    pub const RoleLevel_field_number: u32 = 3;
+    pub const WeaponIncId_field_number: u32 = 5;
+    pub const fFS_field_number: u32 = 6;
+    pub const SkillBranchId_field_number: u32 = 7;
+};
+pub const RoleTowerPhantomInfo = struct {
+    pub const Level_field_number: u32 = 1;
+    pub const CurExp_field_number: u32 = 2;
 };
 pub const RoleTowerTokenCount = struct {
     pub const TokenId_field_number: u32 = 1;
@@ -3305,6 +3413,58 @@ pub const RoleTowerFloorRecord = struct {
     pub const RemainTimeMs_field_number: u32 = 4;
     pub const CostTimeMs_field_number: u32 = 5;
     pub const GainTimeMs_field_number: u32 = 6;
+};
+pub const MechaSyncActivityInfo = struct {
+    pub const ConditionTasks_field_number: u32 = 1;
+    pub const LevelInfos_field_number: u32 = 2;
+};
+pub const MechaSyncLevelInfo = struct {
+    pub const LevelId_field_number: u32 = 1;
+    pub const UnlockTime_field_number: u32 = 2;
+    pub const State_field_number: u32 = 3;
+    pub const BestScore_field_number: u32 = 4;
+    pub const LastRoleIds_field_number: u32 = 5;
+    pub const LastSkillBranchId_field_number: u32 = 6;
+};
+pub const GeographPoint = struct {
+    pub const X_field_number: u32 = 1;
+    pub const Y_field_number: u32 = 2;
+    pub const Score_field_number: u32 = 3;
+};
+pub const GeographAnswer = struct {
+    pub const X_field_number: u32 = 1;
+    pub const Y_field_number: u32 = 2;
+    pub const MapMarkId_field_number: u32 = 4;
+};
+pub const GeographHint = struct {
+    pub const Stage_field_number: u32 = 1;
+    pub const X_field_number: u32 = 2;
+    pub const Y_field_number: u32 = 3;
+};
+pub const GeographMapLocation = struct {
+    pub const MapId_field_number: u32 = 1;
+    pub const MultiMapFloorId_field_number: u32 = 2;
+};
+pub const GeographLevelInfo = struct {
+    pub const Id_field_number: u32 = 1;
+    pub const UnlockTime_field_number: u32 = 2;
+    pub const GuessCount_field_number: u32 = 3;
+    pub const BestScore_field_number: u32 = 4;
+    pub const UsedHintBits_field_number: u32 = 5;
+    pub const PhotoCompleted_field_number: u32 = 6;
+    pub const Rewarded_field_number: u32 = 7;
+    pub const RecentGuesses_field_number: u32 = 8;
+    pub const UnlockedHintCount_field_number: u32 = 9;
+    pub const Answer_field_number: u32 = 10;
+    pub const MapLocation_field_number: u32 = 11;
+    pub const PhotoTime_field_number: u32 = 12;
+    pub const UsedHints_field_number: u32 = 13;
+};
+pub const GeographActivityInfo = struct {
+    pub const LevelInfos_field_number: u32 = 1;
+};
+pub const MainlineRewardActivityInfo = struct {
+    pub const ConditionTasks_field_number: u32 = 1;
 };
 pub const AdventreTask = struct {
     pub const Id_field_number: u32 = 1;
@@ -3346,35 +3506,35 @@ pub const SelectDetectionTarget = struct {
     pub const IsTrace_field_number: u32 = 4;
 };
 pub const AdventureManualDataRequest = struct {
-    pub const msg_id: u16 = 25198;
-    pub const PlayerId_field_number: u32 = 3;
+    pub const msg_id: u16 = 29693;
+    pub const PlayerId_field_number: u32 = 10;
 };
 pub const AdventureManualDataResponse = struct {
-    pub const msg_id: u16 = 24214;
-    pub const ErrorCode_field_number: u32 = 8;
-    pub const AdventureManualData_field_number: u32 = 6;
+    pub const msg_id: u16 = 21679;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const AdventureManualData_field_number: u32 = 8;
 };
 pub const AdventureUpdateNotify = struct {
-    pub const msg_id: u16 = 22975;
-    pub const AdventureManualData_field_number: u32 = 12;
+    pub const msg_id: u16 = 27639;
+    pub const AdventureManualData_field_number: u32 = 4;
 };
 pub const AdventureManualRequest = struct {
-    pub const msg_id: u16 = 17641;
-    pub const PlayerId_field_number: u32 = 7;
+    pub const msg_id: u16 = 19256;
+    pub const PlayerId_field_number: u32 = 3;
 };
 pub const AdventureManualResponse = struct {
-    pub const msg_id: u16 = 19686;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const AdventureManualData_field_number: u32 = 14;
-    pub const DetectionTarget_field_number: u32 = 15;
-    pub const AdventureRewardData_field_number: u32 = 4;
-    pub const DetectionUnlocks_field_number: u32 = 2;
-    pub const NowSelectDetectionTarget_field_number: u32 = 12;
-    pub const SlientFirstAwardMap_field_number: u32 = 8;
-    pub const SilenceAreaConfigs_field_number: u32 = 11;
-    pub const DungeonDetections_field_number: u32 = 6;
-    pub const PreOpeDungeonDetections_field_number: u32 = 10;
-    pub const PreOpenSilenceAreaDetections_field_number: u32 = 5;
+    pub const msg_id: u16 = 20244;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const AdventureManualData_field_number: u32 = 9;
+    pub const DetectionTarget_field_number: u32 = 1;
+    pub const AdventureRewardData_field_number: u32 = 7;
+    pub const DetectionUnlocks_field_number: u32 = 8;
+    pub const NowSelectDetectionTarget_field_number: u32 = 15;
+    pub const SlientFirstAwardMap_field_number: u32 = 10;
+    pub const SilenceAreaConfigs_field_number: u32 = 2;
+    pub const DungeonDetections_field_number: u32 = 5;
+    pub const PreOpeDungeonDetections_field_number: u32 = 14;
+    pub const PreOpenSilenceAreaDetections_field_number: u32 = 12;
 };
 pub const PreOpenDetections = struct {
     pub const Id_field_number: u32 = 1;
@@ -3392,24 +3552,24 @@ pub const UnlockDetectionLabelInfo = struct {
     pub const UnlockedDetectionTextIds_field_number: u32 = 2;
 };
 pub const GetDetectionLabelInfoRequest = struct {
-    pub const msg_id: u16 = 22348;
+    pub const msg_id: u16 = 19382;
 };
 pub const GetDetectionLabelInfoResponse = struct {
-    pub const msg_id: u16 = 21286;
-    pub const UnlockLabelInfo_field_number: u32 = 8;
+    pub const msg_id: u16 = 26383;
+    pub const UnlockLabelInfo_field_number: u32 = 12;
 };
 pub const AdviceSettingNotify = struct {
-    pub const msg_id: u16 = 22745;
-    pub const IsShow_field_number: u32 = 13;
-};
-pub const AdviceSetRequest = struct {
-    pub const msg_id: u16 = 24164;
+    pub const msg_id: u16 = 29551;
     pub const IsShow_field_number: u32 = 10;
 };
+pub const AdviceSetRequest = struct {
+    pub const msg_id: u16 = 19398;
+    pub const IsShow_field_number: u32 = 11;
+};
 pub const AdviceSetResponse = struct {
-    pub const msg_id: u16 = 20925;
-    pub const IsShow_field_number: u32 = 1;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 21812;
+    pub const IsShow_field_number: u32 = 12;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const PbAdvice = struct {
     pub const Id_field_number: u32 = 1;
@@ -3428,13 +3588,13 @@ pub const PbAdviceContent = struct {
     pub const Word_field_number: u32 = 3;
 };
 pub const AdviceRequest = struct {
-    pub const msg_id: u16 = 23265;
+    pub const msg_id: u16 = 18888;
 };
 pub const AdviceResponse = struct {
-    pub const msg_id: u16 = 28955;
-    pub const Advices_field_number: u32 = 14;
-    pub const UpVoteIds_field_number: u32 = 10;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 28496;
+    pub const Advices_field_number: u32 = 6;
+    pub const UpVoteIds_field_number: u32 = 11;
+    pub const ErrorCode_field_number: u32 = 15;
 };
 pub const AiHateEntity = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -3454,68 +3614,68 @@ pub const AiInformation = struct {
     pub const AiBlackboardCd_field_number: u32 = 3;
 };
 pub const AiInformationRequest = struct {
-    pub const msg_id: u16 = 18681;
-    pub const AiInfo_field_number: u32 = 3;
+    pub const msg_id: u16 = 18734;
+    pub const AiInfo_field_number: u32 = 6;
 };
 pub const AiInformationPush = struct {
-    pub const msg_id: u16 = 22125;
-    pub const AiInfo_field_number: u32 = 9;
+    pub const msg_id: u16 = 26924;
+    pub const AiInfo_field_number: u32 = 5;
 };
 pub const AiInformationResponse = struct {
-    pub const msg_id: u16 = 20922;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 17430;
+    pub const ErrorCode_field_number: u32 = 15;
 };
 pub const AiInformationNotify = struct {
-    pub const msg_id: u16 = 26510;
-    pub const AiBlackboardCd_field_number: u32 = 4;
+    pub const msg_id: u16 = 26203;
+    pub const AiBlackboardCd_field_number: u32 = 2;
 };
 pub const AiBlackboardsRequest = struct {
-    pub const msg_id: u16 = 22558;
-    pub const AiBlackboards_field_number: u32 = 10;
+    pub const msg_id: u16 = 28357;
+    pub const AiBlackboards_field_number: u32 = 9;
 };
 pub const AiBlackboardsPush = struct {
-    pub const msg_id: u16 = 16697;
-    pub const AiBlackboards_field_number: u32 = 3;
+    pub const msg_id: u16 = 26804;
+    pub const AiBlackboards_field_number: u32 = 8;
 };
 pub const AiBlackboardsResponse = struct {
-    pub const msg_id: u16 = 27598;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 28986;
+    pub const ErrorCode_field_number: u32 = 11;
 };
 pub const AiBlackboardCdRequest = struct {
-    pub const msg_id: u16 = 15625;
-    pub const AiBlackboardCdModify_field_number: u32 = 5;
-    pub const AiBlackboardCdComplete_field_number: u32 = 11;
+    pub const msg_id: u16 = 28794;
+    pub const AiBlackboardCdModify_field_number: u32 = 7;
+    pub const AiBlackboardCdComplete_field_number: u32 = 13;
 };
 pub const AiBlackboardCdPush = struct {
-    pub const msg_id: u16 = 18641;
-    pub const AiBlackboardCdModify_field_number: u32 = 11;
-    pub const AiBlackboardCdComplete_field_number: u32 = 5;
+    pub const msg_id: u16 = 18207;
+    pub const AiBlackboardCdModify_field_number: u32 = 3;
+    pub const AiBlackboardCdComplete_field_number: u32 = 4;
 };
 pub const AiBlackboardCdResponse = struct {
-    pub const msg_id: u16 = 29807;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 16286;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const AiBlackboardCdNotify = struct {
-    pub const msg_id: u16 = 26019;
-    pub const AiBlackboardCdDel_field_number: u32 = 12;
-    pub const AiBlackboardCdModify_field_number: u32 = 15;
-    pub const AiBlackboardCdComplete_field_number: u32 = 5;
+    pub const msg_id: u16 = 28914;
+    pub const AiBlackboardCdDel_field_number: u32 = 14;
+    pub const AiBlackboardCdModify_field_number: u32 = 12;
+    pub const AiBlackboardCdComplete_field_number: u32 = 6;
 };
 pub const AiHateRequest = struct {
-    pub const msg_id: u16 = 27610;
-    pub const HateList_field_number: u32 = 15;
+    pub const msg_id: u16 = 18480;
+    pub const HateList_field_number: u32 = 14;
 };
 pub const AiHatePush = struct {
-    pub const msg_id: u16 = 22440;
-    pub const HateList_field_number: u32 = 9;
+    pub const msg_id: u16 = 19778;
+    pub const HateList_field_number: u32 = 14;
 };
 pub const AiHateResponse = struct {
-    pub const msg_id: u16 = 20048;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 28656;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const AiHateNotify = struct {
-    pub const msg_id: u16 = 17752;
-    pub const HateList_field_number: u32 = 4;
+    pub const msg_id: u16 = 18435;
+    pub const HateList_field_number: u32 = 11;
 };
 pub const IntArrayBlackboard = struct {
     pub const Values_field_number: u32 = 1;
@@ -3555,14 +3715,14 @@ pub const BlackboardParam = struct {
     pub const Type_field_number: u32 = 2;
 };
 pub const EnterAreaRequest = struct {
-    pub const msg_id: u16 = 22737;
-    pub const Id_field_number: u32 = 6;
+    pub const msg_id: u16 = 29189;
+    pub const Id_field_number: u32 = 14;
     pub const LeaveId_field_number: u32 = 7;
 };
 pub const EnterAreaResponse = struct {
-    pub const msg_id: u16 = 17162;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const Id_field_number: u32 = 5;
+    pub const msg_id: u16 = 20736;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const Id_field_number: u32 = 11;
 };
 pub const AudioState = struct {
     pub const TreeOwnerId_field_number: u32 = 1;
@@ -3579,50 +3739,50 @@ pub const CardShowEntry = struct {
     pub const IsRead_field_number: u32 = 2;
 };
 pub const BasicInfoNotify = struct {
-    pub const msg_id: u16 = 21993;
-    pub const Id_field_number: u32 = 4;
-    pub const Attributes_field_number: u32 = 9;
-    pub const MingSuGenInfos_field_number: u32 = 15;
-    pub const DragonPoolInfos_field_number: u32 = 6;
+    pub const msg_id: u16 = 29229;
+    pub const Id_field_number: u32 = 7;
+    pub const Attributes_field_number: u32 = 13;
+    pub const MingSuGenInfos_field_number: u32 = 4;
+    pub const DragonPoolInfos_field_number: u32 = 15;
     pub const RoleShowList_field_number: u32 = 11;
-    pub const CurCardId_field_number: u32 = 2;
-    pub const Birthday_field_number: u32 = 7;
-    pub const CardUnlockList_field_number: u32 = 8;
-    pub const RandomSeed_field_number: u32 = 12;
-    pub const DisplayBirthDay_field_number: u32 = 1;
-    pub const LastModifyNameTime_field_number: u32 = 10;
-    pub const ModifyNameTime_field_number: u32 = 14;
-    pub const BusinessCompliance_field_number: u32 = 5;
-    pub const NewbieGuideV2_field_number: u32 = 13;
+    pub const CurCardId_field_number: u32 = 12;
+    pub const Birthday_field_number: u32 = 1;
+    pub const CardUnlockList_field_number: u32 = 14;
+    pub const RandomSeed_field_number: u32 = 2;
+    pub const DisplayBirthDay_field_number: u32 = 5;
+    pub const LastModifyNameTime_field_number: u32 = 8;
+    pub const ModifyNameTime_field_number: u32 = 10;
+    pub const BusinessCompliance_field_number: u32 = 6;
+    pub const NewbieGuideV2_field_number: u32 = 9;
 };
 pub const ModifyNameRequest = struct {
-    pub const msg_id: u16 = 18421;
-    pub const Name_field_number: u32 = 4;
+    pub const msg_id: u16 = 27655;
+    pub const Name_field_number: u32 = 12;
 };
 pub const ModifyNameResponse = struct {
-    pub const msg_id: u16 = 16293;
-    pub const Name_field_number: u32 = 2;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const LastModifyNameTime_field_number: u32 = 11;
+    pub const msg_id: u16 = 29582;
+    pub const Name_field_number: u32 = 10;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const LastModifyNameTime_field_number: u32 = 8;
     pub const ModifyNameTime_field_number: u32 = 12;
 };
 pub const ModifySignatureRequest = struct {
-    pub const msg_id: u16 = 16561;
-    pub const Signature_field_number: u32 = 14;
+    pub const msg_id: u16 = 27790;
+    pub const Signature_field_number: u32 = 3;
 };
 pub const ModifySignatureResponse = struct {
-    pub const msg_id: u16 = 18895;
-    pub const Signature_field_number: u32 = 10;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 18865;
+    pub const Signature_field_number: u32 = 14;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const ChangeHeadPhotoRequest = struct {
-    pub const msg_id: u16 = 26439;
+    pub const msg_id: u16 = 17662;
     pub const HeadPhotoId_field_number: u32 = 15;
 };
 pub const ChangeHeadPhotoResponse = struct {
-    pub const msg_id: u16 = 28817;
-    pub const HeadPhotoId_field_number: u32 = 8;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 27101;
+    pub const HeadPhotoId_field_number: u32 = 14;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const ClientBasicInfo = struct {
     pub const Platform_field_number: u32 = 1;
@@ -3648,104 +3808,104 @@ pub const ClientBasicInfo = struct {
     pub const QualityVersion_field_number: u32 = 21;
 };
 pub const PlayerBasicInfoGetRequest = struct {
-    pub const msg_id: u16 = 23383;
-    pub const Id_field_number: u32 = 9;
+    pub const msg_id: u16 = 27989;
+    pub const Id_field_number: u32 = 4;
 };
 pub const PlayerBasicInfoGetResponse = struct {
-    pub const msg_id: u16 = 19022;
-    pub const Info_field_number: u32 = 11;
-    pub const ErrorCode_field_number: u32 = 3;
-};
-pub const BirthdayInitRequest = struct {
-    pub const msg_id: u16 = 21136;
-    pub const Birthday_field_number: u32 = 12;
-};
-pub const BirthdayInitResponse = struct {
-    pub const msg_id: u16 = 29356;
-    pub const ErrorCode_field_number: u32 = 6;
-};
-pub const RoleShowListUpdateRequest = struct {
-    pub const msg_id: u16 = 27889;
-    pub const RoleList_field_number: u32 = 7;
-};
-pub const RoleShowListUpdateResponse = struct {
-    pub const msg_id: u16 = 23280;
-    pub const ErrorCode_field_number: u32 = 9;
-};
-pub const ChangeCardRequest = struct {
-    pub const msg_id: u16 = 23459;
-    pub const CardId_field_number: u32 = 6;
-};
-pub const ChangeCardResponse = struct {
-    pub const msg_id: u16 = 29040;
-    pub const ErrorCode_field_number: u32 = 6;
-};
-pub const ReadCardRequest = struct {
-    pub const msg_id: u16 = 15318;
-    pub const CardId_field_number: u32 = 10;
-};
-pub const ReadCardResponse = struct {
-    pub const msg_id: u16 = 19779;
-    pub const ErrorCode_field_number: u32 = 5;
-};
-pub const BirthdayShowSetRequest = struct {
-    pub const msg_id: u16 = 27980;
-    pub const DisPlay_field_number: u32 = 7;
-};
-pub const BirthdayShowSetResponse = struct {
-    pub const msg_id: u16 = 29672;
+    pub const msg_id: u16 = 25498;
+    pub const Info_field_number: u32 = 6;
     pub const ErrorCode_field_number: u32 = 1;
 };
+pub const BirthdayInitRequest = struct {
+    pub const msg_id: u16 = 25236;
+    pub const Birthday_field_number: u32 = 3;
+};
+pub const BirthdayInitResponse = struct {
+    pub const msg_id: u16 = 20352;
+    pub const ErrorCode_field_number: u32 = 9;
+};
+pub const RoleShowListUpdateRequest = struct {
+    pub const msg_id: u16 = 15938;
+    pub const RoleList_field_number: u32 = 5;
+};
+pub const RoleShowListUpdateResponse = struct {
+    pub const msg_id: u16 = 27565;
+    pub const ErrorCode_field_number: u32 = 12;
+};
+pub const ChangeCardRequest = struct {
+    pub const msg_id: u16 = 27541;
+    pub const CardId_field_number: u32 = 9;
+};
+pub const ChangeCardResponse = struct {
+    pub const msg_id: u16 = 25227;
+    pub const ErrorCode_field_number: u32 = 11;
+};
+pub const ReadCardRequest = struct {
+    pub const msg_id: u16 = 26893;
+    pub const CardId_field_number: u32 = 8;
+};
+pub const ReadCardResponse = struct {
+    pub const msg_id: u16 = 24698;
+    pub const ErrorCode_field_number: u32 = 9;
+};
+pub const BirthdayShowSetRequest = struct {
+    pub const msg_id: u16 = 28508;
+    pub const DisPlay_field_number: u32 = 15;
+};
+pub const BirthdayShowSetResponse = struct {
+    pub const msg_id: u16 = 16850;
+    pub const ErrorCode_field_number: u32 = 5;
+};
 pub const PlayerNameUpdateNotify = struct {
-    pub const msg_id: u16 = 26559;
-    pub const Name_field_number: u32 = 11;
-    pub const LastModifyNameTime_field_number: u32 = 4;
+    pub const msg_id: u16 = 24712;
+    pub const Name_field_number: u32 = 10;
+    pub const LastModifyNameTime_field_number: u32 = 13;
 };
 pub const UpdatePlayStationBlockAccountRequest = struct {
-    pub const msg_id: u16 = 16257;
+    pub const msg_id: u16 = 26334;
     pub const BlockedIds_field_number: u32 = 15;
 };
 pub const UpdatePlayStationBlockAccountResponse = struct {
-    pub const msg_id: u16 = 17327;
+    pub const msg_id: u16 = 20383;
 };
 pub const PlayerHeadDataRequest = struct {
-    pub const msg_id: u16 = 18199;
+    pub const msg_id: u16 = 17806;
 };
 pub const PlayerHeadDataResponse = struct {
-    pub const msg_id: u16 = 22413;
-    pub const PlayerHeadDataIds_field_number: u32 = 1;
+    pub const msg_id: u16 = 28401;
+    pub const PlayerHeadDataIds_field_number: u32 = 7;
 };
 pub const WebSignRequest = struct {
-    pub const msg_id: u16 = 18839;
+    pub const msg_id: u16 = 23070;
 };
 pub const WebSignResponse = struct {
-    pub const msg_id: u16 = 26225;
-    pub const NoticeSign_field_number: u32 = 9;
+    pub const msg_id: u16 = 21644;
+    pub const NoticeSign_field_number: u32 = 4;
 };
 pub const StorageInfoNotify = struct {
-    pub const msg_id: u16 = 17245;
-    pub const Infos_field_number: u32 = 9;
+    pub const msg_id: u16 = 19659;
+    pub const Infos_field_number: u32 = 10;
 };
 pub const StorageInfoUpdateNotify = struct {
-    pub const msg_id: u16 = 24810;
-    pub const Adds_field_number: u32 = 5;
-    pub const Updates_field_number: u32 = 8;
+    pub const msg_id: u16 = 25090;
+    pub const Adds_field_number: u32 = 6;
+    pub const Updates_field_number: u32 = 13;
     pub const Removes_field_number: u32 = 12;
 };
 pub const StorageInfoRequest = struct {
-    pub const msg_id: u16 = 20672;
+    pub const msg_id: u16 = 25630;
 };
 pub const StorageInfoResponse = struct {
-    pub const msg_id: u16 = 15837;
-    pub const Infos_field_number: u32 = 5;
+    pub const msg_id: u16 = 26687;
+    pub const Infos_field_number: u32 = 15;
 };
 pub const StorageInfoUpdateRequest = struct {
-    pub const msg_id: u16 = 22023;
-    pub const Infos_field_number: u32 = 2;
+    pub const msg_id: u16 = 15421;
+    pub const Infos_field_number: u32 = 12;
 };
 pub const StorageInfoUpdateResponse = struct {
-    pub const msg_id: u16 = 24640;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 20451;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const ClientStorageInfo = struct {
     Data: ?union(enum) {
@@ -3789,35 +3949,35 @@ pub const ClientStorageStringData = struct {
     pub const Data_field_number: u32 = 1;
 };
 pub const PlayerXboxBlockListRequest = struct {
-    pub const msg_id: u16 = 17705;
-    pub const XboxAccountIds_field_number: u32 = 14;
+    pub const msg_id: u16 = 19942;
+    pub const XboxAccountIds_field_number: u32 = 6;
 };
 pub const PlayerXboxBlockListResponse = struct {
-    pub const msg_id: u16 = 26733;
+    pub const msg_id: u16 = 28377;
 };
 pub const RoleVoice = struct {
     pub const RoleId_field_number: u32 = 1;
     pub const VoiceId_field_number: u32 = 2;
 };
 pub const PlayerVoiceLanguageRequest = struct {
-    pub const msg_id: u16 = 22437;
+    pub const msg_id: u16 = 24655;
 };
 pub const PlayerVoiceLanguageResponse = struct {
-    pub const msg_id: u16 = 27315;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const RoleVoices_field_number: u32 = 12;
+    pub const msg_id: u16 = 23971;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const RoleVoices_field_number: u32 = 9;
 };
 pub const RoleVoiceSetting = struct {
     pub const RoleId_field_number: u32 = 1;
     pub const VoiceLanguage_field_number: u32 = 2;
 };
 pub const PlayerRoleVoiceSetRequest = struct {
-    pub const msg_id: u16 = 22391;
-    pub const RoleVoices_field_number: u32 = 6;
+    pub const msg_id: u16 = 24889;
+    pub const RoleVoices_field_number: u32 = 11;
 };
 pub const PlayerRoleVoiceSetResponse = struct {
-    pub const msg_id: u16 = 22358;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 20943;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const PlayerAttr = struct {
     Value: ?union(enum) {
@@ -3828,8 +3988,8 @@ pub const PlayerAttr = struct {
     pub const ValueType_field_number: u32 = 2;
 };
 pub const PlayerAttrNotify = struct {
-    pub const msg_id: u16 = 17685;
-    pub const Attributes_field_number: u32 = 2;
+    pub const msg_id: u16 = 24393;
+    pub const Attributes_field_number: u32 = 11;
 };
 pub const MingSuGenInfo = struct {
     pub const CreatureGenId_field_number: u32 = 1;
@@ -3853,16 +4013,16 @@ pub const DragonPoolDropItems = struct {
     pub const DropItems_field_number: u32 = 3;
 };
 pub const DarkCoastDeliveryRequest = struct {
-    pub const msg_id: u16 = 20643;
-    pub const DragonPoolId_field_number: u32 = 14;
+    pub const msg_id: u16 = 20529;
+    pub const DragonPoolId_field_number: u32 = 13;
 };
 pub const DarkCoastDeliveryResponse = struct {
-    pub const msg_id: u16 = 20081;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const DragonPoolDropItems_field_number: u32 = 3;
-    pub const DefeatedGuard_field_number: u32 = 4;
-    pub const ReceivedGuardReward_field_number: u32 = 14;
-    pub const LevelGain_field_number: u32 = 2;
+    pub const msg_id: u16 = 21349;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const DragonPoolDropItems_field_number: u32 = 4;
+    pub const DefeatedGuard_field_number: u32 = 2;
+    pub const ReceivedGuardReward_field_number: u32 = 15;
+    pub const LevelGain_field_number: u32 = 3;
 };
 pub const TransferContextId = struct {
     pub const BulletContextId_field_number: u32 = 1;
@@ -3891,12 +4051,12 @@ pub const PbBattlePass = struct {
     pub const HadEnter_field_number: u32 = 11;
 };
 pub const BattlePassRequest = struct {
-    pub const msg_id: u16 = 22649;
+    pub const msg_id: u16 = 16178;
 };
 pub const BattlePassResponse = struct {
-    pub const msg_id: u16 = 26557;
-    pub const BattlePass_field_number: u32 = 2;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 15862;
+    pub const BattlePass_field_number: u32 = 10;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const NodeInfo = struct {
     ExtraInfo: ?union(enum) {
@@ -3920,12 +4080,12 @@ pub const TreeInfo = struct {
     pub const SuspendNodeId_field_number: u32 = 13;
 };
 pub const BehaviorTreeInfoNotify = struct {
-    pub const msg_id: u16 = 16786;
-    pub const TreeInfos_field_number: u32 = 5;
+    pub const msg_id: u16 = 20496;
+    pub const TreeInfos_field_number: u32 = 4;
 };
 pub const BehaviorTreeDeleteNotify = struct {
-    pub const msg_id: u16 = 28831;
-    pub const TreeIncIds_field_number: u32 = 8;
+    pub const msg_id: u16 = 19654;
+    pub const TreeIncIds_field_number: u32 = 14;
 };
 pub const ChildQuestNodeProgress = struct {
     Progress: ?union(enum) {
@@ -3993,25 +4153,25 @@ pub const CompleteInstProgress = struct {
     pub const Count_field_number: u32 = 2;
 };
 pub const UpdateNodeProgressNotify = struct {
-    pub const msg_id: u16 = 21488;
-    pub const TreeOwnerId_field_number: u32 = 11;
-    pub const TreeIncId_field_number: u32 = 7;
-    pub const NodeId_field_number: u32 = 14;
-    pub const Progress_field_number: u32 = 6;
+    pub const msg_id: u16 = 17313;
+    pub const TreeOwnerId_field_number: u32 = 3;
+    pub const TreeIncId_field_number: u32 = 11;
+    pub const NodeId_field_number: u32 = 10;
+    pub const Progress_field_number: u32 = 1;
 };
 pub const UpdateChildQuestNodeStatusNotify = struct {
-    pub const msg_id: u16 = 22070;
-    pub const TreeOwnerId_field_number: u32 = 10;
-    pub const TreeIncId_field_number: u32 = 6;
-    pub const NodeId_field_number: u32 = 11;
-    pub const Status_field_number: u32 = 14;
+    pub const msg_id: u16 = 27182;
+    pub const TreeOwnerId_field_number: u32 = 8;
+    pub const TreeIncId_field_number: u32 = 13;
+    pub const NodeId_field_number: u32 = 5;
+    pub const Status_field_number: u32 = 4;
 };
 pub const UpdateNodeStatusNotify = struct {
-    pub const msg_id: u16 = 23007;
-    pub const TreeOwnerId_field_number: u32 = 5;
-    pub const TreeIncId_field_number: u32 = 4;
-    pub const NodeId_field_number: u32 = 2;
-    pub const Status_field_number: u32 = 3;
+    pub const msg_id: u16 = 25074;
+    pub const TreeOwnerId_field_number: u32 = 6;
+    pub const TreeIncId_field_number: u32 = 10;
+    pub const NodeId_field_number: u32 = 1;
+    pub const Status_field_number: u32 = 15;
 };
 pub const OccupationPbInfo = struct {
     pub const ResourceName_field_number: u32 = 1;
@@ -4049,6 +4209,7 @@ pub const FightBuffInformation = struct {
     pub const ServerId_field_number: u32 = 12;
     pub const MessageId_field_number: u32 = 13;
     pub const ConfBuffId_field_number: u32 = 14;
+    pub const SourceStackKey_field_number: u32 = 15;
 };
 pub const EntityPb = struct {
     d3s: ?union(enum) {
@@ -4179,12 +4340,21 @@ pub const EntityComponentPb = struct {
     pub const ElementalHolderComponentPb_field_number: u32 = 97;
     pub const SkillAvatarComponentPb_field_number: u32 = 98;
     pub const EntityFoundationComponentPb_field_number: u32 = 99;
-    pub const SquadPropComponentPb_field_number: u32 = 100;
+    pub const ContactShareBlackboardPb_field_number: u32 = 100;
+    pub const SquadPropComponentPb_field_number: u32 = 101;
+    pub const MechaComponentPb_field_number: u32 = 102;
     pub const ConnectorComponentPb_field_number: u32 = 103;
+    pub const ExploreSkillInteractGroupComponentPb_field_number: u32 = 104;
+};
+pub const ContactShareBlackboardPb = struct {
+    pub const ShareBlackboardId_field_number: u32 = 1;
+    pub const ParamList_field_number: u32 = 2;
 };
 pub const SkillAvatarComponentPb = struct {
     pub const AvatarIds_field_number: u32 = 1;
     pub const AvatarEntityIds_field_number: u32 = 2;
+    pub const WeaponAvatarIds_field_number: u32 = 3;
+    pub const WeaponAvatarEntityIds_field_number: u32 = 4;
 };
 pub const RoverRoguePortalComponentPb = struct {
     pub const RewardType_field_number: u32 = 1;
@@ -4343,10 +4513,11 @@ pub const DynAttachComponentPb = struct {
     pub const PbDynAttachRefActorKey_field_number: u32 = 5;
 };
 pub const ConcomitantsComponentPb = struct {
-    pub const VisionEntityId_field_number: u32 = 1;
+    pub const VisionEntityIds_field_number: u32 = 1;
     pub const CustomEntityIds_field_number: u32 = 2;
-    pub const PhantomRoleId_field_number: u32 = 3;
-    pub const BossRushId_field_number: u32 = 4;
+    pub const PhantomRoleEid_field_number: u32 = 3;
+    pub const WeakVisionId_field_number: u32 = 4;
+    pub const CloneEntityId_field_number: u32 = 5;
 };
 pub const FollowEntityComponentPb = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -4429,14 +4600,14 @@ pub const BulletComponentPb = struct {
     pub const ConstateId_field_number: u32 = 1;
 };
 pub const EntityAddNotify = struct {
-    pub const msg_id: u16 = 20302;
-    pub const EntityPbs_field_number: u32 = 1;
-    pub const RemoveTagIds_field_number: u32 = 9;
+    pub const msg_id: u16 = 23299;
+    pub const EntityPbs_field_number: u32 = 5;
+    pub const RemoveTagIds_field_number: u32 = 13;
 };
 pub const EntityRemoveNotify = struct {
-    pub const msg_id: u16 = 17927;
-    pub const RemoveInfos_field_number: u32 = 14;
-    pub const IsRemove_field_number: u32 = 10;
+    pub const msg_id: u16 = 26467;
+    pub const RemoveInfos_field_number: u32 = 2;
+    pub const IsRemove_field_number: u32 = 4;
 };
 pub const VarDefinePb = struct {
     Value: ?union(enum) {
@@ -4453,150 +4624,155 @@ pub const VarDefinePb = struct {
     pub const VarType_field_number: u32 = 1;
 };
 pub const NpcPb = struct {
-    pub const SplineEntityId_field_number: u32 = 2;
-    pub const SpawnEntityId_field_number: u32 = 3;
+    pub const SplineEntityId_field_number: u32 = 1;
+    pub const SpawnEntityId_field_number: u32 = 2;
+    pub const NpcStandPos_field_number: u32 = 3;
+};
+pub const NpcStandPosPb = struct {
+    pub const StandOffset_field_number: u32 = 1;
+    pub const StandYaw_field_number: u32 = 2;
 };
 pub const LogicStateInitRequest = struct {
-    pub const msg_id: u16 = 18260;
-    pub const CombatCommon_field_number: u32 = 4;
-    pub const EntityId_field_number: u32 = 2;
-    pub const InitData_field_number: u32 = 10;
-    pub const ClientEntityId_field_number: u32 = 12;
+    pub const msg_id: u16 = 26944;
+    pub const CombatCommon_field_number: u32 = 6;
+    pub const EntityId_field_number: u32 = 12;
+    pub const InitData_field_number: u32 = 13;
+    pub const ClientEntityId_field_number: u32 = 5;
 };
 pub const LogicStateInitPush = struct {
-    pub const msg_id: u16 = 16642;
-    pub const CombatCommon_field_number: u32 = 15;
-    pub const EntityId_field_number: u32 = 6;
-    pub const InitData_field_number: u32 = 4;
-    pub const ClientEntityId_field_number: u32 = 7;
+    pub const msg_id: u16 = 21794;
+    pub const CombatCommon_field_number: u32 = 6;
+    pub const EntityId_field_number: u32 = 10;
+    pub const InitData_field_number: u32 = 14;
+    pub const ClientEntityId_field_number: u32 = 4;
 };
 pub const LogicStateInitResponse = struct {
-    pub const msg_id: u16 = 29984;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 21572;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const LogicStateInitNotify = struct {
-    pub const msg_id: u16 = 16553;
-    pub const CombatCommon_field_number: u32 = 15;
-    pub const EntityId_field_number: u32 = 10;
-    pub const InitData_field_number: u32 = 2;
+    pub const msg_id: u16 = 27674;
+    pub const CombatCommon_field_number: u32 = 11;
+    pub const EntityId_field_number: u32 = 12;
+    pub const InitData_field_number: u32 = 13;
 };
 pub const SwitchLogicStateRequest = struct {
-    pub const msg_id: u16 = 17062;
-    pub const States_field_number: u32 = 9;
-    pub const ClientEntityId_field_number: u32 = 15;
+    pub const msg_id: u16 = 22409;
+    pub const States_field_number: u32 = 1;
+    pub const ClientEntityId_field_number: u32 = 4;
 };
 pub const SwitchLogicStatePush = struct {
-    pub const msg_id: u16 = 18461;
-    pub const States_field_number: u32 = 6;
-    pub const ClientEntityId_field_number: u32 = 14;
+    pub const msg_id: u16 = 25995;
+    pub const States_field_number: u32 = 1;
+    pub const ClientEntityId_field_number: u32 = 2;
 };
 pub const SwitchLogicStateResponse = struct {
-    pub const msg_id: u16 = 22141;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 21144;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const SwitchLogicStateNotify = struct {
-    pub const msg_id: u16 = 25764;
-    pub const States_field_number: u32 = 8;
+    pub const msg_id: u16 = 24865;
+    pub const States_field_number: u32 = 7;
 };
 pub const EntityActiveRequest = struct {
-    pub const msg_id: u16 = 26157;
-    pub const EntityId_field_number: u32 = 1;
+    pub const msg_id: u16 = 20627;
+    pub const EntityId_field_number: u32 = 2;
 };
 pub const EntityActiveResponse = struct {
-    pub const msg_id: u16 = 19734;
-    pub const ErrorCode_field_number: u32 = 8;
-    pub const ComponentPbs_field_number: u32 = 13;
+    pub const msg_id: u16 = 18089;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const ComponentPbs_field_number: u32 = 10;
     pub const IsVisible_field_number: u32 = 12;
-    pub const Pos_field_number: u32 = 15;
-    pub const Rot_field_number: u32 = 10;
-    pub const AiControlPlayerId_field_number: u32 = 7;
+    pub const Pos_field_number: u32 = 11;
+    pub const Rot_field_number: u32 = 14;
+    pub const AiControlPlayerId_field_number: u32 = 8;
 };
 pub const AnimationGameplayTagRequest = struct {
-    pub const msg_id: u16 = 20782;
-    pub const AddTagIds_field_number: u32 = 15;
+    pub const msg_id: u16 = 21351;
+    pub const AddTagIds_field_number: u32 = 10;
     pub const RemoveTagIds_field_number: u32 = 6;
 };
 pub const AnimationGameplayTagPush = struct {
-    pub const msg_id: u16 = 15510;
-    pub const AddTagIds_field_number: u32 = 8;
-    pub const RemoveTagIds_field_number: u32 = 9;
+    pub const msg_id: u16 = 15063;
+    pub const AddTagIds_field_number: u32 = 15;
+    pub const RemoveTagIds_field_number: u32 = 6;
 };
 pub const AnimationGameplayTagResponse = struct {
-    pub const msg_id: u16 = 18524;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 27583;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const AnimationGameplayTagNotify = struct {
-    pub const msg_id: u16 = 17808;
-    pub const AddTagIds_field_number: u32 = 14;
-    pub const RemoveTagIds_field_number: u32 = 12;
+    pub const msg_id: u16 = 15662;
+    pub const AddTagIds_field_number: u32 = 8;
+    pub const RemoveTagIds_field_number: u32 = 6;
 };
 pub const AnimalDieRequest = struct {
-    pub const msg_id: u16 = 20952;
-    pub const EntityId_field_number: u32 = 13;
-    pub const Pos_field_number: u32 = 12;
+    pub const msg_id: u16 = 26447;
+    pub const EntityId_field_number: u32 = 11;
+    pub const Pos_field_number: u32 = 4;
 };
 pub const AnimalDieResponse = struct {
-    pub const msg_id: u16 = 15258;
-    pub const ErrorCode_field_number: u32 = 6;
-};
-pub const AnimalDestroyRequest = struct {
-    pub const msg_id: u16 = 26360;
-    pub const EntityId_field_number: u32 = 11;
-};
-pub const AnimalDestroyResponse = struct {
-    pub const msg_id: u16 = 26151;
-    pub const ErrorCode_field_number: u32 = 1;
-};
-pub const AnimalDropRequest = struct {
-    pub const msg_id: u16 = 27068;
-    pub const EntityId_field_number: u32 = 10;
-};
-pub const AnimalDropResponse = struct {
-    pub const msg_id: u16 = 29883;
-    pub const ErrorCode_field_number: u32 = 14;
-};
-pub const EntityStateReadyNotify = struct {
-    pub const msg_id: u16 = 27022;
-    pub const EntityId_field_number: u32 = 15;
-    pub const TagId_field_number: u32 = 11;
-    pub const Ready_field_number: u32 = 12;
-};
-pub const EntityInteractRequest = struct {
-    pub const msg_id: u16 = 23858;
-    pub const EntityId_field_number: u32 = 7;
-    pub const OptionIndex_field_number: u32 = 6;
-    pub const VisionEntityId_field_number: u32 = 14;
-};
-pub const EntityInteractResponse = struct {
-    pub const msg_id: u16 = 29979;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const Interacting_field_number: u32 = 8;
-};
-pub const EntityDynamicInteractRequest = struct {
-    pub const msg_id: u16 = 15821;
-    pub const EntityId_field_number: u32 = 12;
-    pub const OptionGuid_field_number: u32 = 8;
-};
-pub const EntityDynamicInteractResponse = struct {
-    pub const msg_id: u16 = 29039;
-    pub const ErrorCode_field_number: u32 = 4;
-    pub const Interacting_field_number: u32 = 8;
-};
-pub const BoneVisibleChangeRequest = struct {
-    pub const msg_id: u16 = 18467;
-    pub const BoneVisibleData_field_number: u32 = 11;
-};
-pub const BoneVisibleChangePush = struct {
-    pub const msg_id: u16 = 20838;
-    pub const BoneVisibleData_field_number: u32 = 3;
-};
-pub const BoneVisibleChangeResponse = struct {
-    pub const msg_id: u16 = 21695;
+    pub const msg_id: u16 = 22440;
     pub const ErrorCode_field_number: u32 = 12;
 };
+pub const AnimalDestroyRequest = struct {
+    pub const msg_id: u16 = 28489;
+    pub const EntityId_field_number: u32 = 2;
+};
+pub const AnimalDestroyResponse = struct {
+    pub const msg_id: u16 = 19164;
+    pub const ErrorCode_field_number: u32 = 2;
+};
+pub const AnimalDropRequest = struct {
+    pub const msg_id: u16 = 29353;
+    pub const EntityId_field_number: u32 = 4;
+};
+pub const AnimalDropResponse = struct {
+    pub const msg_id: u16 = 29090;
+    pub const ErrorCode_field_number: u32 = 10;
+};
+pub const EntityStateReadyNotify = struct {
+    pub const msg_id: u16 = 27538;
+    pub const EntityId_field_number: u32 = 3;
+    pub const TagId_field_number: u32 = 10;
+    pub const Ready_field_number: u32 = 15;
+};
+pub const EntityInteractRequest = struct {
+    pub const msg_id: u16 = 16808;
+    pub const EntityId_field_number: u32 = 9;
+    pub const OptionIndex_field_number: u32 = 10;
+    pub const VisionEntityId_field_number: u32 = 2;
+};
+pub const EntityInteractResponse = struct {
+    pub const msg_id: u16 = 20646;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const Interacting_field_number: u32 = 2;
+};
+pub const EntityDynamicInteractRequest = struct {
+    pub const msg_id: u16 = 24909;
+    pub const EntityId_field_number: u32 = 3;
+    pub const OptionGuid_field_number: u32 = 1;
+};
+pub const EntityDynamicInteractResponse = struct {
+    pub const msg_id: u16 = 26976;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const Interacting_field_number: u32 = 2;
+};
+pub const BoneVisibleChangeRequest = struct {
+    pub const msg_id: u16 = 21525;
+    pub const BoneVisibleData_field_number: u32 = 2;
+};
+pub const BoneVisibleChangePush = struct {
+    pub const msg_id: u16 = 21566;
+    pub const BoneVisibleData_field_number: u32 = 13;
+};
+pub const BoneVisibleChangeResponse = struct {
+    pub const msg_id: u16 = 25430;
+    pub const ErrorCode_field_number: u32 = 4;
+};
 pub const BoneVisibleChangeNotify = struct {
-    pub const msg_id: u16 = 29713;
-    pub const BoneVisibleData_field_number: u32 = 4;
+    pub const msg_id: u16 = 15346;
+    pub const BoneVisibleData_field_number: u32 = 3;
 };
 pub const EquipComponentPb = struct {
     pub const WeaponId_field_number: u32 = 1;
@@ -4613,62 +4789,62 @@ pub const CharacterAttachComponentPb = struct {
     pub const PbCombineTargetServerId_field_number: u32 = 2;
 };
 pub const EntityEquipChangeNotify = struct {
-    pub const msg_id: u16 = 27672;
-    pub const EntityId_field_number: u32 = 11;
-    pub const EquipComponent_field_number: u32 = 7;
+    pub const msg_id: u16 = 20780;
+    pub const EntityId_field_number: u32 = 7;
+    pub const EquipComponent_field_number: u32 = 3;
 };
 pub const EntityEquipSkinChangeNotify = struct {
-    pub const msg_id: u16 = 17965;
-    pub const EntityId_field_number: u32 = 5;
-    pub const WeaponSkinComponentPb_field_number: u32 = 12;
+    pub const msg_id: u16 = 15390;
+    pub const EntityId_field_number: u32 = 4;
+    pub const WeaponSkinComponentPb_field_number: u32 = 2;
 };
 pub const EntityDressOrnamentChangeNotify = struct {
-    pub const msg_id: u16 = 24410;
-    pub const EntityId_field_number: u32 = 4;
-    pub const OrnamentComponentPb_field_number: u32 = 14;
+    pub const msg_id: u16 = 16335;
+    pub const EntityId_field_number: u32 = 10;
+    pub const OrnamentComponentPb_field_number: u32 = 11;
 };
 pub const EntityStaticHookMoveRequest = struct {
-    pub const msg_id: u16 = 23825;
+    pub const msg_id: u16 = 26344;
     Target: ?union(enum) {
     } = null,
     pub const TargetEntityId_field_number: u32 = 10;
-    pub const TargetPos_field_number: u32 = 15;
-    pub const EntityId_field_number: u32 = 2;
-    pub const HookMoveType_field_number: u32 = 12;
-};
-pub const EntityStaticHookMovePush = struct {
-    pub const msg_id: u16 = 20537;
-    Target: ?union(enum) {
-    } = null,
-    pub const TargetEntityId_field_number: u32 = 15;
-    pub const TargetPos_field_number: u32 = 4;
-    pub const EntityId_field_number: u32 = 12;
-    pub const HookMoveType_field_number: u32 = 6;
-};
-pub const EntityStaticHookMoveResponse = struct {
-    pub const msg_id: u16 = 15040;
-    pub const ErrorCode_field_number: u32 = 11;
-};
-pub const EntityStaticHookMoveNotify = struct {
-    pub const msg_id: u16 = 26154;
-    Target: ?union(enum) {
-    } = null,
-    pub const TargetEntityId_field_number: u32 = 14;
-    pub const TargetPos_field_number: u32 = 10;
-    pub const EntityId_field_number: u32 = 9;
+    pub const TargetPos_field_number: u32 = 1;
+    pub const EntityId_field_number: u32 = 6;
     pub const HookMoveType_field_number: u32 = 13;
 };
+pub const EntityStaticHookMovePush = struct {
+    pub const msg_id: u16 = 26810;
+    Target: ?union(enum) {
+    } = null,
+    pub const TargetEntityId_field_number: u32 = 1;
+    pub const TargetPos_field_number: u32 = 13;
+    pub const EntityId_field_number: u32 = 8;
+    pub const HookMoveType_field_number: u32 = 10;
+};
+pub const EntityStaticHookMoveResponse = struct {
+    pub const msg_id: u16 = 25105;
+    pub const ErrorCode_field_number: u32 = 3;
+};
+pub const EntityStaticHookMoveNotify = struct {
+    pub const msg_id: u16 = 16063;
+    Target: ?union(enum) {
+    } = null,
+    pub const TargetEntityId_field_number: u32 = 5;
+    pub const TargetPos_field_number: u32 = 8;
+    pub const EntityId_field_number: u32 = 6;
+    pub const HookMoveType_field_number: u32 = 4;
+};
 pub const SilenceNpcNotify = struct {
-    pub const msg_id: u16 = 17104;
-    pub const vTs_field_number: u32 = 2;
+    pub const msg_id: u16 = 27411;
+    pub const vTs_field_number: u32 = 7;
 };
 pub const EntityPatrolStopRequest = struct {
-    pub const msg_id: u16 = 24266;
-    pub const EntityId_field_number: u32 = 5;
+    pub const msg_id: u16 = 16723;
+    pub const EntityId_field_number: u32 = 1;
 };
 pub const EntityPatrolStopResponse = struct {
-    pub const msg_id: u16 = 19611;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 29616;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const PatrolComponentPb = struct {
     pub const Dir_field_number: u32 = 1;
@@ -4685,13 +4861,13 @@ pub const DollGrabShowcaseComponentPb = struct {
     pub const DollItems_field_number: u32 = 1;
 };
 pub const DollSmallMapInfoRequest = struct {
-    pub const msg_id: u16 = 20965;
+    pub const msg_id: u16 = 23398;
 };
 pub const DollSmallMapInfoResponse = struct {
-    pub const msg_id: u16 = 19076;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const SceneUnlimitedScoreInfos_field_number: u32 = 12;
-    pub const SceneDollDeliveryInfos_field_number: u32 = 8;
+    pub const msg_id: u16 = 24326;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const SceneUnlimitedScoreInfos_field_number: u32 = 3;
+    pub const SceneDollDeliveryInfos_field_number: u32 = 6;
 };
 pub const SceneUnlimitedScoreInfo = struct {
     pub const instId_field_number: u32 = 1;
@@ -4711,14 +4887,14 @@ pub const DollDeliveryInfo = struct {
     pub const DeliveredDolls_field_number: u32 = 2;
 };
 pub const EntityPositionRequest = struct {
-    pub const msg_id: u16 = 21153;
-    pub const ConfigId_field_number: u32 = 9;
-    pub const DungeonInstanceId_field_number: u32 = 3;
+    pub const msg_id: u16 = 18760;
+    pub const ConfigId_field_number: u32 = 5;
+    pub const DungeonInstanceId_field_number: u32 = 6;
 };
 pub const EntityPositionResponse = struct {
-    pub const msg_id: u16 = 16641;
+    pub const msg_id: u16 = 23033;
     pub const ErrorCode_field_number: u32 = 9;
-    pub const Pos_field_number: u32 = 5;
+    pub const Pos_field_number: u32 = 13;
 };
 pub const ShieldInfoPb = struct {
     pub const Handle_field_number: u32 = 1;
@@ -4743,98 +4919,98 @@ pub const AttributesIdsComponentPb = struct {
     pub const PbSceneItemAttributeIds_field_number: u32 = 1;
 };
 pub const VehicleManipulateRequest = struct {
-    pub const msg_id: u16 = 21983;
+    pub const msg_id: u16 = 21443;
     Exit: ?union(enum) {
     } = null,
     pub const ExitType_field_number: u32 = 4;
-    pub const EntityId_field_number: u32 = 1;
-    pub const HostPlayerId_field_number: u32 = 9;
-    pub const IsEntering_field_number: u32 = 8;
-    pub const Seat_field_number: u32 = 11;
-    pub const ClientPredicted_field_number: u32 = 5;
+    pub const EntityId_field_number: u32 = 8;
+    pub const HostPlayerId_field_number: u32 = 1;
+    pub const IsEntering_field_number: u32 = 12;
+    pub const Seat_field_number: u32 = 3;
+    pub const ClientPredicted_field_number: u32 = 9;
     pub const ReasonMsg_field_number: u32 = 14;
 };
 pub const VehicleManipulateResponse = struct {
-    pub const msg_id: u16 = 23682;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 16400;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const VehicleFinishRequest = struct {
-    pub const msg_id: u16 = 19634;
-    pub const EntityId_field_number: u32 = 8;
+    pub const msg_id: u16 = 26267;
+    pub const EntityId_field_number: u32 = 7;
 };
 pub const VehicleFinishResponse = struct {
-    pub const msg_id: u16 = 17721;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 27296;
+    pub const ErrorCode_field_number: u32 = 1;
 };
 pub const EntityEnterVehicleRequest = struct {
-    pub const msg_id: u16 = 27542;
+    pub const msg_id: u16 = 16072;
     Exit: ?union(enum) {
     } = null,
-    pub const ExitType_field_number: u32 = 4;
-    pub const EntityId_field_number: u32 = 10;
-    pub const VehicleCreatureId_field_number: u32 = 13;
-    pub const HostPlayerId_field_number: u32 = 14;
-    pub const IsEntering_field_number: u32 = 2;
-    pub const Seat_field_number: u32 = 12;
-    pub const ClientPredicted_field_number: u32 = 3;
-    pub const ReasonMsg_field_number: u32 = 11;
+    pub const ExitType_field_number: u32 = 9;
+    pub const EntityId_field_number: u32 = 14;
+    pub const VehicleCreatureId_field_number: u32 = 6;
+    pub const HostPlayerId_field_number: u32 = 11;
+    pub const IsEntering_field_number: u32 = 8;
+    pub const Seat_field_number: u32 = 4;
+    pub const ClientPredicted_field_number: u32 = 13;
+    pub const ReasonMsg_field_number: u32 = 3;
 };
 pub const EntityEnterVehicleResponse = struct {
-    pub const msg_id: u16 = 25217;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 21947;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const VehicleUpdateEntityNotify = struct {
-    pub const msg_id: u16 = 16415;
-    pub const EntityId_field_number: u32 = 12;
-    pub const VehicleCreatureId_field_number: u32 = 4;
-    pub const Seat_field_number: u32 = 10;
-    pub const IsEntering_field_number: u32 = 5;
-    pub const ExitType_field_number: u32 = 7;
-    pub const ClientPredicted_field_number: u32 = 11;
+    pub const msg_id: u16 = 27561;
+    pub const EntityId_field_number: u32 = 10;
+    pub const VehicleCreatureId_field_number: u32 = 8;
+    pub const Seat_field_number: u32 = 6;
+    pub const IsEntering_field_number: u32 = 3;
+    pub const ExitType_field_number: u32 = 5;
+    pub const ClientPredicted_field_number: u32 = 7;
 };
 pub const VehiclePlayerData = struct {
     pub const EntityId_field_number: u32 = 1;
     pub const Seat_field_number: u32 = 2;
 };
 pub const ChangeVehicleRideSharingRequest = struct {
-    pub const msg_id: u16 = 22200;
-    pub const RoleId_field_number: u32 = 12;
+    pub const msg_id: u16 = 21049;
+    pub const RoleId_field_number: u32 = 13;
     pub const Seat_field_number: u32 = 7;
 };
 pub const ChangeVehicleRideSharingResponse = struct {
-    pub const msg_id: u16 = 21531;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 26496;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const RemoveRideSharingPassengerRequest = struct {
-    pub const msg_id: u16 = 26143;
-    pub const RoleId_field_number: u32 = 7;
+    pub const msg_id: u16 = 18054;
+    pub const RoleId_field_number: u32 = 2;
 };
 pub const RemoveRideSharingPassengerResponse = struct {
-    pub const msg_id: u16 = 20287;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 18045;
+    pub const ErrorCode_field_number: u32 = 11;
 };
 pub const UpdateVehicleRideSharingNotify = struct {
-    pub const msg_id: u16 = 20875;
-    pub const PlayerId_field_number: u32 = 6;
-    pub const RoleId_field_number: u32 = 10;
-    pub const Seat_field_number: u32 = 14;
-    pub const EntityId_field_number: u32 = 12;
+    pub const msg_id: u16 = 18923;
+    pub const PlayerId_field_number: u32 = 5;
+    pub const RoleId_field_number: u32 = 14;
+    pub const Seat_field_number: u32 = 10;
+    pub const EntityId_field_number: u32 = 6;
 };
 pub const SendMovieModeRideSharingRequest = struct {
-    pub const msg_id: u16 = 25279;
-    pub const IsInMovieRideSharingMode_field_number: u32 = 4;
-    pub const ShareRideMode_field_number: u32 = 9;
+    pub const msg_id: u16 = 16312;
+    pub const IsInMovieRideSharingMode_field_number: u32 = 1;
+    pub const ShareRideMode_field_number: u32 = 7;
 };
 pub const SendMovieModeRideSharingResponse = struct {
-    pub const msg_id: u16 = 25137;
-    pub const ErrorCode_field_number: u32 = 6;
+    pub const msg_id: u16 = 16719;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const VehicleShareNotify = struct {
-    pub const msg_id: u16 = 17830;
-    pub const PlayerId_field_number: u32 = 11;
-    pub const ShareRideMode_field_number: u32 = 7;
-    pub const IsInMovieRideSharingMode_field_number: u32 = 12;
-    pub const Reason_field_number: u32 = 14;
+    pub const msg_id: u16 = 29815;
+    pub const PlayerId_field_number: u32 = 14;
+    pub const ShareRideMode_field_number: u32 = 1;
+    pub const IsInMovieRideSharingMode_field_number: u32 = 10;
+    pub const Reason_field_number: u32 = 7;
 };
 pub const PatrolInfoComponentPb = struct {
     pub const SceneAiEnabled_field_number: u32 = 1;
@@ -5035,9 +5211,9 @@ pub const CalabashSkinComponentPb = struct {
     pub const CalabashSkinId_field_number: u32 = 1;
 };
 pub const EntityCalabashSkinChangeNotify = struct {
-    pub const msg_id: u16 = 25793;
-    pub const EntityId_field_number: u32 = 6;
-    pub const CalabashSkinCoponent_field_number: u32 = 13;
+    pub const msg_id: u16 = 19946;
+    pub const EntityId_field_number: u32 = 13;
+    pub const CalabashSkinCoponent_field_number: u32 = 8;
 };
 pub const HonamiStoryDropItemComponentPb = struct {
     pub const Item_field_number: u32 = 1;
@@ -5154,20 +5330,27 @@ pub const ClientEntityInfoPb = struct {
     pub const IsClientEntityConfig_field_number: u32 = 4;
 };
 pub const ApplySceneClientEntityIncIdRequest = struct {
-    pub const msg_id: u16 = 24599;
-    pub const EntityConfigId_field_number: u32 = 8;
+    pub const msg_id: u16 = 24841;
+    pub const EntityConfigId_field_number: u32 = 15;
 };
 pub const ApplySceneClientEntityIncIdResponse = struct {
-    pub const msg_id: u16 = 20448;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const InstId_field_number: u32 = 15;
-    pub const ClientEntityInfo_field_number: u32 = 13;
+    pub const msg_id: u16 = 28797;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const InstId_field_number: u32 = 14;
+    pub const ClientEntityInfo_field_number: u32 = 1;
 };
 pub const SquadPropComponentPb = struct {
     pub const Attributes_field_number: u32 = 1;
 };
+pub const MechaComponentPb = struct {
+    pub const Driver_field_number: u32 = 1;
+    pub const Suit_field_number: u32 = 2;
+};
 pub const ConnectorComponentPb = struct {
     pub const HasInitiatedConnect_field_number: u32 = 1;
+};
+pub const ExploreSkillInteractGroupComponentPb = struct {
+    pub const FinishEavesdrop_field_number: u32 = 1;
 };
 pub const VisionSkillInformation = struct {
     pub const SkillId_field_number: u32 = 1;
@@ -5177,18 +5360,18 @@ pub const VisionSkillInformation = struct {
     pub const Index_field_number: u32 = 5;
 };
 pub const VisionSkillChangeNotify = struct {
-    pub const msg_id: u16 = 25196;
-    pub const EntityId_field_number: u32 = 11;
-    pub const VisionSkillInfos_field_number: u32 = 1;
+    pub const msg_id: u16 = 18780;
+    pub const EntityId_field_number: u32 = 14;
+    pub const VisionSkillInfos_field_number: u32 = 9;
     pub const PhantomSkillInfo_field_number: u32 = 8;
 };
 pub const PartComponentPb = struct {
     pub const PartLifeInfos_field_number: u32 = 1;
 };
 pub const PartComponentInitNotify = struct {
-    pub const msg_id: u16 = 25520;
-    pub const EntityId_field_number: u32 = 6;
-    pub const PartComponent_field_number: u32 = 2;
+    pub const msg_id: u16 = 17467;
+    pub const EntityId_field_number: u32 = 13;
+    pub const PartComponent_field_number: u32 = 15;
 };
 pub const PartInformation = struct {
     pub const PartIndex_field_number: u32 = 1;
@@ -5203,231 +5386,237 @@ pub const PartUpdateInfo = struct {
     pub const Reset_field_number: u32 = 3;
 };
 pub const PartUpdateRequest = struct {
-    pub const msg_id: u16 = 22158;
-    pub const EntityId_field_number: u32 = 1;
-    pub const PartUpdateInfos_field_number: u32 = 2;
-};
-pub const PartUpdatePush = struct {
-    pub const msg_id: u16 = 25777;
-    pub const EntityId_field_number: u32 = 8;
+    pub const msg_id: u16 = 23588;
+    pub const EntityId_field_number: u32 = 11;
     pub const PartUpdateInfos_field_number: u32 = 6;
 };
+pub const PartUpdatePush = struct {
+    pub const msg_id: u16 = 27175;
+    pub const EntityId_field_number: u32 = 14;
+    pub const PartUpdateInfos_field_number: u32 = 11;
+};
 pub const PartUpdateResponse = struct {
-    pub const msg_id: u16 = 23891;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 25349;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const PartUpdateNotify = struct {
-    pub const msg_id: u16 = 24482;
-    pub const EntityId_field_number: u32 = 13;
-    pub const PartInfos_field_number: u32 = 10;
+    pub const msg_id: u16 = 23484;
+    pub const EntityId_field_number: u32 = 11;
+    pub const PartInfos_field_number: u32 = 1;
 };
 pub const ApplyGameplayEffectRequest = struct {
-    pub const msg_id: u16 = 26992;
+    pub const msg_id: u16 = 28938;
     Time: ?union(enum) {
     } = null,
-    pub const Duration_field_number: u32 = 12;
-    pub const Handle_field_number: u32 = 5;
-    pub const Id_field_number: u32 = 13;
-    pub const Level_field_number: u32 = 6;
-    pub const InstigatorId_field_number: u32 = 10;
-    pub const ApplyType_field_number: u32 = 1;
-    pub const ServerId_field_number: u32 = 4;
-    pub const StackCount_field_number: u32 = 15;
-    pub const IsActive_field_number: u32 = 2;
+    pub const Duration_field_number: u32 = 8;
+    pub const Handle_field_number: u32 = 13;
+    pub const Id_field_number: u32 = 7;
+    pub const Level_field_number: u32 = 10;
+    pub const InstigatorId_field_number: u32 = 14;
+    pub const ApplyType_field_number: u32 = 2;
+    pub const ServerId_field_number: u32 = 6;
+    pub const StackCount_field_number: u32 = 4;
+    pub const IsActive_field_number: u32 = 5;
+    pub const SourceStackKey_field_number: u32 = 12;
 };
 pub const ApplyGameplayEffectPush = struct {
-    pub const msg_id: u16 = 17445;
+    pub const msg_id: u16 = 24034;
     Time: ?union(enum) {
     } = null,
-    pub const Duration_field_number: u32 = 11;
-    pub const Handle_field_number: u32 = 8;
-    pub const Id_field_number: u32 = 15;
-    pub const Level_field_number: u32 = 7;
-    pub const InstigatorId_field_number: u32 = 10;
-    pub const ApplyType_field_number: u32 = 6;
-    pub const ServerId_field_number: u32 = 3;
-    pub const StackCount_field_number: u32 = 12;
+    pub const Duration_field_number: u32 = 14;
+    pub const Handle_field_number: u32 = 10;
+    pub const Id_field_number: u32 = 8;
+    pub const Level_field_number: u32 = 1;
+    pub const InstigatorId_field_number: u32 = 3;
+    pub const ApplyType_field_number: u32 = 13;
+    pub const ServerId_field_number: u32 = 7;
+    pub const StackCount_field_number: u32 = 2;
     pub const IsActive_field_number: u32 = 4;
-    pub const Reason_field_number: u32 = 1;
-    pub const ConfBuffId_field_number: u32 = 14;
+    pub const Reason_field_number: u32 = 6;
+    pub const ConfBuffId_field_number: u32 = 11;
+    pub const SourceStackKey_field_number: u32 = 12;
 };
 pub const ApplyGameplayEffectResponse = struct {
-    pub const msg_id: u16 = 23904;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 22969;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const ApplyGameplayEffectNotify = struct {
-    pub const msg_id: u16 = 26040;
+    pub const msg_id: u16 = 20471;
     CRoundAction: ?union(enum) {
     } = null,
     Time: ?union(enum) {
     } = null,
-    pub const Duration_field_number: u32 = 1;
-    pub const LeftDuration_field_number: u32 = 3;
-    pub const Handle_field_number: u32 = 6;
-    pub const Id_field_number: u32 = 13;
-    pub const Level_field_number: u32 = 11;
-    pub const EntityId_field_number: u32 = 14;
-    pub const InstigatorId_field_number: u32 = 9;
-    pub const ApplyType_field_number: u32 = 4;
-    pub const IsActive_field_number: u32 = 7;
-    pub const ServerId_field_number: u32 = 2;
-    pub const StackCount_field_number: u32 = 10;
-    pub const ConfBuffId_field_number: u32 = 12;
+    pub const Duration_field_number: u32 = 3;
+    pub const LeftDuration_field_number: u32 = 15;
+    pub const Handle_field_number: u32 = 8;
+    pub const Id_field_number: u32 = 9;
+    pub const Level_field_number: u32 = 2;
+    pub const EntityId_field_number: u32 = 12;
+    pub const InstigatorId_field_number: u32 = 1;
+    pub const ApplyType_field_number: u32 = 13;
+    pub const IsActive_field_number: u32 = 10;
+    pub const ServerId_field_number: u32 = 7;
+    pub const StackCount_field_number: u32 = 6;
+    pub const ConfBuffId_field_number: u32 = 14;
+    pub const SourceStackKey_field_number: u32 = 11;
 };
 pub const RemoveGameplayEffectRequest = struct {
-    pub const msg_id: u16 = 15998;
-    pub const Handle_field_number: u32 = 1;
-    pub const EntityId_field_number: u32 = 6;
-    pub const IsPrematureRemoval_field_number: u32 = 14;
+    pub const msg_id: u16 = 16588;
+    pub const Handle_field_number: u32 = 6;
+    pub const EntityId_field_number: u32 = 9;
+    pub const IsPrematureRemoval_field_number: u32 = 1;
 };
 pub const RemoveGameplayEffectPush = struct {
-    pub const msg_id: u16 = 29542;
-    pub const Handle_field_number: u32 = 8;
-    pub const EntityId_field_number: u32 = 14;
-    pub const IsPrematureRemoval_field_number: u32 = 1;
-    pub const Reason_field_number: u32 = 5;
-    pub const InstigatorId_field_number: u32 = 10;
+    pub const msg_id: u16 = 20960;
+    pub const Handle_field_number: u32 = 11;
+    pub const EntityId_field_number: u32 = 3;
+    pub const IsPrematureRemoval_field_number: u32 = 4;
+    pub const Reason_field_number: u32 = 10;
+    pub const InstigatorId_field_number: u32 = 5;
 };
 pub const RemoveGameplayEffectResponse = struct {
-    pub const msg_id: u16 = 29948;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const Handle_field_number: u32 = 3;
+    pub const msg_id: u16 = 17272;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const Handle_field_number: u32 = 6;
 };
 pub const RemoveGameplayEffectNotify = struct {
-    pub const msg_id: u16 = 18172;
-    pub const Handle_field_number: u32 = 1;
-    pub const EntityId_field_number: u32 = 10;
-    pub const InstigatorId_field_number: u32 = 7;
+    pub const msg_id: u16 = 19056;
+    pub const Handle_field_number: u32 = 10;
+    pub const EntityId_field_number: u32 = 11;
+    pub const InstigatorId_field_number: u32 = 15;
 };
 pub const OrderApplyBuffRequest = struct {
-    pub const msg_id: u16 = 21297;
+    pub const msg_id: u16 = 24344;
+    Time: ?union(enum) {
+    } = null,
+    pub const Duration_field_number: u32 = 5;
+    pub const Id_field_number: u32 = 11;
+    pub const Level_field_number: u32 = 3;
+    pub const InstigatorId_field_number: u32 = 7;
+    pub const ApplyType_field_number: u32 = 15;
+    pub const ServerId_field_number: u32 = 2;
+    pub const StackCount_field_number: u32 = 9;
+    pub const IsIterable_field_number: u32 = 13;
+    pub const TransferContextId_field_number: u32 = 14;
+    pub const Reason_field_number: u32 = 12;
+    pub const SourceStackKey_field_number: u32 = 1;
+};
+pub const OrderApplyBuffResponse = struct {
+    pub const msg_id: u16 = 18718;
+    pub const ErrorCode_field_number: u32 = 10;
+};
+pub const OrderRemoveBuffRequest = struct {
+    pub const msg_id: u16 = 27441;
+    pub const Id_field_number: u32 = 8;
+    pub const StackCount_field_number: u32 = 11;
+    pub const Reason_field_number: u32 = 2;
+    pub const InstigatorId_field_number: u32 = 3;
+};
+pub const OrderRemoveBuffResponse = struct {
+    pub const msg_id: u16 = 26939;
+    pub const ErrorCode_field_number: u32 = 2;
+};
+pub const OrderApplyBuffNotify = struct {
+    pub const msg_id: u16 = 25587;
     Time: ?union(enum) {
     } = null,
     pub const Duration_field_number: u32 = 15;
-    pub const Id_field_number: u32 = 7;
-    pub const Level_field_number: u32 = 3;
+    pub const Id_field_number: u32 = 11;
+    pub const Level_field_number: u32 = 8;
     pub const InstigatorId_field_number: u32 = 1;
-    pub const ApplyType_field_number: u32 = 13;
-    pub const ServerId_field_number: u32 = 10;
-    pub const StackCount_field_number: u32 = 6;
-    pub const IsIterable_field_number: u32 = 2;
-    pub const TransferContextId_field_number: u32 = 4;
-    pub const Reason_field_number: u32 = 5;
-};
-pub const OrderApplyBuffResponse = struct {
-    pub const msg_id: u16 = 15979;
-    pub const ErrorCode_field_number: u32 = 8;
-};
-pub const OrderRemoveBuffRequest = struct {
-    pub const msg_id: u16 = 26903;
-    pub const Id_field_number: u32 = 10;
-    pub const StackCount_field_number: u32 = 8;
-    pub const Reason_field_number: u32 = 6;
-    pub const InstigatorId_field_number: u32 = 13;
-};
-pub const OrderRemoveBuffResponse = struct {
-    pub const msg_id: u16 = 17733;
-    pub const ErrorCode_field_number: u32 = 13;
-};
-pub const OrderApplyBuffNotify = struct {
-    pub const msg_id: u16 = 19792;
-    Time: ?union(enum) {
-    } = null,
-    pub const Duration_field_number: u32 = 12;
-    pub const Id_field_number: u32 = 3;
-    pub const Level_field_number: u32 = 6;
-    pub const InstigatorId_field_number: u32 = 14;
-    pub const ApplyType_field_number: u32 = 4;
-    pub const ServerId_field_number: u32 = 11;
-    pub const StackCount_field_number: u32 = 13;
-    pub const IsIterable_field_number: u32 = 9;
+    pub const ApplyType_field_number: u32 = 12;
+    pub const ServerId_field_number: u32 = 7;
+    pub const StackCount_field_number: u32 = 14;
+    pub const IsIterable_field_number: u32 = 10;
 };
 pub const OrderRemoveBuffNotify = struct {
-    pub const msg_id: u16 = 20935;
-    pub const Id_field_number: u32 = 2;
-    pub const StackCount_field_number: u32 = 15;
+    pub const msg_id: u16 = 28617;
+    pub const Id_field_number: u32 = 14;
+    pub const StackCount_field_number: u32 = 2;
 };
 pub const ApplyBuffS2cRequestNotify = struct {
-    pub const msg_id: u16 = 17614;
+    pub const msg_id: u16 = 15053;
     Time: ?union(enum) {
     } = null,
-    pub const Duration_field_number: u32 = 9;
-    pub const Id_field_number: u32 = 5;
-    pub const Level_field_number: u32 = 7;
-    pub const InstigatorId_field_number: u32 = 3;
-    pub const ApplyType_field_number: u32 = 15;
-    pub const ServerId_field_number: u32 = 12;
-    pub const StackCount_field_number: u32 = 13;
-    pub const IsIterable_field_number: u32 = 6;
-    pub const Reason_field_number: u32 = 4;
+    pub const Duration_field_number: u32 = 2;
+    pub const Id_field_number: u32 = 10;
+    pub const Level_field_number: u32 = 6;
+    pub const InstigatorId_field_number: u32 = 9;
+    pub const ApplyType_field_number: u32 = 7;
+    pub const ServerId_field_number: u32 = 8;
+    pub const StackCount_field_number: u32 = 1;
+    pub const IsIterable_field_number: u32 = 5;
+    pub const Reason_field_number: u32 = 13;
+    pub const SourceStackKey_field_number: u32 = 4;
 };
 pub const ApplyBuffS2cResponsePush = struct {
-    pub const msg_id: u16 = 17435;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const Handle_field_number: u32 = 10;
-    pub const IsActive_field_number: u32 = 8;
+    pub const msg_id: u16 = 17566;
+    pub const ErrorCode_field_number: u32 = 15;
+    pub const Handle_field_number: u32 = 12;
+    pub const IsActive_field_number: u32 = 2;
 };
 pub const RemoveBuffS2cRequestNotify = struct {
-    pub const msg_id: u16 = 28392;
-    pub const Handle_field_number: u32 = 9;
-    pub const StackCount_field_number: u32 = 1;
-    pub const Reason_field_number: u32 = 11;
-    pub const InstigatorId_field_number: u32 = 15;
+    pub const msg_id: u16 = 25549;
+    pub const Handle_field_number: u32 = 5;
+    pub const StackCount_field_number: u32 = 11;
+    pub const Reason_field_number: u32 = 2;
+    pub const InstigatorId_field_number: u32 = 10;
 };
 pub const RemoveBuffS2cResponsePush = struct {
-    pub const msg_id: u16 = 16300;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 16912;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const RemoveBuffByIdS2cRequestNotify = struct {
-    pub const msg_id: u16 = 25284;
-    pub const BuffId_field_number: u32 = 8;
-    pub const StackCount_field_number: u32 = 14;
-    pub const Reason_field_number: u32 = 13;
-    pub const InstigatorId_field_number: u32 = 4;
+    pub const msg_id: u16 = 21537;
+    pub const BuffId_field_number: u32 = 10;
+    pub const StackCount_field_number: u32 = 2;
+    pub const Reason_field_number: u32 = 4;
+    pub const InstigatorId_field_number: u32 = 15;
 };
 pub const RemoveBuffByIdS2cResponsePush = struct {
-    pub const msg_id: u16 = 15939;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 24352;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const BroadcastAddBuffFailedNotify = struct {
-    pub const msg_id: u16 = 19969;
-    pub const BuffId_field_number: u32 = 1;
-    pub const StackCount_field_number: u32 = 14;
-    pub const InstigatorId_field_number: u32 = 3;
-    pub const TransferContextId_field_number: u32 = 5;
+    pub const msg_id: u16 = 22414;
+    pub const BuffId_field_number: u32 = 13;
+    pub const StackCount_field_number: u32 = 7;
+    pub const InstigatorId_field_number: u32 = 10;
+    pub const TransferContextId_field_number: u32 = 2;
+    pub const SourceStackKey_field_number: u32 = 4;
 };
 pub const ActivateBuffRequest = struct {
-    pub const msg_id: u16 = 27416;
+    pub const msg_id: u16 = 22705;
     pub const Handle_field_number: u32 = 5;
-    pub const On_field_number: u32 = 4;
+    pub const On_field_number: u32 = 11;
 };
 pub const ActiveBuffPush = struct {
-    pub const msg_id: u16 = 16028;
-    pub const Handle_field_number: u32 = 13;
+    pub const msg_id: u16 = 26852;
+    pub const Handle_field_number: u32 = 12;
     pub const On_field_number: u32 = 15;
 };
 pub const ActivateBuffResponse = struct {
-    pub const msg_id: u16 = 19166;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 26134;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const ActivateBuffNotify = struct {
-    pub const msg_id: u16 = 29719;
-    pub const Handle_field_number: u32 = 7;
-    pub const On_field_number: u32 = 2;
+    pub const msg_id: u16 = 19074;
+    pub const Handle_field_number: u32 = 8;
+    pub const On_field_number: u32 = 3;
 };
 pub const OrderRemoveBuffByTagsRequest = struct {
-    pub const msg_id: u16 = 20210;
-    pub const TagIds_field_number: u32 = 15;
-    pub const InstigatorId_field_number: u32 = 12;
+    pub const msg_id: u16 = 22965;
+    pub const TagIds_field_number: u32 = 6;
+    pub const InstigatorId_field_number: u32 = 3;
 };
 pub const OrderRemoveBuffByTagsResponse = struct {
-    pub const msg_id: u16 = 20335;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 20978;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const OrderRemoveBuffByTagsNotify = struct {
-    pub const msg_id: u16 = 23871;
-    pub const TagIds_field_number: u32 = 5;
-    pub const InstigatorId_field_number: u32 = 3;
+    pub const msg_id: u16 = 15046;
+    pub const TagIds_field_number: u32 = 7;
+    pub const InstigatorId_field_number: u32 = 1;
 };
 pub const AttributeEventEffectData = struct {
     pub const TriggeredActiveHandles_field_number: u32 = 1;
@@ -5441,122 +5630,122 @@ pub const FightBuffEffectContext = struct {
     pub const AttributeEventEffectData_field_number: u32 = 6;
 };
 pub const BuffStackCountRequest = struct {
-    pub const msg_id: u16 = 24150;
+    pub const msg_id: u16 = 25345;
     pub const HandleId_field_number: u32 = 11;
-    pub const NewStackCount_field_number: u32 = 9;
-    pub const IsPrematureRemoval_field_number: u32 = 3;
-    pub const InstigatorId_field_number: u32 = 15;
+    pub const NewStackCount_field_number: u32 = 2;
+    pub const IsPrematureRemoval_field_number: u32 = 5;
+    pub const InstigatorId_field_number: u32 = 7;
 };
 pub const BuffStackCountPush = struct {
-    pub const msg_id: u16 = 17747;
-    pub const HandleId_field_number: u32 = 9;
-    pub const NewStackCount_field_number: u32 = 8;
-    pub const IsPrematureRemoval_field_number: u32 = 2;
-    pub const InstigatorId_field_number: u32 = 10;
-    pub const NotRefreshDuration_field_number: u32 = 3;
-    pub const NotRefreshPeriod_field_number: u32 = 1;
-    pub const Duration_field_number: u32 = 5;
-    pub const Reason_field_number: u32 = 7;
+    pub const msg_id: u16 = 25122;
+    pub const HandleId_field_number: u32 = 12;
+    pub const NewStackCount_field_number: u32 = 2;
+    pub const IsPrematureRemoval_field_number: u32 = 13;
+    pub const InstigatorId_field_number: u32 = 11;
+    pub const NotRefreshDuration_field_number: u32 = 10;
+    pub const NotRefreshPeriod_field_number: u32 = 6;
+    pub const Duration_field_number: u32 = 7;
+    pub const Reason_field_number: u32 = 3;
 };
 pub const BuffStackCountResponse = struct {
-    pub const msg_id: u16 = 16438;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 22371;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const BuffStackCountNotify = struct {
-    pub const msg_id: u16 = 19317;
+    pub const msg_id: u16 = 29022;
     Time: ?union(enum) {
     } = null,
     gFs: ?union(enum) {
     } = null,
-    pub const Duration_field_number: u32 = 13;
-    pub const LeftDuration_field_number: u32 = 2;
-    pub const HandleId_field_number: u32 = 5;
-    pub const NewStackCount_field_number: u32 = 6;
-    pub const InstigatorId_field_number: u32 = 10;
-    pub const NotRefreshDuration_field_number: u32 = 7;
-    pub const NotRefreshPeriod_field_number: u32 = 15;
+    pub const Duration_field_number: u32 = 6;
+    pub const LeftDuration_field_number: u32 = 1;
+    pub const HandleId_field_number: u32 = 7;
+    pub const NewStackCount_field_number: u32 = 2;
+    pub const InstigatorId_field_number: u32 = 5;
+    pub const NotRefreshDuration_field_number: u32 = 15;
+    pub const NotRefreshPeriod_field_number: u32 = 13;
 };
 pub const BuffEffectCd = struct {
     pub const BuffId_field_number: u32 = 1;
     pub const ListCdRemaining_field_number: u32 = 2;
 };
 pub const BuffEffectRequest = struct {
-    pub const msg_id: u16 = 22402;
-    pub const HandleId_field_number: u32 = 3;
-    pub const Index_field_number: u32 = 12;
+    pub const msg_id: u16 = 22540;
+    pub const HandleId_field_number: u32 = 6;
+    pub const Index_field_number: u32 = 13;
 };
 pub const BuffEffectPush = struct {
-    pub const msg_id: u16 = 26677;
-    pub const HandleId_field_number: u32 = 4;
-    pub const Index_field_number: u32 = 14;
+    pub const msg_id: u16 = 17489;
+    pub const HandleId_field_number: u32 = 7;
+    pub const Index_field_number: u32 = 12;
 };
 pub const BuffEffectResponse = struct {
-    pub const msg_id: u16 = 20053;
-    pub const ErrorCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 16304;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const BuffDurationNotify = struct {
-    pub const msg_id: u16 = 24676;
+    pub const msg_id: u16 = 22479;
     Time: ?union(enum) {
     } = null,
     gFs: ?union(enum) {
     } = null,
     pub const Duration_field_number: u32 = 13;
-    pub const LeftDuration_field_number: u32 = 6;
-    pub const HandleId_field_number: u32 = 8;
+    pub const LeftDuration_field_number: u32 = 1;
+    pub const HandleId_field_number: u32 = 6;
 };
 pub const RefreshBuffDurationPush = struct {
-    pub const msg_id: u16 = 24982;
-    pub const BuffIds_field_number: u32 = 4;
+    pub const msg_id: u16 = 23990;
+    pub const BuffIds_field_number: u32 = 7;
 };
 pub const BuffEffectExecutePush = struct {
-    pub const msg_id: u16 = 18599;
-    pub const HandleId_field_number: u32 = 8;
+    pub const msg_id: u16 = 22857;
+    pub const HandleId_field_number: u32 = 1;
     pub const Index_field_number: u32 = 11;
 };
 pub const RemoveBuffByServerIdS2cRequestNotify = struct {
-    pub const msg_id: u16 = 15505;
-    pub const ServerId_field_number: u32 = 11;
-    pub const StackCount_field_number: u32 = 3;
-    pub const Reason_field_number: u32 = 2;
-    pub const InstigatorId_field_number: u32 = 7;
+    pub const msg_id: u16 = 29745;
+    pub const ServerId_field_number: u32 = 10;
+    pub const StackCount_field_number: u32 = 12;
+    pub const Reason_field_number: u32 = 3;
+    pub const InstigatorId_field_number: u32 = 9;
 };
 pub const ChangeStateRequest = struct {
-    pub const msg_id: u16 = 20524;
+    pub const msg_id: u16 = 16157;
     pub const FsmId_field_number: u32 = 15;
-    pub const FromState_field_number: u32 = 2;
-    pub const ToState_field_number: u32 = 14;
+    pub const FromState_field_number: u32 = 3;
+    pub const ToState_field_number: u32 = 9;
 };
 pub const ChangeStateResponse = struct {
-    pub const msg_id: u16 = 28519;
-    pub const FsmId_field_number: u32 = 7;
-    pub const Error_field_number: u32 = 1;
-    pub const CurrentState_field_number: u32 = 13;
+    pub const msg_id: u16 = 26853;
+    pub const FsmId_field_number: u32 = 14;
+    pub const Error_field_number: u32 = 2;
+    pub const CurrentState_field_number: u32 = 8;
 };
 pub const ChangeStateNotify = struct {
-    pub const msg_id: u16 = 19168;
-    pub const FsmId_field_number: u32 = 12;
-    pub const FromState_field_number: u32 = 7;
-    pub const ToState_field_number: u32 = 4;
+    pub const msg_id: u16 = 25121;
+    pub const FsmId_field_number: u32 = 9;
+    pub const FromState_field_number: u32 = 6;
+    pub const ToState_field_number: u32 = 11;
 };
 pub const ChangeStateConfirmRequest = struct {
-    pub const msg_id: u16 = 17371;
-    pub const FsmId_field_number: u32 = 14;
-    pub const State_field_number: u32 = 5;
+    pub const msg_id: u16 = 26054;
+    pub const FsmId_field_number: u32 = 5;
+    pub const State_field_number: u32 = 4;
 };
 pub const ChangeStateConfirmPush = struct {
-    pub const msg_id: u16 = 24241;
-    pub const FsmId_field_number: u32 = 12;
-    pub const State_field_number: u32 = 5;
+    pub const msg_id: u16 = 27236;
+    pub const FsmId_field_number: u32 = 7;
+    pub const State_field_number: u32 = 11;
 };
 pub const ChangeStateConfirmResponse = struct {
-    pub const msg_id: u16 = 22660;
-    pub const FsmId_field_number: u32 = 2;
-    pub const State_field_number: u32 = 13;
-    pub const Error_field_number: u32 = 12;
+    pub const msg_id: u16 = 21126;
+    pub const FsmId_field_number: u32 = 6;
+    pub const State_field_number: u32 = 5;
+    pub const Error_field_number: u32 = 8;
 };
 pub const ChangeStateConfirmNotify = struct {
-    pub const msg_id: u16 = 27547;
-    pub const FsmId_field_number: u32 = 9;
+    pub const msg_id: u16 = 19275;
+    pub const FsmId_field_number: u32 = 14;
     pub const State_field_number: u32 = 11;
 };
 pub const DFsm = struct {
@@ -5573,40 +5762,40 @@ pub const EntityFsmComponentPb = struct {
     pub const FsmCustomBlackboardDatas_field_number: u32 = 5;
 };
 pub const FsmConditionPassRequest = struct {
-    pub const msg_id: u16 = 21831;
-    pub const FsmId_field_number: u32 = 3;
-    pub const FromState_field_number: u32 = 10;
-    pub const ToState_field_number: u32 = 15;
-    pub const ConditionIndex_field_number: u32 = 6;
-    pub const Value_field_number: u32 = 7;
+    pub const msg_id: u16 = 23465;
+    pub const FsmId_field_number: u32 = 9;
+    pub const FromState_field_number: u32 = 3;
+    pub const ToState_field_number: u32 = 8;
+    pub const ConditionIndex_field_number: u32 = 2;
+    pub const Value_field_number: u32 = 6;
 };
 pub const FsmConditionPassResponse = struct {
-    pub const msg_id: u16 = 18028;
-    pub const FsmId_field_number: u32 = 13;
-    pub const Error_field_number: u32 = 14;
+    pub const msg_id: u16 = 29475;
+    pub const FsmId_field_number: u32 = 10;
+    pub const Error_field_number: u32 = 1;
 };
 pub const FsmConditionPassPush = struct {
-    pub const msg_id: u16 = 24334;
-    pub const FsmId_field_number: u32 = 13;
-    pub const FromState_field_number: u32 = 12;
-    pub const ToState_field_number: u32 = 14;
-    pub const ConditionIndex_field_number: u32 = 15;
-    pub const Value_field_number: u32 = 2;
+    pub const msg_id: u16 = 17131;
+    pub const FsmId_field_number: u32 = 4;
+    pub const FromState_field_number: u32 = 13;
+    pub const ToState_field_number: u32 = 12;
+    pub const ConditionIndex_field_number: u32 = 5;
+    pub const Value_field_number: u32 = 11;
 };
 pub const FsmResetNotify = struct {
-    pub const msg_id: u16 = 28366;
-    pub const EntityFsmComponentPb_field_number: u32 = 14;
+    pub const msg_id: u16 = 19990;
+    pub const EntityFsmComponentPb_field_number: u32 = 15;
 };
 pub const FsmBlackboardNotify = struct {
-    pub const msg_id: u16 = 21151;
-    pub const FsmBlackBoards_field_number: u32 = 5;
+    pub const msg_id: u16 = 17193;
+    pub const FsmBlackBoards_field_number: u32 = 4;
 };
 pub const FsmCustomBlackboardDatas = struct {
     pub const BlackboardIntValues_field_number: u32 = 1;
 };
 pub const FsmCustomBlackboardNotify = struct {
-    pub const msg_id: u16 = 18543;
-    pub const FsmCustomBlackboardDatas_field_number: u32 = 6;
+    pub const msg_id: u16 = 15401;
+    pub const FsmCustomBlackboardDatas_field_number: u32 = 11;
 };
 pub const DFsmBlackBoard = struct {
     pub const Key_field_number: u32 = 1;
@@ -5617,42 +5806,42 @@ pub const DFsmBlackboardCustom = struct {
     pub const Value_field_number: u32 = 2;
 };
 pub const FsmStateBehaviorRequest = struct {
-    pub const msg_id: u16 = 23005;
+    pub const msg_id: u16 = 18198;
     pub const FsmId_field_number: u32 = 14;
-    pub const State_field_number: u32 = 7;
-    pub const Index_field_number: u32 = 1;
-    pub const Type_field_number: u32 = 15;
+    pub const State_field_number: u32 = 12;
+    pub const Index_field_number: u32 = 13;
+    pub const Type_field_number: u32 = 4;
 };
 pub const FsmStateBehaviorResponse = struct {
-    pub const msg_id: u16 = 21048;
-    pub const FsmId_field_number: u32 = 14;
-    pub const State_field_number: u32 = 15;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 17245;
+    pub const FsmId_field_number: u32 = 11;
+    pub const State_field_number: u32 = 7;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const FsmPlayMontageRequest = struct {
-    pub const msg_id: u16 = 25815;
+    pub const msg_id: u16 = 22572;
     pub const MontageName_field_number: u32 = 8;
-    pub const MontagePathHash_field_number: u32 = 14;
+    pub const MontagePathHash_field_number: u32 = 10;
     pub const SpeedRatio_field_number: u32 = 3;
-    pub const StartSection_field_number: u32 = 12;
+    pub const StartSection_field_number: u32 = 14;
     pub const StartTimeSeconds_field_number: u32 = 1;
 };
 pub const FsmPlayMontagePush = struct {
-    pub const msg_id: u16 = 28981;
-    pub const MontageName_field_number: u32 = 12;
-    pub const MontagePathHash_field_number: u32 = 2;
-    pub const SpeedRatio_field_number: u32 = 13;
-    pub const StartSection_field_number: u32 = 9;
-    pub const StartTimeSeconds_field_number: u32 = 15;
+    pub const msg_id: u16 = 21592;
+    pub const MontageName_field_number: u32 = 5;
+    pub const MontagePathHash_field_number: u32 = 10;
+    pub const SpeedRatio_field_number: u32 = 14;
+    pub const StartSection_field_number: u32 = 4;
+    pub const StartTimeSeconds_field_number: u32 = 12;
 };
 pub const FsmPlayMontageResponse = struct {
-    pub const msg_id: u16 = 25141;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 16811;
+    pub const ErrorCode_field_number: u32 = 9;
 };
 pub const FsmMontageDurationNotify = struct {
-    pub const msg_id: u16 = 24356;
-    pub const MontageHashCode_field_number: u32 = 5;
-    pub const DurationTime_field_number: u32 = 1;
+    pub const msg_id: u16 = 16137;
+    pub const MontageHashCode_field_number: u32 = 1;
+    pub const DurationTime_field_number: u32 = 12;
 };
 pub const BoardGridDynamicConfig = struct {
     pub const RowIndex_field_number: u32 = 1;
@@ -5759,81 +5948,81 @@ pub const RbJumpMovement = struct {
     pub const Direction_field_number: u32 = 1;
 };
 pub const MotorDiyInfoRequest = struct {
-    pub const msg_id: u16 = 16618;
+    pub const msg_id: u16 = 25912;
 };
 pub const MotorDiyInfoResponse = struct {
-    pub const msg_id: u16 = 18366;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const MotorDiy_field_number: u32 = 10;
+    pub const msg_id: u16 = 27615;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const MotorDiy_field_number: u32 = 2;
 };
 pub const MotorUseSkinRequest = struct {
-    pub const msg_id: u16 = 19760;
-    pub const SkinId_field_number: u32 = 14;
+    pub const msg_id: u16 = 27613;
+    pub const SkinId_field_number: u32 = 7;
 };
 pub const MotorUseSkinResponse = struct {
-    pub const msg_id: u16 = 22488;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 28912;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const MotorUseSceneRequest = struct {
-    pub const msg_id: u16 = 15459;
-    pub const SceneId_field_number: u32 = 14;
+    pub const msg_id: u16 = 19879;
+    pub const SceneId_field_number: u32 = 1;
 };
 pub const MotorUseSceneResponse = struct {
-    pub const msg_id: u16 = 26625;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const SceneInUse_field_number: u32 = 1;
+    pub const msg_id: u16 = 22555;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const SceneInUse_field_number: u32 = 13;
 };
 pub const MotorChangeOutlookRequest = struct {
-    pub const msg_id: u16 = 27172;
+    pub const msg_id: u16 = 15839;
     pub const StickerEquipped_field_number: u32 = 15;
-    pub const DecorationsEquipped_field_number: u32 = 7;
-    pub const FrameEquipped_field_number: u32 = 1;
+    pub const DecorationsEquipped_field_number: u32 = 1;
+    pub const FrameEquipped_field_number: u32 = 7;
 };
 pub const MotorChangeOutlookResponse = struct {
-    pub const msg_id: u16 = 26904;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 29607;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const MotorOutlookCreatePresetRequest = struct {
-    pub const msg_id: u16 = 19553;
-    pub const Preset_field_number: u32 = 4;
-    pub const name_field_number: u32 = 9;
+    pub const msg_id: u16 = 19105;
+    pub const Preset_field_number: u32 = 5;
+    pub const name_field_number: u32 = 15;
 };
 pub const MotorOutlookCreatePresetResponse = struct {
-    pub const msg_id: u16 = 22153;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const MotorOutlookPreset_field_number: u32 = 9;
+    pub const msg_id: u16 = 28517;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const MotorOutlookPreset_field_number: u32 = 11;
 };
 pub const MotorOutlookDeletePresetRequest = struct {
-    pub const msg_id: u16 = 27629;
-    pub const id_field_number: u32 = 15;
+    pub const msg_id: u16 = 26081;
+    pub const id_field_number: u32 = 13;
 };
 pub const MotorOutlookDeletePresetResponse = struct {
-    pub const msg_id: u16 = 16772;
+    pub const msg_id: u16 = 15677;
     pub const ErrorCode_field_number: u32 = 1;
-    pub const MotorOutlookPreset_field_number: u32 = 9;
+    pub const MotorOutlookPreset_field_number: u32 = 8;
 };
 pub const MotorOutlookEditPresetRequest = struct {
-    pub const msg_id: u16 = 26832;
-    pub const PresetPlan_field_number: u32 = 14;
+    pub const msg_id: u16 = 17383;
+    pub const PresetPlan_field_number: u32 = 12;
 };
 pub const MotorOutlookEditPresetResponse = struct {
-    pub const msg_id: u16 = 23910;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const MotorOutlookPreset_field_number: u32 = 6;
+    pub const msg_id: u16 = 22763;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const MotorOutlookPreset_field_number: u32 = 7;
 };
 pub const MotorOutlookEquippedChangeNotify = struct {
-    pub const msg_id: u16 = 15683;
-    pub const MotorDiyEquipped_field_number: u32 = 8;
-    pub const LatestMotorSkinSuit_field_number: u32 = 11;
+    pub const msg_id: u16 = 15946;
+    pub const MotorDiyEquipped_field_number: u32 = 6;
+    pub const LatestMotorSkinSuit_field_number: u32 = 14;
 };
 pub const EntityMotorOutlookChangeNotify = struct {
-    pub const msg_id: u16 = 29444;
-    pub const EntityId_field_number: u32 = 9;
-    pub const MotorDiyEquipped_field_number: u32 = 5;
+    pub const msg_id: u16 = 17108;
+    pub const EntityId_field_number: u32 = 14;
+    pub const MotorDiyEquipped_field_number: u32 = 6;
 };
 pub const MotorOutlookRegionInfoNotify = struct {
-    pub const msg_id: u16 = 17258;
-    pub const MotorOutlookRegion_field_number: u32 = 5;
+    pub const msg_id: u16 = 19827;
+    pub const MotorOutlookRegion_field_number: u32 = 13;
 };
 pub const MotorDiyEquippedPb = struct {
     pub const SkinEquipped_field_number: u32 = 1;
@@ -5874,15 +6063,33 @@ pub const MotorDiyPb = struct {
     pub const LatestMotorSkinSuit_field_number: u32 = 4;
     pub const SceneInUse_field_number: u32 = 5;
 };
+pub const MechaDyePaintPb = struct {
+    pub const ZoneColors_field_number: u32 = 1;
+};
+pub const MechaChromaPaintPb = struct {
+    pub const ChromaId_field_number: u32 = 1;
+};
+pub const MechaPartPaintPb = struct {
+    kzM: ?union(enum) {
+    } = null,
+    pub const Dye_field_number: u32 = 4;
+    pub const Chroma_field_number: u32 = 5;
+    pub const PartId_field_number: u32 = 1;
+};
+pub const MechaSuitPb = struct {
+    pub const ModelId_field_number: u32 = 1;
+    pub const Parts_field_number: u32 = 2;
+    pub const PartPaints_field_number: u32 = 3;
+};
 pub const BirthRoleSelect = struct {
     pub const Year_field_number: u32 = 1;
     pub const Role_field_number: u32 = 2;
 };
 pub const BirthdayInfoUpdateNotify = struct {
-    pub const msg_id: u16 = 20525;
-    pub const BirthDayReset_field_number: u32 = 2;
-    pub const RecentRewardTime_field_number: u32 = 1;
-    pub const Roles_field_number: u32 = 11;
+    pub const msg_id: u16 = 24096;
+    pub const BirthDayReset_field_number: u32 = 14;
+    pub const RecentRewardTime_field_number: u32 = 8;
+    pub const Roles_field_number: u32 = 6;
 };
 pub const BuffItem = struct {
     pub const ItemId_field_number: u32 = 1;
@@ -5893,25 +6100,25 @@ pub const EquipBuffItem = struct {
     pub const Equiped_field_number: u32 = 2;
 };
 pub const BuffItemNotify = struct {
-    pub const msg_id: u16 = 19426;
-    pub const ItemBuffList_field_number: u32 = 10;
-    pub const EquipItemList_field_number: u32 = 8;
+    pub const msg_id: u16 = 24700;
+    pub const ItemBuffList_field_number: u32 = 8;
+    pub const EquipItemList_field_number: u32 = 14;
 };
 pub const ButtonEnableResult = struct {
     pub const Type_field_number: u32 = 2;
     pub const Enabled_field_number: u32 = 3;
 };
 pub const BtnStateRequest = struct {
-    pub const msg_id: u16 = 18232;
-    pub const Type_field_number: u32 = 9;
-    pub const Types_field_number: u32 = 1;
+    pub const msg_id: u16 = 27542;
+    pub const Type_field_number: u32 = 3;
+    pub const Types_field_number: u32 = 4;
 };
 pub const BtnStateResponse = struct {
-    pub const msg_id: u16 = 25924;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const Type_field_number: u32 = 2;
-    pub const Enabled_field_number: u32 = 14;
-    pub const Result_field_number: u32 = 11;
+    pub const msg_id: u16 = 29453;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const Type_field_number: u32 = 6;
+    pub const Enabled_field_number: u32 = 15;
+    pub const Result_field_number: u32 = 12;
 };
 pub const CalabashDevelopConditionState = struct {
     pub const ConditionId_field_number: u32 = 1;
@@ -5935,38 +6142,38 @@ pub const CalabashCfg = struct {
     pub const CatchGain_field_number: u32 = 4;
 };
 pub const CalabashMsgNotify = struct {
-    pub const msg_id: u16 = 29927;
-    pub const CalabashMsg_field_number: u32 = 14;
+    pub const msg_id: u16 = 26231;
+    pub const CalabashMsg_field_number: u32 = 5;
     pub const CalabashCfg_field_number: u32 = 13;
 };
 pub const CalabashLevelsRewardNotify = struct {
-    pub const msg_id: u16 = 19440;
-    pub const RewardedLevels_field_number: u32 = 11;
+    pub const msg_id: u16 = 29235;
+    pub const RewardedLevels_field_number: u32 = 3;
 };
 pub const CalabashLevelRewardRequest = struct {
-    pub const msg_id: u16 = 28983;
-    pub const Level_field_number: u32 = 13;
+    pub const msg_id: u16 = 25189;
+    pub const Level_field_number: u32 = 15;
 };
 pub const CalabashLevelRewardResponse = struct {
-    pub const msg_id: u16 = 23187;
-    pub const ErrorCode_field_number: u32 = 6;
+    pub const msg_id: u16 = 20516;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const CalabashSkinDataRequest = struct {
-    pub const msg_id: u16 = 20817;
+    pub const msg_id: u16 = 19709;
 };
 pub const CalabashSkinDataResponse = struct {
-    pub const msg_id: u16 = 18646;
-    pub const ErrorCode_field_number: u32 = 4;
-    pub const EquipedSkinId_field_number: u32 = 10;
-    pub const SkinIdList_field_number: u32 = 9;
+    pub const msg_id: u16 = 24727;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const EquipedSkinId_field_number: u32 = 12;
+    pub const SkinIdList_field_number: u32 = 5;
 };
 pub const CalabashSkinTakeOnRequest = struct {
-    pub const msg_id: u16 = 27489;
-    pub const SkinId_field_number: u32 = 10;
+    pub const msg_id: u16 = 16591;
+    pub const SkinId_field_number: u32 = 9;
 };
 pub const CalabashSkinTakeOnResponse = struct {
-    pub const msg_id: u16 = 28468;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 21152;
+    pub const ErrorCode_field_number: u32 = 10;
     pub const SkinId_field_number: u32 = 4;
 };
 pub const CameraParamInfo = struct {
@@ -5989,43 +6196,43 @@ pub const CameraSettingInfo = struct {
     pub const CameraParam_field_number: u32 = 1;
 };
 pub const CameraSettingQueryRequest = struct {
-    pub const msg_id: u16 = 26920;
+    pub const msg_id: u16 = 21406;
 };
 pub const CameraSettingQueryResponse = struct {
-    pub const msg_id: u16 = 25637;
+    pub const msg_id: u16 = 23525;
     pub const ErrorCode_field_number: u32 = 14;
-    pub const CameraSetting_field_number: u32 = 7;
+    pub const CameraSetting_field_number: u32 = 12;
 };
 pub const CameraSettingModifyRequest = struct {
-    pub const msg_id: u16 = 28953;
-    pub const CameraSetting_field_number: u32 = 6;
+    pub const msg_id: u16 = 21908;
+    pub const CameraSetting_field_number: u32 = 13;
 };
 pub const CameraSettingModifyResponse = struct {
-    pub const msg_id: u16 = 26725;
-    pub const ErrorCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 17559;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const SelfPortraitStateRequest = struct {
-    pub const msg_id: u16 = 17018;
-    pub const State_field_number: u32 = 13;
+    pub const msg_id: u16 = 29577;
+    pub const State_field_number: u32 = 8;
 };
 pub const SelfPortraitStateResponse = struct {
-    pub const msg_id: u16 = 28546;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 16191;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const PrivateChatRequest = struct {
-    pub const msg_id: u16 = 18832;
-    pub const TargetUid_field_number: u32 = 9;
-    pub const ChatContentType_field_number: u32 = 3;
-    pub const Content_field_number: u32 = 12;
-    pub const XboxBlockedPlayerIds_field_number: u32 = 8;
+    pub const msg_id: u16 = 23934;
+    pub const TargetUid_field_number: u32 = 3;
+    pub const ChatContentType_field_number: u32 = 13;
+    pub const Content_field_number: u32 = 14;
+    pub const XboxBlockedPlayerIds_field_number: u32 = 11;
 };
 pub const PrivateChatResponse = struct {
-    pub const msg_id: u16 = 21677;
-    pub const TargetUid_field_number: u32 = 5;
+    pub const msg_id: u16 = 24818;
+    pub const TargetUid_field_number: u32 = 12;
     pub const ErrorCode_field_number: u32 = 14;
-    pub const MsgId_field_number: u32 = 10;
-    pub const FilterMsg_field_number: u32 = 9;
-    pub const BanEndTime_field_number: u32 = 1;
+    pub const MsgId_field_number: u32 = 6;
+    pub const FilterMsg_field_number: u32 = 5;
+    pub const BanEndTime_field_number: u32 = 9;
 };
 pub const ChatContentProto = struct {
     pub const SenderUid_field_number: u32 = 1;
@@ -6038,18 +6245,18 @@ pub const ChatContentProto = struct {
     pub const XboxAccountId_field_number: u32 = 8;
 };
 pub const PrivateMessageNotify = struct {
-    pub const msg_id: u16 = 21956;
-    pub const ChatContent_field_number: u32 = 13;
+    pub const msg_id: u16 = 15919;
+    pub const ChatContent_field_number: u32 = 5;
 };
 pub const PrivateChatHistoryRequest = struct {
-    pub const msg_id: u16 = 20338;
-    pub const TargetUid_field_number: u32 = 10;
-    pub const StartIndex_field_number: u32 = 9;
+    pub const msg_id: u16 = 16839;
+    pub const TargetUid_field_number: u32 = 4;
+    pub const StartIndex_field_number: u32 = 13;
 };
 pub const PrivateChatHistoryResponse = struct {
-    pub const msg_id: u16 = 24958;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const Data_field_number: u32 = 8;
+    pub const msg_id: u16 = 29250;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const Data_field_number: u32 = 15;
 };
 pub const PrivateChatHistoryContentProto = struct {
     pub const TargetUid_field_number: u32 = 1;
@@ -6058,24 +6265,24 @@ pub const PrivateChatHistoryContentProto = struct {
     pub const TotalNums_field_number: u32 = 4;
 };
 pub const PrivateChatHistoryNotify = struct {
-    pub const msg_id: u16 = 16299;
-    pub const AllChats_field_number: u32 = 13;
+    pub const msg_id: u16 = 16399;
+    pub const AllChats_field_number: u32 = 9;
 };
 pub const PrivateChatDataRequest = struct {
-    pub const msg_id: u16 = 17748;
+    pub const msg_id: u16 = 19735;
 };
 pub const PrivateChatDataResponse = struct {
-    pub const msg_id: u16 = 27414;
-    pub const LoadSucc_field_number: u32 = 13;
+    pub const msg_id: u16 = 27533;
+    pub const LoadSucc_field_number: u32 = 12;
 };
 pub const PrivateChatOperateRequest = struct {
-    pub const msg_id: u16 = 16521;
-    pub const OperateType_field_number: u32 = 5;
-    pub const TargetPlayerId_field_number: u32 = 15;
+    pub const msg_id: u16 = 18913;
+    pub const OperateType_field_number: u32 = 14;
+    pub const TargetPlayerId_field_number: u32 = 3;
 };
 pub const PrivateChatOperateResponse = struct {
-    pub const msg_id: u16 = 26788;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 24333;
+    pub const ErrorCode_field_number: u32 = 15;
 };
 pub const CombatPushData = struct {
     Message: ?union(enum) {
@@ -6148,6 +6355,9 @@ pub const CombatPushData = struct {
     pub const QuickHackOpenPush_field_number: u32 = 69;
     pub const DodgeInfoPush_field_number: u32 = 70;
     pub const RoleTrialSceneRollbackPush_field_number: u32 = 72;
+    pub const AiTakeControlPush_field_number: u32 = 73;
+    pub const ActivateLimitResourcePush_field_number: u32 = 74;
+    pub const SwitchMechaModePush_field_number: u32 = 76;
     pub const CombatCommon_field_number: u32 = 1;
 };
 pub const CombatNotifyData = struct {
@@ -6228,11 +6438,15 @@ pub const CombatNotifyData = struct {
     pub const CombatValDecayBeginNotify_field_number: u32 = 86;
     pub const SquadPropChangedNotify_field_number: u32 = 87;
     pub const DamageShowNotify_field_number: u32 = 88;
+    pub const BuffRecordDamageInfoUpdateNotify_field_number: u32 = 89;
+    pub const BuffRecordTotalInfoNotify_field_number: u32 = 90;
+    pub const AiTakeControlNotify_field_number: u32 = 91;
+    pub const ActivateLimitResourceNotify_field_number: u32 = 92;
     pub const CombatDataMaxNotify_field_number: u32 = 100;
     pub const CombatCommon_field_number: u32 = 1;
 };
 pub const CombatDataMaxNotify = struct {
-    pub const msg_id: u16 = 27399;
+    pub const msg_id: u16 = 22363;
 };
 pub const CombatRequestData = struct {
     Message: ?union(enum) {
@@ -6303,6 +6517,7 @@ pub const CombatRequestData = struct {
     pub const ClientCurrentRoleReportRequest_field_number: u32 = 71;
     pub const GaSwitchCommonEnemyProCampRequest_field_number: u32 = 72;
     pub const ChangeSummonEntityStateRequest_field_number: u32 = 73;
+    pub const RoleTrialSceneRollbackRequest_field_number: u32 = 74;
     pub const CombatMaxCaseMessageRequest_field_number: u32 = 99;
     pub const CombatCommon_field_number: u32 = 1;
     pub const RequestId_field_number: u32 = 2;
@@ -6376,6 +6591,7 @@ pub const CombatResponseData = struct {
     pub const ClientCurrentRoleReportResponse_field_number: u32 = 71;
     pub const GaSwitchCommonEnemyProCampResponse_field_number: u32 = 72;
     pub const ChangeSummonEntityStateResponse_field_number: u32 = 73;
+    pub const RoleTrialSceneRollbackResponse_field_number: u32 = 74;
     pub const CombatDataMaxResponse_field_number: u32 = 100;
     pub const CombatCommon_field_number: u32 = 1;
     pub const RequestId_field_number: u32 = 2;
@@ -6395,53 +6611,53 @@ pub const CombatReceiveData = struct {
     pub const CombatResponseData_field_number: u32 = 3;
 };
 pub const CombatSendPackRequest = struct {
-    pub const msg_id: u16 = 26497;
-    pub const Data_field_number: u32 = 11;
-    pub const HostPlayerId_field_number: u32 = 10;
+    pub const msg_id: u16 = 27155;
+    pub const Data_field_number: u32 = 13;
+    pub const HostPlayerId_field_number: u32 = 3;
 };
 pub const CombatSendPackResponse = struct {
-    pub const msg_id: u16 = 21536;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const ReceivePackNotify_field_number: u32 = 1;
+    pub const msg_id: u16 = 28910;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const ReceivePackNotify_field_number: u32 = 13;
 };
 pub const CombatReceivePackNotify = struct {
-    pub const msg_id: u16 = 29973;
-    pub const Data_field_number: u32 = 4;
+    pub const msg_id: u16 = 21416;
+    pub const Data_field_number: u32 = 11;
 };
 pub const CombatMaxCaseMessageRequest = struct {
-    pub const msg_id: u16 = 28528;
+    pub const msg_id: u16 = 29830;
 };
 pub const CombatMessagePrefixInfoRequest = struct {
-    pub const msg_id: u16 = 28795;
-    pub const Id_field_number: u32 = 8;
+    pub const msg_id: u16 = 20053;
+    pub const Id_field_number: u32 = 5;
 };
 pub const CombatMessagePrefixInfoResponse = struct {
-    pub const msg_id: u16 = 16765;
-    pub const PrefixInfo_field_number: u32 = 4;
+    pub const msg_id: u16 = 28268;
+    pub const PrefixInfo_field_number: u32 = 12;
 };
 pub const CombatMessagePostInfoRequest = struct {
-    pub const msg_id: u16 = 17769;
-    pub const PostId_field_number: u32 = 15;
+    pub const msg_id: u16 = 27513;
+    pub const PostId_field_number: u32 = 11;
 };
 pub const CombatMessagePostInfoResponse = struct {
-    pub const msg_id: u16 = 29434;
-    pub const PostInfo_field_number: u32 = 14;
+    pub const msg_id: u16 = 28233;
+    pub const PostInfo_field_number: u32 = 10;
 };
 pub const EntityLoadCompleteNotify = struct {
-    pub const msg_id: u16 = 21435;
-    pub const PlayerId_field_number: u32 = 1;
-    pub const EntityIds_field_number: u32 = 4;
-    pub const EntityIdsUnload_field_number: u32 = 12;
+    pub const msg_id: u16 = 20341;
+    pub const PlayerId_field_number: u32 = 6;
+    pub const EntityIds_field_number: u32 = 7;
+    pub const EntityIdsUnload_field_number: u32 = 13;
 };
 pub const MaterialRequest = struct {
-    pub const msg_id: u16 = 17530;
-    pub const MaterialInfo_field_number: u32 = 6;
-    pub const CombatCommon_field_number: u32 = 3;
+    pub const msg_id: u16 = 27600;
+    pub const MaterialInfo_field_number: u32 = 5;
+    pub const CombatCommon_field_number: u32 = 6;
 };
 pub const MaterialPush = struct {
-    pub const msg_id: u16 = 27552;
-    pub const MaterialInfo_field_number: u32 = 2;
-    pub const CombatCommon_field_number: u32 = 3;
+    pub const msg_id: u16 = 21370;
+    pub const MaterialInfo_field_number: u32 = 15;
+    pub const CombatCommon_field_number: u32 = 7;
 };
 pub const MaterialInfo = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -6449,13 +6665,13 @@ pub const MaterialInfo = struct {
     pub const IsGroup_field_number: u32 = 3;
 };
 pub const MaterialResponse = struct {
-    pub const msg_id: u16 = 26538;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 28866;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const MaterialNotify = struct {
-    pub const msg_id: u16 = 26008;
-    pub const MaterialInfo_field_number: u32 = 2;
-    pub const CombatCommon_field_number: u32 = 14;
+    pub const msg_id: u16 = 29044;
+    pub const MaterialInfo_field_number: u32 = 3;
+    pub const CombatCommon_field_number: u32 = 10;
 };
 pub const DynamicEntityInformation = struct {
     pub const Id_field_number: u32 = 1;
@@ -6491,10 +6707,10 @@ pub const DynamicEntityInformation = struct {
     pub const ComponentPbs_field_number: u32 = 32;
 };
 pub const EntityLivingStatusNotify = struct {
-    pub const msg_id: u16 = 24917;
+    pub const msg_id: u16 = 23598;
     pub const Id_field_number: u32 = 6;
-    pub const LivingStatus_field_number: u32 = 7;
-    pub const DropVisionItem_field_number: u32 = 9;
+    pub const LivingStatus_field_number: u32 = 14;
+    pub const DropVisionItem_field_number: u32 = 4;
 };
 pub const DropVisionItemResult = struct {
     pub const PlayerId_field_number: u32 = 1;
@@ -6522,6 +6738,7 @@ pub const ScenePlayerInformation = struct {
     pub const VehiclePlayerData_field_number: u32 = 16;
     pub const Gravity_field_number: u32 = 17;
     pub const AreaId_field_number: u32 = 18;
+    pub const LoadingProgress_field_number: u32 = 19;
 };
 pub const GroupFormation = struct {
     pub const PlayerId_field_number: u32 = 1;
@@ -6541,8 +6758,8 @@ pub const FightRoleInfos = struct {
     pub const IsFixedLocation_field_number: u32 = 5;
 };
 pub const UpdateGroupFormationNotify = struct {
-    pub const msg_id: u16 = 22332;
-    pub const GroupFormation_field_number: u32 = 12;
+    pub const msg_id: u16 = 23979;
+    pub const GroupFormation_field_number: u32 = 2;
 };
 pub const SceneInformation = struct {
     pub const SceneId_field_number: u32 = 1;
@@ -6569,15 +6786,16 @@ pub const SceneInformation = struct {
     pub const HideSubLevels_field_number: u32 = 26;
     pub const LastHighLevelArea_field_number: u32 = 27;
     pub const EnableRoads_field_number: u32 = 28;
+    pub const SeasonId_field_number: u32 = 29;
 };
 pub const SceneAreaState = struct {
     pub const AreaId_field_number: u32 = 1;
     pub const State_field_number: u32 = 2;
 };
 pub const HostTeleportUnlockNotify = struct {
-    pub const msg_id: u16 = 25070;
-    pub const HostPlayerId_field_number: u32 = 4;
-    pub const HostTeleportId_field_number: u32 = 11;
+    pub const msg_id: u16 = 24030;
+    pub const HostPlayerId_field_number: u32 = 9;
+    pub const HostTeleportId_field_number: u32 = 3;
 };
 pub const SceneTimeInfo = struct {
     pub const Hour_field_number: u32 = 1;
@@ -6585,26 +6803,26 @@ pub const SceneTimeInfo = struct {
     pub const OwnerTimeClockTimeSpan_field_number: u32 = 3;
 };
 pub const JoinSceneNotify = struct {
-    pub const msg_id: u16 = 20597;
+    pub const msg_id: u16 = 28655;
     pub const SceneInfo_field_number: u32 = 11;
-    pub const MaxEntityId_field_number: u32 = 6;
-    pub const TransitionOption_field_number: u32 = 3;
+    pub const MaxEntityId_field_number: u32 = 8;
+    pub const TransitionOption_field_number: u32 = 5;
 };
 pub const SceneTraceRequest = struct {
-    pub const msg_id: u16 = 22643;
-    pub const SceneTraceId_field_number: u32 = 10;
+    pub const msg_id: u16 = 17106;
+    pub const SceneTraceId_field_number: u32 = 12;
 };
 pub const SceneTraceResponse = struct {
-    pub const msg_id: u16 = 17440;
+    pub const msg_id: u16 = 23031;
 };
 pub const AfterJoinSceneNotify = struct {
-    pub const msg_id: u16 = 28489;
+    pub const msg_id: u16 = 20439;
 };
 pub const LeaveSceneNotify = struct {
-    pub const msg_id: u16 = 21944;
-    pub const PlayerId_field_number: u32 = 7;
-    pub const SceneId_field_number: u32 = 4;
-    pub const TransitionOption_field_number: u32 = 12;
+    pub const msg_id: u16 = 19092;
+    pub const PlayerId_field_number: u32 = 4;
+    pub const SceneId_field_number: u32 = 1;
+    pub const TransitionOption_field_number: u32 = 6;
 };
 pub const MovingEntityData = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -6613,107 +6831,107 @@ pub const MovingEntityData = struct {
     pub const ForcePush_field_number: u32 = 4;
 };
 pub const MovePackagePush = struct {
-    pub const msg_id: u16 = 18855;
-    pub const MovingEntities_field_number: u32 = 5;
-    pub const SceneOwnerId_field_number: u32 = 13;
+    pub const msg_id: u16 = 26098;
+    pub const MovingEntities_field_number: u32 = 14;
+    pub const SceneOwnerId_field_number: u32 = 10;
 };
 pub const MovePackageNotify = struct {
-    pub const msg_id: u16 = 17980;
-    pub const MovingEntities_field_number: u32 = 12;
+    pub const msg_id: u16 = 16536;
+    pub const MovingEntities_field_number: u32 = 10;
 };
 pub const EntitySimplyMoveInfoPackagePush = struct {
-    pub const msg_id: u16 = 23337;
-    pub const MoveInfos_field_number: u32 = 15;
-    pub const SceneOwnerId_field_number: u32 = 8;
+    pub const msg_id: u16 = 27962;
+    pub const MoveInfos_field_number: u32 = 12;
+    pub const SceneOwnerId_field_number: u32 = 10;
 };
 pub const RemoveSummonEntityRequest = struct {
-    pub const msg_id: u16 = 17165;
-    pub const SummonerId_field_number: u32 = 1;
-    pub const SkillId_field_number: u32 = 5;
-    pub const RemoveType_field_number: u32 = 6;
+    pub const msg_id: u16 = 26909;
+    pub const SummonerId_field_number: u32 = 9;
+    pub const SkillId_field_number: u32 = 4;
+    pub const RemoveType_field_number: u32 = 11;
     pub const RemoveENtityIds_field_number: u32 = 15;
 };
 pub const RemoveSummonEntityResponse = struct {
-    pub const msg_id: u16 = 28927;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 26381;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const EntityOnLandedRequest = struct {
-    pub const msg_id: u16 = 21482;
-    pub const EntityId_field_number: u32 = 3;
+    pub const msg_id: u16 = 16344;
+    pub const EntityId_field_number: u32 = 7;
 };
 pub const EntityOnLandedResponse = struct {
-    pub const msg_id: u16 = 27404;
+    pub const msg_id: u16 = 23364;
 };
 pub const AttributeChangedRequest = struct {
-    pub const msg_id: u16 = 19018;
-    pub const Id_field_number: u32 = 11;
-    pub const Attributes_field_number: u32 = 1;
+    pub const msg_id: u16 = 21304;
+    pub const Id_field_number: u32 = 10;
+    pub const Attributes_field_number: u32 = 15;
 };
 pub const AttributeChangedResponse = struct {
-    pub const msg_id: u16 = 24670;
+    pub const msg_id: u16 = 29321;
     pub const ErrorCode_field_number: u32 = 3;
 };
 pub const AttributeChangedNotify = struct {
-    pub const msg_id: u16 = 26859;
-    pub const Attributes_field_number: u32 = 6;
+    pub const msg_id: u16 = 18279;
+    pub const Attributes_field_number: u32 = 14;
 };
 pub const AnimationStateInitRequest = struct {
-    pub const msg_id: u16 = 29999;
-    pub const CombatCommon_field_number: u32 = 1;
-    pub const Id_field_number: u32 = 14;
-    pub const States_field_number: u32 = 15;
-    pub const SpecialStates_field_number: u32 = 2;
-    pub const ModelId_field_number: u32 = 5;
+    pub const msg_id: u16 = 24990;
+    pub const CombatCommon_field_number: u32 = 13;
+    pub const Id_field_number: u32 = 4;
+    pub const States_field_number: u32 = 2;
+    pub const SpecialStates_field_number: u32 = 10;
+    pub const ModelId_field_number: u32 = 11;
 };
 pub const AnimationStateInitPush = struct {
-    pub const msg_id: u16 = 22251;
-    pub const CombatCommon_field_number: u32 = 2;
-    pub const Id_field_number: u32 = 9;
-    pub const States_field_number: u32 = 7;
-    pub const SpecialStates_field_number: u32 = 4;
-    pub const ModelId_field_number: u32 = 15;
+    pub const msg_id: u16 = 18393;
+    pub const CombatCommon_field_number: u32 = 4;
+    pub const Id_field_number: u32 = 8;
+    pub const States_field_number: u32 = 12;
+    pub const SpecialStates_field_number: u32 = 15;
+    pub const ModelId_field_number: u32 = 11;
 };
 pub const AnimationStateInitResponse = struct {
-    pub const msg_id: u16 = 27644;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 17588;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const AnimationStateInitNotify = struct {
-    pub const msg_id: u16 = 23601;
-    pub const CombatCommon_field_number: u32 = 12;
-    pub const Id_field_number: u32 = 14;
-    pub const States_field_number: u32 = 11;
-    pub const TimeStamp_field_number: u32 = 1;
-    pub const SpecialStates_field_number: u32 = 5;
-    pub const ModelId_field_number: u32 = 4;
+    pub const msg_id: u16 = 22298;
+    pub const CombatCommon_field_number: u32 = 7;
+    pub const Id_field_number: u32 = 4;
+    pub const States_field_number: u32 = 12;
+    pub const TimeStamp_field_number: u32 = 5;
+    pub const SpecialStates_field_number: u32 = 9;
+    pub const ModelId_field_number: u32 = 6;
 };
 pub const AnimationStateChangedRequest = struct {
-    pub const msg_id: u16 = 17015;
-    pub const CombatCommon_field_number: u32 = 14;
-    pub const Id_field_number: u32 = 10;
-    pub const States_field_number: u32 = 3;
-    pub const SpecialStates_field_number: u32 = 4;
-    pub const ModelId_field_number: u32 = 1;
+    pub const msg_id: u16 = 22337;
+    pub const CombatCommon_field_number: u32 = 5;
+    pub const Id_field_number: u32 = 8;
+    pub const States_field_number: u32 = 10;
+    pub const SpecialStates_field_number: u32 = 9;
+    pub const ModelId_field_number: u32 = 6;
 };
 pub const AnimationStateChangedPush = struct {
-    pub const msg_id: u16 = 24970;
-    pub const CombatCommon_field_number: u32 = 14;
-    pub const Id_field_number: u32 = 6;
-    pub const States_field_number: u32 = 2;
-    pub const SpecialStates_field_number: u32 = 1;
-    pub const ModelId_field_number: u32 = 9;
+    pub const msg_id: u16 = 29629;
+    pub const CombatCommon_field_number: u32 = 6;
+    pub const Id_field_number: u32 = 14;
+    pub const States_field_number: u32 = 4;
+    pub const SpecialStates_field_number: u32 = 7;
+    pub const ModelId_field_number: u32 = 2;
 };
 pub const AnimationStateChangedResponse = struct {
-    pub const msg_id: u16 = 23977;
-    pub const ErrorCode_field_number: u32 = 5;
+    pub const msg_id: u16 = 20444;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const AnimationStateChangedNotify = struct {
-    pub const msg_id: u16 = 24252;
+    pub const msg_id: u16 = 27832;
     pub const CombatCommon_field_number: u32 = 2;
-    pub const Id_field_number: u32 = 3;
-    pub const States_field_number: u32 = 6;
-    pub const TimeStamp_field_number: u32 = 4;
-    pub const SpecialStates_field_number: u32 = 9;
-    pub const ModelId_field_number: u32 = 13;
+    pub const Id_field_number: u32 = 1;
+    pub const States_field_number: u32 = 8;
+    pub const TimeStamp_field_number: u32 = 13;
+    pub const SpecialStates_field_number: u32 = 12;
+    pub const ModelId_field_number: u32 = 3;
 };
 pub const AnimStateChangeInfo = struct {
     pub const AnimationStates_field_number: u32 = 1;
@@ -6725,13 +6943,13 @@ pub const AnimStateChangeInfoList = struct {
     pub const AnimStateChangeInfo_field_number: u32 = 2;
 };
 pub const PackAnimChangedNotify = struct {
-    pub const msg_id: u16 = 23124;
-    pub const EntityAnimState_field_number: u32 = 1;
+    pub const msg_id: u16 = 20142;
+    pub const EntityAnimState_field_number: u32 = 8;
 };
 pub const EntityCommonTagNotify = struct {
-    pub const msg_id: u16 = 20031;
-    pub const Id_field_number: u32 = 13;
-    pub const Tags_field_number: u32 = 10;
+    pub const msg_id: u16 = 17049;
+    pub const Id_field_number: u32 = 8;
+    pub const Tags_field_number: u32 = 11;
 };
 pub const SummonRequestInfo = struct {
     pub const SummonEntityId_field_number: u32 = 1;
@@ -6742,39 +6960,39 @@ pub const SummonRequestInfo = struct {
     pub const IsVisible_field_number: u32 = 6;
 };
 pub const SummonRequest = struct {
-    pub const msg_id: u16 = 26598;
-    pub const SummonerEntityId_field_number: u32 = 9;
-    pub const SummonInfo_field_number: u32 = 7;
+    pub const msg_id: u16 = 25624;
+    pub const SummonerEntityId_field_number: u32 = 7;
+    pub const SummonInfo_field_number: u32 = 11;
 };
 pub const SummonResponse = struct {
-    pub const msg_id: u16 = 15829;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 16389;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const Summon3Request = struct {
-    pub const msg_id: u16 = 29752;
-    pub const SummonerEntityId_field_number: u32 = 6;
-    pub const SummonInfo_field_number: u32 = 10;
+    pub const msg_id: u16 = 25110;
+    pub const SummonerEntityId_field_number: u32 = 13;
+    pub const SummonInfo_field_number: u32 = 6;
 };
 pub const Summon3Response = struct {
-    pub const msg_id: u16 = 25946;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 29615;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const SummonEntityNotify = struct {
-    pub const msg_id: u16 = 19653;
-    pub const SummonerId_field_number: u32 = 3;
-    pub const SummonIds_field_number: u32 = 14;
+    pub const msg_id: u16 = 15762;
+    pub const SummonerId_field_number: u32 = 14;
+    pub const SummonIds_field_number: u32 = 5;
 };
 pub const UpdateSceneDateRequest = struct {
-    pub const msg_id: u16 = 25350;
-    pub const AddDays_field_number: u32 = 4;
-    pub const Hour_field_number: u32 = 3;
+    pub const msg_id: u16 = 20587;
+    pub const AddDays_field_number: u32 = 5;
+    pub const Hour_field_number: u32 = 8;
     pub const Minute_field_number: u32 = 9;
-    pub const Reason_field_number: u32 = 15;
+    pub const Reason_field_number: u32 = 4;
 };
 pub const UpdateSceneDateResponse = struct {
-    pub const msg_id: u16 = 24289;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const CurrDate_field_number: u32 = 11;
+    pub const msg_id: u16 = 15423;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const CurrDate_field_number: u32 = 15;
 };
 pub const PlayerSceneAoiData = struct {
     pub const DynamicEntityList_field_number: u32 = 1;
@@ -6787,90 +7005,90 @@ pub const SummonInfo = struct {
     pub const SummonSkillId_field_number: u32 = 3;
 };
 pub const WeatherControlInfoWithoutCheckAsyncRequest = struct {
-    pub const msg_id: u16 = 27924;
+    pub const msg_id: u16 = 29040;
 };
 pub const WeatherControlInfoWithoutCheckAsyncResponse = struct {
-    pub const msg_id: u16 = 27053;
-    pub const UnlockedWeatherSwitchConfigIdList_field_number: u32 = 14;
+    pub const msg_id: u16 = 22885;
+    pub const UnlockedWeatherSwitchConfigIdList_field_number: u32 = 15;
 };
 pub const EntityFollowTrackRequest = struct {
-    pub const msg_id: u16 = 25969;
-    pub const EntityId_field_number: u32 = 12;
+    pub const msg_id: u16 = 28607;
+    pub const EntityId_field_number: u32 = 15;
 };
 pub const EntityFollowTrackResponse = struct {
-    pub const msg_id: u16 = 21101;
-    pub const ErrorCode_field_number: u32 = 5;
+    pub const msg_id: u16 = 15731;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const PlayerRebackSceneNotify = struct {
-    pub const msg_id: u16 = 26270;
-    pub const EntityId_field_number: u32 = 3;
+    pub const msg_id: u16 = 17252;
+    pub const EntityId_field_number: u32 = 4;
 };
 pub const DrownRequest = struct {
-    pub const msg_id: u16 = 25778;
+    pub const msg_id: u16 = 24847;
 };
 pub const DrownPush = struct {
-    pub const msg_id: u16 = 29058;
+    pub const msg_id: u16 = 18601;
 };
 pub const DrownResponse = struct {
-    pub const msg_id: u16 = 21329;
-    pub const ErrorCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 29953;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const DrownNotify = struct {
-    pub const msg_id: u16 = 16564;
+    pub const msg_id: u16 = 24616;
 };
 pub const DrownEndTeleportRequest = struct {
-    pub const msg_id: u16 = 21245;
+    pub const msg_id: u16 = 25955;
 };
 pub const DrownEndTeleportPush = struct {
-    pub const msg_id: u16 = 23918;
+    pub const msg_id: u16 = 24327;
     ycu: ?union(enum) {
     } = null,
     pub const TeleportPos_field_number: u32 = 7;
 };
 pub const DrownEndTeleportResponse = struct {
-    pub const msg_id: u16 = 20620;
-    pub const ErrorCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 23121;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const MonsterDrownRequest = struct {
-    pub const msg_id: u16 = 20753;
-    pub const Pos_field_number: u32 = 2;
+    pub const msg_id: u16 = 15769;
+    pub const Pos_field_number: u32 = 15;
 };
 pub const MonsterDrownPush = struct {
-    pub const msg_id: u16 = 26858;
-    pub const Pos_field_number: u32 = 6;
+    pub const msg_id: u16 = 18852;
+    pub const Pos_field_number: u32 = 7;
 };
 pub const MonsterDrownResponse = struct {
-    pub const msg_id: u16 = 22186;
-    pub const ErrorCode_field_number: u32 = 10;
-};
-pub const SceneLoadingFinishRequest = struct {
-    pub const msg_id: u16 = 27192;
-    pub const SceneId_field_number: u32 = 2;
-};
-pub const SceneLoadingFinishResponse = struct {
-    pub const msg_id: u16 = 28792;
+    pub const msg_id: u16 = 28328;
     pub const ErrorCode_field_number: u32 = 4;
 };
+pub const SceneLoadingFinishRequest = struct {
+    pub const msg_id: u16 = 22328;
+    pub const SceneId_field_number: u32 = 7;
+};
+pub const SceneLoadingFinishResponse = struct {
+    pub const msg_id: u16 = 27567;
+    pub const ErrorCode_field_number: u32 = 15;
+};
 pub const UpdateVoxelEnvRequest = struct {
-    pub const msg_id: u16 = 27177;
-    pub const ServerCaveMode_field_number: u32 = 10;
+    pub const msg_id: u16 = 17852;
+    pub const ServerCaveMode_field_number: u32 = 8;
 };
 pub const UpdateVoxelEnvResponse = struct {
-    pub const msg_id: u16 = 15604;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const ServerCaveMode_field_number: u32 = 6;
+    pub const msg_id: u16 = 22161;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const ServerCaveMode_field_number: u32 = 4;
 };
 pub const SceneRoadSyncNotify = struct {
-    pub const msg_id: u16 = 17096;
-    pub const SceneId_field_number: u32 = 11;
-    pub const InstanceId_field_number: u32 = 1;
-    pub const EnabledRoads_field_number: u32 = 2;
+    pub const msg_id: u16 = 28598;
+    pub const SceneId_field_number: u32 = 1;
+    pub const InstanceId_field_number: u32 = 11;
+    pub const EnabledRoads_field_number: u32 = 15;
 };
 pub const BlackScreenStatePush = struct {
-    pub const msg_id: u16 = 15727;
-    pub const IsOpen_field_number: u32 = 8;
-    pub const Source_field_number: u32 = 14;
-    pub const BlackScreenReason_field_number: u32 = 15;
+    pub const msg_id: u16 = 17020;
+    pub const IsOpen_field_number: u32 = 10;
+    pub const Source_field_number: u32 = 4;
+    pub const BlackScreenReason_field_number: u32 = 8;
 };
 pub const MontageContext = struct {
     pub const SkillId_field_number: u32 = 1;
@@ -6916,37 +7134,37 @@ pub const SkillNodeInfo = struct {
     pub const StartTimeSeconds_field_number: u32 = 7;
 };
 pub const SkillRequest = struct {
-    pub const msg_id: u16 = 28732;
-    pub const UseSkillInfo_field_number: u32 = 12;
-    pub const SkillNodeInfos_field_number: u32 = 3;
+    pub const msg_id: u16 = 18235;
+    pub const UseSkillInfo_field_number: u32 = 7;
+    pub const SkillNodeInfos_field_number: u32 = 15;
 };
 pub const SkillResponse = struct {
-    pub const msg_id: u16 = 17453;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 17228;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const SkillNotify = struct {
-    pub const msg_id: u16 = 19915;
-    pub const UseSkillInfo_field_number: u32 = 7;
-    pub const SkillNodeInfos_field_number: u32 = 6;
+    pub const msg_id: u16 = 23681;
+    pub const UseSkillInfo_field_number: u32 = 4;
+    pub const SkillNodeInfos_field_number: u32 = 3;
 };
 pub const UseSkillRequest = struct {
-    pub const msg_id: u16 = 15873;
-    pub const CombatCommon_field_number: u32 = 3;
-    pub const UseSkillInfo_field_number: u32 = 7;
-    pub const SkillSingleId_field_number: u32 = 8;
-    pub const BattleFlags_field_number: u32 = 2;
+    pub const msg_id: u16 = 22910;
+    pub const CombatCommon_field_number: u32 = 2;
+    pub const UseSkillInfo_field_number: u32 = 6;
+    pub const SkillSingleId_field_number: u32 = 5;
+    pub const BattleFlags_field_number: u32 = 7;
 };
 pub const UseSkillResponse = struct {
-    pub const msg_id: u16 = 21045;
-    pub const UseSkillInfo_field_number: u32 = 3;
-    pub const SkillSingleId_field_number: u32 = 9;
-    pub const ErrorCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 18679;
+    pub const UseSkillInfo_field_number: u32 = 13;
+    pub const SkillSingleId_field_number: u32 = 2;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const UseSkillNotify = struct {
-    pub const msg_id: u16 = 19813;
-    pub const CombatCommon_field_number: u32 = 1;
-    pub const UseSkillInfo_field_number: u32 = 15;
-    pub const SkillSingleId_field_number: u32 = 13;
+    pub const msg_id: u16 = 24210;
+    pub const CombatCommon_field_number: u32 = 2;
+    pub const UseSkillInfo_field_number: u32 = 9;
+    pub const SkillSingleId_field_number: u32 = 5;
 };
 pub const InterruptSkillInfo = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -6954,92 +7172,92 @@ pub const InterruptSkillInfo = struct {
     pub const BulletId_field_number: u32 = 3;
 };
 pub const EndSkillRequest = struct {
-    pub const msg_id: u16 = 26657;
+    pub const msg_id: u16 = 23377;
     pub const CombatCommon_field_number: u32 = 6;
-    pub const UseSkillInfo_field_number: u32 = 14;
-    pub const SkillSingleId_field_number: u32 = 13;
-    pub const Reason_field_number: u32 = 8;
+    pub const UseSkillInfo_field_number: u32 = 13;
+    pub const SkillSingleId_field_number: u32 = 3;
+    pub const Reason_field_number: u32 = 9;
     pub const InterruptSkillInfo_field_number: u32 = 1;
 };
 pub const EndSkillPush = struct {
-    pub const msg_id: u16 = 18120;
-    pub const CombatCommon_field_number: u32 = 8;
-    pub const UseSkillInfo_field_number: u32 = 10;
-    pub const SkillSingleId_field_number: u32 = 7;
-    pub const Reason_field_number: u32 = 1;
-    pub const InterruptSkillInfo_field_number: u32 = 13;
+    pub const msg_id: u16 = 22719;
+    pub const CombatCommon_field_number: u32 = 3;
+    pub const UseSkillInfo_field_number: u32 = 11;
+    pub const SkillSingleId_field_number: u32 = 1;
+    pub const Reason_field_number: u32 = 4;
+    pub const InterruptSkillInfo_field_number: u32 = 8;
 };
 pub const EndSkillResponse = struct {
-    pub const msg_id: u16 = 24932;
-    pub const UseSkillInfo_field_number: u32 = 14;
-    pub const SkillSingleId_field_number: u32 = 1;
-    pub const ErrorCode_field_number: u32 = 8;
+    pub const msg_id: u16 = 28072;
+    pub const UseSkillInfo_field_number: u32 = 10;
+    pub const SkillSingleId_field_number: u32 = 9;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const EndSkillNotify = struct {
-    pub const msg_id: u16 = 27580;
-    pub const CombatCommon_field_number: u32 = 7;
-    pub const UseSkillInfo_field_number: u32 = 3;
-    pub const SkillSingleId_field_number: u32 = 10;
+    pub const msg_id: u16 = 18793;
+    pub const CombatCommon_field_number: u32 = 8;
+    pub const UseSkillInfo_field_number: u32 = 10;
+    pub const SkillSingleId_field_number: u32 = 1;
 };
 pub const InterruptSkillInDelayRequest = struct {
-    pub const msg_id: u16 = 24013;
-    pub const SkillId_field_number: u32 = 4;
+    pub const msg_id: u16 = 18757;
+    pub const SkillId_field_number: u32 = 11;
 };
 pub const InterruptSkillInDelayPush = struct {
-    pub const msg_id: u16 = 25432;
-    pub const SkillId_field_number: u32 = 5;
+    pub const msg_id: u16 = 26341;
+    pub const SkillId_field_number: u32 = 8;
 };
 pub const InterruptSkillInDelayResponse = struct {
-    pub const msg_id: u16 = 28034;
-    pub const SkillId_field_number: u32 = 3;
-    pub const ErrorCode_field_number: u32 = 5;
+    pub const msg_id: u16 = 15994;
+    pub const SkillId_field_number: u32 = 6;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const UseSkillFailRequest = struct {
-    pub const msg_id: u16 = 15861;
-    pub const SkillId_field_number: u32 = 6;
+    pub const msg_id: u16 = 18901;
+    pub const SkillId_field_number: u32 = 10;
 };
 pub const UseSkillFailPush = struct {
-    pub const msg_id: u16 = 15749;
-    pub const SkillId_field_number: u32 = 15;
+    pub const msg_id: u16 = 24421;
+    pub const SkillId_field_number: u32 = 3;
 };
 pub const UseSkillFailResponse = struct {
-    pub const msg_id: u16 = 22556;
-    pub const SkillId_field_number: u32 = 11;
-    pub const Error_field_number: u32 = 3;
+    pub const msg_id: u16 = 27476;
+    pub const SkillId_field_number: u32 = 9;
+    pub const Error_field_number: u32 = 2;
 };
 pub const CounterAttackPush = struct {
-    pub const msg_id: u16 = 21161;
-    pub const CounterAttackInfo_field_number: u32 = 12;
+    pub const msg_id: u16 = 16410;
+    pub const CounterAttackInfo_field_number: u32 = 15;
 };
 pub const HitRequest = struct {
-    pub const msg_id: u16 = 17489;
-    pub const CombatCommon_field_number: u32 = 8;
-    pub const HitInfo_field_number: u32 = 7;
+    pub const msg_id: u16 = 26651;
+    pub const CombatCommon_field_number: u32 = 1;
+    pub const HitInfo_field_number: u32 = 8;
     pub const SkillMessageId_field_number: u32 = 12;
 };
 pub const HitResponse = struct {
-    pub const msg_id: u16 = 27996;
-    pub const HitInfo_field_number: u32 = 13;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 17194;
+    pub const HitInfo_field_number: u32 = 10;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const HitNotify = struct {
-    pub const msg_id: u16 = 20656;
-    pub const CombatCommon_field_number: u32 = 13;
-    pub const HitInfo_field_number: u32 = 9;
+    pub const msg_id: u16 = 24355;
+    pub const CombatCommon_field_number: u32 = 10;
+    pub const HitInfo_field_number: u32 = 5;
 };
 pub const HitEndRequest = struct {
-    pub const msg_id: u16 = 19130;
-    pub const CombatCommon_field_number: u32 = 8;
-    pub const TargetId_field_number: u32 = 10;
+    pub const msg_id: u16 = 24920;
+    pub const CombatCommon_field_number: u32 = 9;
+    pub const TargetId_field_number: u32 = 14;
 };
 pub const HitEndPush = struct {
-    pub const msg_id: u16 = 15924;
-    pub const CombatCommon_field_number: u32 = 6;
-    pub const TargetId_field_number: u32 = 12;
+    pub const msg_id: u16 = 23825;
+    pub const CombatCommon_field_number: u32 = 15;
+    pub const TargetId_field_number: u32 = 6;
 };
 pub const HitEndResponse = struct {
-    pub const msg_id: u16 = 27143;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 24278;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const CaughtInfo = struct {
     pub const Attacker_field_number: u32 = 1;
@@ -7048,113 +7266,113 @@ pub const CaughtInfo = struct {
     pub const FightState_field_number: u32 = 4;
 };
 pub const CaughtRequest = struct {
-    pub const msg_id: u16 = 17706;
-    pub const Info_field_number: u32 = 9;
+    pub const msg_id: u16 = 25108;
+    pub const Info_field_number: u32 = 7;
 };
 pub const CaughtPush = struct {
-    pub const msg_id: u16 = 16870;
-    pub const Info_field_number: u32 = 15;
+    pub const msg_id: u16 = 16829;
+    pub const Info_field_number: u32 = 2;
 };
 pub const CaughtResponse = struct {
-    pub const msg_id: u16 = 22560;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 28664;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const CaughtNotify = struct {
-    pub const msg_id: u16 = 29446;
-    pub const Info_field_number: u32 = 9;
+    pub const msg_id: u16 = 19062;
+    pub const Info_field_number: u32 = 5;
 };
 pub const ActiveBulletHandle = struct {
     pub const PlayerId_field_number: u32 = 1;
     pub const HandleId_field_number: u32 = 2;
 };
 pub const CreateBulletRequest = struct {
-    pub const msg_id: u16 = 18246;
+    pub const msg_id: u16 = 20524;
     ParentHandle: ?union(enum) {
     } = null,
     pub const BulletHandle_field_number: u32 = 1;
     pub const CombatCommon_field_number: u32 = 3;
-    pub const Handle_field_number: u32 = 2;
-    pub const OwnerEntityId_field_number: u32 = 14;
-    pub const BulletId_field_number: u32 = 12;
-    pub const SkillId_field_number: u32 = 15;
+    pub const Handle_field_number: u32 = 11;
+    pub const OwnerEntityId_field_number: u32 = 10;
+    pub const BulletId_field_number: u32 = 7;
+    pub const SkillId_field_number: u32 = 4;
     pub const Location_field_number: u32 = 6;
-    pub const Rotation_field_number: u32 = 11;
-    pub const TargetId_field_number: u32 = 4;
+    pub const Rotation_field_number: u32 = 13;
+    pub const TargetId_field_number: u32 = 15;
     pub const SpawnEntityId_field_number: u32 = 8;
-    pub const SpawnVelocityEntityId_field_number: u32 = 10;
-    pub const IsLocal_field_number: u32 = 7;
-    pub const DtType_field_number: u32 = 5;
+    pub const SpawnVelocityEntityId_field_number: u32 = 5;
+    pub const IsLocal_field_number: u32 = 14;
+    pub const DtType_field_number: u32 = 2;
     pub const RandomPosOffset_field_number: u32 = 9;
-    pub const RandomInitSpeedOffset_field_number: u32 = 13;
+    pub const RandomInitSpeedOffset_field_number: u32 = 12;
 };
 pub const CreateBulletResponsePush = struct {
-    pub const msg_id: u16 = 26882;
+    pub const msg_id: u16 = 23793;
     ParentHandle: ?union(enum) {
     } = null,
-    pub const BulletHandle_field_number: u32 = 9;
-    pub const CombatCommon_field_number: u32 = 5;
-    pub const Handle_field_number: u32 = 1;
-    pub const OwnerEntityId_field_number: u32 = 8;
-    pub const BulletId_field_number: u32 = 12;
-    pub const SkillId_field_number: u32 = 3;
-    pub const Location_field_number: u32 = 15;
-    pub const Rotation_field_number: u32 = 14;
-    pub const TargetId_field_number: u32 = 7;
-    pub const SpawnEntityId_field_number: u32 = 13;
-    pub const SpawnVelocityEntityId_field_number: u32 = 4;
-    pub const IsLocal_field_number: u32 = 10;
-    pub const DtType_field_number: u32 = 11;
-    pub const RandomPosOffset_field_number: u32 = 2;
-    pub const RandomInitSpeedOffset_field_number: u32 = 6;
+    pub const BulletHandle_field_number: u32 = 7;
+    pub const CombatCommon_field_number: u32 = 1;
+    pub const Handle_field_number: u32 = 10;
+    pub const OwnerEntityId_field_number: u32 = 9;
+    pub const BulletId_field_number: u32 = 11;
+    pub const SkillId_field_number: u32 = 4;
+    pub const Location_field_number: u32 = 2;
+    pub const Rotation_field_number: u32 = 8;
+    pub const TargetId_field_number: u32 = 5;
+    pub const SpawnEntityId_field_number: u32 = 6;
+    pub const SpawnVelocityEntityId_field_number: u32 = 12;
+    pub const IsLocal_field_number: u32 = 14;
+    pub const DtType_field_number: u32 = 3;
+    pub const RandomPosOffset_field_number: u32 = 15;
+    pub const RandomInitSpeedOffset_field_number: u32 = 13;
 };
 pub const CreateBulletResponse = struct {
-    pub const msg_id: u16 = 19384;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 29840;
+    pub const ErrorCode_field_number: u32 = 9;
 };
 pub const CreateBulletNotify = struct {
-    pub const msg_id: u16 = 15915;
+    pub const msg_id: u16 = 29936;
     ParentHandle: ?union(enum) {
     } = null,
     LocationId: ?union(enum) {
     } = null,
-    pub const BulletHandle_field_number: u32 = 39;
-    pub const LocationEntityId_field_number: u32 = 207;
-    pub const CombatCommon_field_number: u32 = 240;
-    pub const Handle_field_number: u32 = 59;
-    pub const OwnerEntityId_field_number: u32 = 125;
-    pub const BulletId_field_number: u32 = 165;
-    pub const SkillId_field_number: u32 = 31;
-    pub const Location_field_number: u32 = 170;
-    pub const Rotation_field_number: u32 = 101;
-    pub const TargetId_field_number: u32 = 184;
-    pub const SpawnEntityId_field_number: u32 = 186;
-    pub const SpawnVelocityEntityId_field_number: u32 = 3;
-    pub const TarLocation_field_number: u32 = 214;
-    pub const DtType_field_number: u32 = 155;
-    pub const Size_field_number: u32 = 195;
-    pub const RandomPosOffset_field_number: u32 = 226;
-    pub const RandomInitSpeedOffset_field_number: u32 = 103;
-    pub const HitCase_field_number: u32 = 6;
+    pub const BulletHandle_field_number: u32 = 178;
+    pub const LocationEntityId_field_number: u32 = 21;
+    pub const CombatCommon_field_number: u32 = 6;
+    pub const Handle_field_number: u32 = 48;
+    pub const OwnerEntityId_field_number: u32 = 231;
+    pub const BulletId_field_number: u32 = 161;
+    pub const SkillId_field_number: u32 = 153;
+    pub const Location_field_number: u32 = 216;
+    pub const Rotation_field_number: u32 = 166;
+    pub const TargetId_field_number: u32 = 250;
+    pub const SpawnEntityId_field_number: u32 = 198;
+    pub const SpawnVelocityEntityId_field_number: u32 = 55;
+    pub const TarLocation_field_number: u32 = 128;
+    pub const DtType_field_number: u32 = 56;
+    pub const Size_field_number: u32 = 165;
+    pub const RandomPosOffset_field_number: u32 = 229;
+    pub const RandomInitSpeedOffset_field_number: u32 = 201;
+    pub const HitCase_field_number: u32 = 115;
 };
 pub const DestroyBulletRequest = struct {
-    pub const msg_id: u16 = 27103;
-    pub const CombatCommon_field_number: u32 = 8;
-    pub const Handle_field_number: u32 = 9;
+    pub const msg_id: u16 = 29659;
+    pub const CombatCommon_field_number: u32 = 11;
+    pub const Handle_field_number: u32 = 2;
 };
 pub const DestroyBulletResponsePush = struct {
-    pub const msg_id: u16 = 28662;
-    pub const CombatCommon_field_number: u32 = 4;
-    pub const Handle_field_number: u32 = 1;
+    pub const msg_id: u16 = 17832;
+    pub const CombatCommon_field_number: u32 = 11;
+    pub const Handle_field_number: u32 = 14;
 };
 pub const DestroyBulletResponse = struct {
-    pub const msg_id: u16 = 29062;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 26218;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const DestroyBulletNotify = struct {
-    pub const msg_id: u16 = 16659;
-    pub const CombatCommon_field_number: u32 = 6;
-    pub const Handle_field_number: u32 = 7;
-    pub const IsCreateSubBullet_field_number: u32 = 2;
+    pub const msg_id: u16 = 18246;
+    pub const CombatCommon_field_number: u32 = 5;
+    pub const Handle_field_number: u32 = 12;
+    pub const IsCreateSubBullet_field_number: u32 = 9;
 };
 pub const ModifyBulletParams = struct {
     pub const CombatCommon_field_number: u32 = 1;
@@ -7162,20 +7380,20 @@ pub const ModifyBulletParams = struct {
     pub const TargetId_field_number: u32 = 3;
 };
 pub const ModifyBulletParamsRequest = struct {
-    pub const msg_id: u16 = 29414;
-    pub const ModifyBulletParams_field_number: u32 = 11;
+    pub const msg_id: u16 = 28621;
+    pub const ModifyBulletParams_field_number: u32 = 13;
 };
 pub const ModifyBulletParamsPush = struct {
-    pub const msg_id: u16 = 16856;
-    pub const ModifyBulletParams_field_number: u32 = 1;
+    pub const msg_id: u16 = 16960;
+    pub const ModifyBulletParams_field_number: u32 = 12;
 };
 pub const ModifyBulletParamsResponse = struct {
-    pub const msg_id: u16 = 17302;
+    pub const msg_id: u16 = 23203;
     pub const ErrorCode_field_number: u32 = 4;
 };
 pub const ModifyBulletParamsNotify = struct {
-    pub const msg_id: u16 = 28690;
-    pub const ModifyBulletParams_field_number: u32 = 12;
+    pub const msg_id: u16 = 25407;
+    pub const ModifyBulletParams_field_number: u32 = 8;
 };
 pub const DamageContext = struct {
     Source: ?union(enum) {
@@ -7193,125 +7411,133 @@ pub const DamageContext = struct {
     pub const BulletTags_field_number: u32 = 3;
 };
 pub const DamageExecuteRequest = struct {
-    pub const msg_id: u16 = 18654;
-    pub const DamageId_field_number: u32 = 14;
-    pub const SkillLevel_field_number: u32 = 7;
-    pub const AttackerEntityId_field_number: u32 = 5;
-    pub const TargetEntityId_field_number: u32 = 1;
-    pub const IsAddEnergy_field_number: u32 = 11;
-    pub const IsCounterAttack_field_number: u32 = 13;
-    pub const ForceCritical_field_number: u32 = 6;
-    pub const IsBlocked_field_number: u32 = 12;
-    pub const PartIndex_field_number: u32 = 10;
-    pub const CounterSkillMessageId_field_number: u32 = 4;
-    pub const DamageContext_field_number: u32 = 2;
-    pub const RandomSeed_field_number: u32 = 15;
-    pub const IsBreakWeakness_field_number: u32 = 3;
+    pub const msg_id: u16 = 27391;
+    pub const DamageId_field_number: u32 = 11;
+    pub const SkillLevel_field_number: u32 = 10;
+    pub const AttackerEntityId_field_number: u32 = 3;
+    pub const TargetEntityId_field_number: u32 = 5;
+    pub const IsAddEnergy_field_number: u32 = 12;
+    pub const IsCounterAttack_field_number: u32 = 9;
+    pub const ForceCritical_field_number: u32 = 13;
+    pub const IsBlocked_field_number: u32 = 6;
+    pub const PartIndex_field_number: u32 = 4;
+    pub const CounterSkillMessageId_field_number: u32 = 2;
+    pub const DamageContext_field_number: u32 = 8;
+    pub const RandomSeed_field_number: u32 = 7;
+    pub const IsBreakWeakness_field_number: u32 = 1;
 };
 pub const DamageExecuteResponse = struct {
-    pub const msg_id: u16 = 16478;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const AttackerEntityId_field_number: u32 = 1;
-    pub const TargetEntityId_field_number: u32 = 4;
-    pub const Damage_field_number: u32 = 9;
-    pub const PartIndex_field_number: u32 = 13;
-    pub const IsCrit_field_number: u32 = 3;
-    pub const KilledTarget_field_number: u32 = 2;
-    pub const ShieldCoverDamage_field_number: u32 = 8;
-    pub const ImmuneType_field_number: u32 = 7;
-    pub const ElementType_field_number: u32 = 15;
-    pub const ChangeLife_field_number: u32 = 6;
-    pub const ChangeWeakness_field_number: u32 = 12;
+    pub const msg_id: u16 = 20508;
+    pub const ErrorCode_field_number: u32 = 122;
+    pub const AttackerEntityId_field_number: u32 = 197;
+    pub const TargetEntityId_field_number: u32 = 225;
+    pub const Damage_field_number: u32 = 53;
+    pub const PartIndex_field_number: u32 = 161;
+    pub const IsCrit_field_number: u32 = 186;
+    pub const KilledTarget_field_number: u32 = 235;
+    pub const ShieldCoverDamage_field_number: u32 = 76;
+    pub const ImmuneType_field_number: u32 = 241;
+    pub const ElementType_field_number: u32 = 49;
+    pub const ChangeLife_field_number: u32 = 120;
+    pub const ChangeWeakness_field_number: u32 = 246;
+    pub const ElementDamage_field_number: u32 = 243;
+    pub const ElementDamageAtkId_field_number: u32 = 98;
+    pub const DamageAtkId_field_number: u32 = 107;
+    pub const IsExecuteKillAmplify_field_number: u32 = 236;
 };
 pub const DamageExecuteNotify = struct {
-    pub const msg_id: u16 = 28829;
-    pub const DamageId_field_number: u32 = 12;
-    pub const AttackerEntityId_field_number: u32 = 10;
-    pub const TargetEntityId_field_number: u32 = 2;
-    pub const Damage_field_number: u32 = 7;
-    pub const PartIndex_field_number: u32 = 11;
-    pub const IsCrit_field_number: u32 = 3;
-    pub const KilledTarget_field_number: u32 = 14;
-    pub const ShieldCoverDamage_field_number: u32 = 6;
-    pub const SkillLevel_field_number: u32 = 13;
-    pub const DamageContext_field_number: u32 = 5;
-    pub const ImmuneType_field_number: u32 = 15;
-    pub const ElementType_field_number: u32 = 4;
-    pub const ChangeLife_field_number: u32 = 1;
-    pub const ChangeWeakness_field_number: u32 = 9;
-    pub const Bop_field_number: u32 = 8;
+    pub const msg_id: u16 = 18014;
+    pub const DamageId_field_number: u32 = 235;
+    pub const AttackerEntityId_field_number: u32 = 17;
+    pub const TargetEntityId_field_number: u32 = 39;
+    pub const Damage_field_number: u32 = 176;
+    pub const PartIndex_field_number: u32 = 46;
+    pub const IsCrit_field_number: u32 = 246;
+    pub const KilledTarget_field_number: u32 = 250;
+    pub const ShieldCoverDamage_field_number: u32 = 93;
+    pub const SkillLevel_field_number: u32 = 2;
+    pub const DamageContext_field_number: u32 = 202;
+    pub const ImmuneType_field_number: u32 = 110;
+    pub const ElementType_field_number: u32 = 86;
+    pub const ChangeLife_field_number: u32 = 195;
+    pub const ChangeWeakness_field_number: u32 = 158;
+    pub const KillerEntityId_field_number: u32 = 14;
+    pub const ElementDamage_field_number: u32 = 227;
+    pub const ElementDamageAtkId_field_number: u32 = 99;
+    pub const DamageAtkId_field_number: u32 = 43;
+    pub const IsExecuteKillAmplify_field_number: u32 = 150;
 };
 pub const PassiveSkillAddRequest = struct {
-    pub const msg_id: u16 = 17475;
-    pub const PassiveSkillId_field_number: u32 = 1;
-    pub const TargetEntityId_field_number: u32 = 5;
+    pub const msg_id: u16 = 17623;
+    pub const PassiveSkillId_field_number: u32 = 15;
+    pub const TargetEntityId_field_number: u32 = 4;
 };
 pub const PassiveSkillAddPush = struct {
-    pub const msg_id: u16 = 19744;
-    pub const PassiveSkillId_field_number: u32 = 13;
-    pub const TargetEntityId_field_number: u32 = 8;
+    pub const msg_id: u16 = 17201;
+    pub const PassiveSkillId_field_number: u32 = 4;
+    pub const TargetEntityId_field_number: u32 = 12;
 };
 pub const PassiveSkillAddResponse = struct {
-    pub const msg_id: u16 = 26311;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 15793;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const PassiveSkillRemoveRequest = struct {
-    pub const msg_id: u16 = 20977;
-    pub const PassiveSkillId_field_number: u32 = 5;
-    pub const TargetEntityId_field_number: u32 = 8;
+    pub const msg_id: u16 = 19017;
+    pub const PassiveSkillId_field_number: u32 = 9;
+    pub const TargetEntityId_field_number: u32 = 1;
 };
 pub const PassiveSkillRemovePush = struct {
-    pub const msg_id: u16 = 21698;
-    pub const PassiveSkillId_field_number: u32 = 8;
+    pub const msg_id: u16 = 26813;
+    pub const PassiveSkillId_field_number: u32 = 7;
     pub const TargetEntityId_field_number: u32 = 9;
 };
 pub const PassiveSkillRemoveResponse = struct {
-    pub const msg_id: u16 = 22073;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 28409;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const PassiveSkillAddNotify = struct {
-    pub const msg_id: u16 = 25025;
-    pub const EntityId_field_number: u32 = 8;
-    pub const PassiveSkillItemPbList_field_number: u32 = 5;
+    pub const msg_id: u16 = 22793;
+    pub const EntityId_field_number: u32 = 10;
+    pub const PassiveSkillItemPbList_field_number: u32 = 15;
 };
 pub const PassiveSkillRemoveNotify = struct {
-    pub const msg_id: u16 = 21248;
-    pub const EntityId_field_number: u32 = 2;
-    pub const SkillIdList_field_number: u32 = 7;
+    pub const msg_id: u16 = 21178;
+    pub const EntityId_field_number: u32 = 11;
+    pub const SkillIdList_field_number: u32 = 10;
 };
 pub const EnterViewDirectionRequest = struct {
-    pub const msg_id: u16 = 25151;
+    pub const msg_id: u16 = 21575;
 };
 pub const EnterViewDirectionPush = struct {
-    pub const msg_id: u16 = 19916;
+    pub const msg_id: u16 = 21165;
 };
 pub const EnterViewDirectionResponse = struct {
-    pub const msg_id: u16 = 28371;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 29000;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const ExitViewDirectionRequest = struct {
-    pub const msg_id: u16 = 16245;
+    pub const msg_id: u16 = 20930;
 };
 pub const ExitViewDirectionPush = struct {
-    pub const msg_id: u16 = 16646;
+    pub const msg_id: u16 = 16590;
 };
 pub const ExitViewDirectionResponse = struct {
-    pub const msg_id: u16 = 28401;
-    pub const ErrorCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 20717;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const TriggerExitSkillRequest = struct {
-    pub const msg_id: u16 = 23172;
-    pub const EnterEntityId_field_number: u32 = 3;
-    pub const LeaveEntityId_field_number: u32 = 1;
+    pub const msg_id: u16 = 28038;
+    pub const EnterEntityId_field_number: u32 = 10;
+    pub const LeaveEntityId_field_number: u32 = 9;
 };
 pub const TriggerExitSkillPush = struct {
-    pub const msg_id: u16 = 24805;
-    pub const EnterEntityId_field_number: u32 = 5;
-    pub const LeaveEntityId_field_number: u32 = 7;
+    pub const msg_id: u16 = 28945;
+    pub const EnterEntityId_field_number: u32 = 12;
+    pub const LeaveEntityId_field_number: u32 = 3;
 };
 pub const TriggerExitSkillResponse = struct {
-    pub const msg_id: u16 = 18531;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 16597;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const MonsterInfo = struct {
     pub const MonsterId_field_number: u32 = 1;
@@ -7319,173 +7545,173 @@ pub const MonsterInfo = struct {
     pub const GenId_field_number: u32 = 3;
 };
 pub const SwitchBattleModeNotify = struct {
-    pub const msg_id: u16 = 24840;
-    pub const ServerControllerModules_field_number: u32 = 4;
-    pub const ClientControllerModules_field_number: u32 = 13;
+    pub const msg_id: u16 = 27771;
+    pub const ServerControllerModules_field_number: u32 = 6;
+    pub const ClientControllerModules_field_number: u32 = 14;
 };
 pub const EntityIsVisibleRequest = struct {
-    pub const msg_id: u16 = 26500;
-    pub const Id_field_number: u32 = 2;
-    pub const IsVisible_field_number: u32 = 9;
-    pub const CombatCommon_field_number: u32 = 4;
+    pub const msg_id: u16 = 26339;
+    pub const Id_field_number: u32 = 4;
+    pub const IsVisible_field_number: u32 = 7;
+    pub const CombatCommon_field_number: u32 = 5;
 };
 pub const EntityIsVisiblePush = struct {
-    pub const msg_id: u16 = 29093;
-    pub const Id_field_number: u32 = 12;
-    pub const IsVisible_field_number: u32 = 4;
-    pub const CombatCommon_field_number: u32 = 13;
+    pub const msg_id: u16 = 20011;
+    pub const Id_field_number: u32 = 10;
+    pub const IsVisible_field_number: u32 = 3;
+    pub const CombatCommon_field_number: u32 = 1;
 };
 pub const EntityIsVisibleResponse = struct {
-    pub const msg_id: u16 = 27947;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 16492;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const EntityIsVisibleNotify = struct {
-    pub const msg_id: u16 = 27390;
-    pub const Id_field_number: u32 = 1;
-    pub const IsVisible_field_number: u32 = 10;
-    pub const CombatCommon_field_number: u32 = 8;
+    pub const msg_id: u16 = 27968;
+    pub const Id_field_number: u32 = 13;
+    pub const IsVisible_field_number: u32 = 7;
+    pub const CombatCommon_field_number: u32 = 4;
 };
 pub const MotorIsEnablePush = struct {
-    pub const msg_id: u16 = 16848;
-    pub const Id_field_number: u32 = 8;
-    pub const IsEnable_field_number: u32 = 14;
-    pub const CombatCommon_field_number: u32 = 9;
+    pub const msg_id: u16 = 16614;
+    pub const Id_field_number: u32 = 10;
+    pub const IsEnable_field_number: u32 = 9;
+    pub const CombatCommon_field_number: u32 = 15;
 };
 pub const ActorVisibleRequest = struct {
-    pub const msg_id: u16 = 17594;
-    pub const Id_field_number: u32 = 9;
-    pub const IsActorVisible_field_number: u32 = 7;
+    pub const msg_id: u16 = 17935;
+    pub const Id_field_number: u32 = 12;
+    pub const IsActorVisible_field_number: u32 = 5;
 };
 pub const ActorVisiblePush = struct {
-    pub const msg_id: u16 = 16875;
-    pub const Id_field_number: u32 = 2;
-    pub const IsActorVisible_field_number: u32 = 3;
+    pub const msg_id: u16 = 15533;
+    pub const Id_field_number: u32 = 8;
+    pub const IsActorVisible_field_number: u32 = 10;
 };
 pub const ActorVisibleResponse = struct {
-    pub const msg_id: u16 = 23563;
-    pub const ErrorCode_field_number: u32 = 4;
-};
-pub const ActorVisibleNotify = struct {
-    pub const msg_id: u16 = 29002;
-    pub const Id_field_number: u32 = 15;
-    pub const IsActorVisible_field_number: u32 = 11;
-};
-pub const SwitchCharacterStateRequest = struct {
-    pub const msg_id: u16 = 26359;
-    pub const CombatCommon_field_number: u32 = 14;
-    pub const Id_field_number: u32 = 10;
-    pub const OldState_field_number: u32 = 5;
-    pub const NewState_field_number: u32 = 4;
-};
-pub const SwitchCharacterStatePush = struct {
-    pub const msg_id: u16 = 17009;
-    pub const CombatCommon_field_number: u32 = 11;
-    pub const Id_field_number: u32 = 4;
-    pub const OldState_field_number: u32 = 1;
-    pub const NewState_field_number: u32 = 3;
-};
-pub const SwitchCharacterStateResponse = struct {
-    pub const msg_id: u16 = 26238;
-    pub const ErrorCode_field_number: u32 = 13;
-};
-pub const SwitchCharacterStateNotify = struct {
-    pub const msg_id: u16 = 17711;
-    pub const CombatCommon_field_number: u32 = 4;
-    pub const Id_field_number: u32 = 15;
-    pub const OldState_field_number: u32 = 14;
-    pub const NewState_field_number: u32 = 6;
-};
-pub const BattleStateChangeRequest = struct {
-    pub const msg_id: u16 = 19982;
-    pub const EntityId_field_number: u32 = 14;
-    pub const InBattle_field_number: u32 = 8;
-};
-pub const BattleStateChangePush = struct {
-    pub const msg_id: u16 = 19385;
-    pub const EntityId_field_number: u32 = 3;
-    pub const InBattle_field_number: u32 = 4;
-};
-pub const BattleStateChangeResponse = struct {
-    pub const msg_id: u16 = 22078;
-    pub const ErrorCode_field_number: u32 = 15;
-};
-pub const BattleStateChangeNotify = struct {
-    pub const msg_id: u16 = 17671;
-    pub const EntityId_field_number: u32 = 7;
-    pub const InBattle_field_number: u32 = 9;
-};
-pub const ToughCalcExtraRatioChangeRequest = struct {
-    pub const msg_id: u16 = 25451;
-    pub const Id_field_number: u32 = 9;
-    pub const Duration_field_number: u32 = 11;
-};
-pub const ToughCalcExtraRatioChangePush = struct {
-    pub const msg_id: u16 = 24735;
-    pub const Id_field_number: u32 = 6;
-    pub const Duration_field_number: u32 = 9;
-};
-pub const ToughCalcExtraRatioChangeResponse = struct {
-    pub const msg_id: u16 = 29306;
-    pub const ErrorCode_field_number: u32 = 4;
-};
-pub const MonsterBoomRequest = struct {
-    pub const msg_id: u16 = 17163;
-    pub const Delay_field_number: u32 = 4;
-};
-pub const MonsterBoomPush = struct {
-    pub const msg_id: u16 = 25242;
-    pub const Delay_field_number: u32 = 13;
-};
-pub const MonsterBoomResponse = struct {
-    pub const msg_id: u16 = 28184;
+    pub const msg_id: u16 = 24414;
     pub const ErrorCode_field_number: u32 = 8;
 };
+pub const ActorVisibleNotify = struct {
+    pub const msg_id: u16 = 20128;
+    pub const Id_field_number: u32 = 3;
+    pub const IsActorVisible_field_number: u32 = 12;
+};
+pub const SwitchCharacterStateRequest = struct {
+    pub const msg_id: u16 = 23817;
+    pub const CombatCommon_field_number: u32 = 15;
+    pub const Id_field_number: u32 = 2;
+    pub const OldState_field_number: u32 = 4;
+    pub const NewState_field_number: u32 = 6;
+};
+pub const SwitchCharacterStatePush = struct {
+    pub const msg_id: u16 = 17980;
+    pub const CombatCommon_field_number: u32 = 6;
+    pub const Id_field_number: u32 = 4;
+    pub const OldState_field_number: u32 = 5;
+    pub const NewState_field_number: u32 = 2;
+};
+pub const SwitchCharacterStateResponse = struct {
+    pub const msg_id: u16 = 28374;
+    pub const ErrorCode_field_number: u32 = 11;
+};
+pub const SwitchCharacterStateNotify = struct {
+    pub const msg_id: u16 = 16810;
+    pub const CombatCommon_field_number: u32 = 15;
+    pub const Id_field_number: u32 = 10;
+    pub const OldState_field_number: u32 = 1;
+    pub const NewState_field_number: u32 = 14;
+};
+pub const BattleStateChangeRequest = struct {
+    pub const msg_id: u16 = 20124;
+    pub const EntityId_field_number: u32 = 3;
+    pub const InBattle_field_number: u32 = 9;
+};
+pub const BattleStateChangePush = struct {
+    pub const msg_id: u16 = 28113;
+    pub const EntityId_field_number: u32 = 8;
+    pub const InBattle_field_number: u32 = 14;
+};
+pub const BattleStateChangeResponse = struct {
+    pub const msg_id: u16 = 25389;
+    pub const ErrorCode_field_number: u32 = 10;
+};
+pub const BattleStateChangeNotify = struct {
+    pub const msg_id: u16 = 21383;
+    pub const EntityId_field_number: u32 = 13;
+    pub const InBattle_field_number: u32 = 15;
+};
+pub const ToughCalcExtraRatioChangeRequest = struct {
+    pub const msg_id: u16 = 17908;
+    pub const Id_field_number: u32 = 8;
+    pub const Duration_field_number: u32 = 15;
+};
+pub const ToughCalcExtraRatioChangePush = struct {
+    pub const msg_id: u16 = 20279;
+    pub const Id_field_number: u32 = 4;
+    pub const Duration_field_number: u32 = 13;
+};
+pub const ToughCalcExtraRatioChangeResponse = struct {
+    pub const msg_id: u16 = 16235;
+    pub const ErrorCode_field_number: u32 = 15;
+};
+pub const MonsterBoomRequest = struct {
+    pub const msg_id: u16 = 26051;
+    pub const Delay_field_number: u32 = 6;
+};
+pub const MonsterBoomPush = struct {
+    pub const msg_id: u16 = 21836;
+    pub const Delay_field_number: u32 = 12;
+};
+pub const MonsterBoomResponse = struct {
+    pub const msg_id: u16 = 25646;
+    pub const ErrorCode_field_number: u32 = 10;
+};
 pub const MontagePlayNotify = struct {
-    pub const msg_id: u16 = 19227;
-    pub const SkillId_field_number: u32 = 2;
-    pub const MontageIndex_field_number: u32 = 9;
+    pub const msg_id: u16 = 28451;
+    pub const SkillId_field_number: u32 = 1;
+    pub const MontageIndex_field_number: u32 = 11;
 };
 pub const ANStartRequest = struct {
-    pub const msg_id: u16 = 25509;
-    pub const SkillId_field_number: u32 = 13;
-    pub const MontageIndex_field_number: u32 = 5;
+    pub const msg_id: u16 = 26572;
+    pub const SkillId_field_number: u32 = 8;
+    pub const MontageIndex_field_number: u32 = 15;
     pub const AnIndex_field_number: u32 = 10;
 };
 pub const ANStartPush = struct {
-    pub const msg_id: u16 = 19776;
-    pub const SkillId_field_number: u32 = 3;
-    pub const MontageIndex_field_number: u32 = 14;
-    pub const AnIndex_field_number: u32 = 13;
+    pub const msg_id: u16 = 29253;
+    pub const SkillId_field_number: u32 = 2;
+    pub const MontageIndex_field_number: u32 = 13;
+    pub const AnIndex_field_number: u32 = 15;
 };
 pub const ANStartResponse = struct {
-    pub const msg_id: u16 = 25684;
-    pub const SkillId_field_number: u32 = 15;
-    pub const MontageIndex_field_number: u32 = 7;
-    pub const AnIndex_field_number: u32 = 13;
-    pub const Error_field_number: u32 = 4;
+    pub const msg_id: u16 = 17080;
+    pub const SkillId_field_number: u32 = 11;
+    pub const MontageIndex_field_number: u32 = 13;
+    pub const AnIndex_field_number: u32 = 9;
+    pub const Error_field_number: u32 = 2;
 };
 pub const ANStartNotify = struct {
-    pub const msg_id: u16 = 16944;
-    pub const SkillId_field_number: u32 = 8;
-    pub const MontageIndex_field_number: u32 = 15;
-    pub const AnIndex_field_number: u32 = 2;
+    pub const msg_id: u16 = 15182;
+    pub const SkillId_field_number: u32 = 1;
+    pub const MontageIndex_field_number: u32 = 8;
+    pub const AnIndex_field_number: u32 = 15;
 };
 pub const CharacterBattleStateInfo = struct {
     pub const EntityId_field_number: u32 = 1;
     pub const InBattle_field_number: u32 = 2;
 };
 pub const PushContextIdNotify = struct {
-    pub const msg_id: u16 = 17290;
-    pub const Id_field_number: u32 = 4;
+    pub const msg_id: u16 = 26116;
+    pub const Id_field_number: u32 = 3;
 };
 pub const CharacterBattleStateChangeNotify = struct {
-    pub const msg_id: u16 = 16199;
-    pub const CharacterBattleStateInfo_field_number: u32 = 11;
+    pub const msg_id: u16 = 24714;
+    pub const CharacterBattleStateInfo_field_number: u32 = 10;
 };
 pub const PlayerBattleStateChangeNotify = struct {
-    pub const msg_id: u16 = 15313;
-    pub const PlayerId_field_number: u32 = 3;
-    pub const InBattle_field_number: u32 = 14;
+    pub const msg_id: u16 = 22990;
+    pub const PlayerId_field_number: u32 = 1;
+    pub const InBattle_field_number: u32 = 9;
 };
 pub const ShieldUpdateInfo = struct {
     pub const Handle_field_number: u32 = 1;
@@ -7494,187 +7720,238 @@ pub const ShieldUpdateInfo = struct {
     pub const UpdateType_field_number: u32 = 4;
 };
 pub const ShieldUpdateNotify = struct {
-    pub const msg_id: u16 = 27866;
-    pub const Shields_field_number: u32 = 11;
+    pub const msg_id: u16 = 23775;
+    pub const Shields_field_number: u32 = 1;
 };
 pub const RoleTagChangeRequest = struct {
-    pub const msg_id: u16 = 17502;
-    pub const TagId_field_number: u32 = 8;
-    pub const TagCount_field_number: u32 = 10;
+    pub const msg_id: u16 = 16701;
+    pub const TagId_field_number: u32 = 14;
+    pub const TagCount_field_number: u32 = 13;
 };
 pub const RoleTagChangePush = struct {
-    pub const msg_id: u16 = 24743;
-    pub const TagId_field_number: u32 = 11;
-    pub const TagCount_field_number: u32 = 3;
+    pub const msg_id: u16 = 22007;
+    pub const TagId_field_number: u32 = 1;
+    pub const TagCount_field_number: u32 = 11;
 };
 pub const RoleTagChangeResponse = struct {
-    pub const msg_id: u16 = 16302;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 24476;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const GameplayCueRequest = struct {
-    pub const msg_id: u16 = 20852;
+    pub const msg_id: u16 = 26434;
     pub const GameplayCueId_field_number: u32 = 6;
 };
 pub const GameplayCuePush = struct {
-    pub const msg_id: u16 = 21343;
-    pub const GameplayCueId_field_number: u32 = 12;
+    pub const msg_id: u16 = 28705;
+    pub const GameplayCueId_field_number: u32 = 5;
 };
 pub const GameplayCueResponse = struct {
-    pub const msg_id: u16 = 15031;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 22366;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const GameplayCueNotify = struct {
-    pub const msg_id: u16 = 21307;
-    pub const GameplayCueId_field_number: u32 = 11;
+    pub const msg_id: u16 = 26433;
+    pub const GameplayCueId_field_number: u32 = 15;
 };
 pub const ExecuteQteNotify = struct {
-    pub const msg_id: u16 = 24112;
-    pub const DownEntityId_field_number: u32 = 12;
-    pub const UpEntityId_field_number: u32 = 1;
-    pub const FnvHash_field_number: u32 = 2;
+    pub const msg_id: u16 = 19959;
+    pub const DownEntityId_field_number: u32 = 11;
+    pub const UpEntityId_field_number: u32 = 12;
+    pub const FnvHash_field_number: u32 = 4;
 };
 pub const ExecuteQteRequest = struct {
-    pub const msg_id: u16 = 25206;
-    pub const DownEntityId_field_number: u32 = 1;
-    pub const UpEntityId_field_number: u32 = 13;
-    pub const FnvHash_field_number: u32 = 11;
+    pub const msg_id: u16 = 27055;
+    pub const DownEntityId_field_number: u32 = 3;
+    pub const UpEntityId_field_number: u32 = 15;
+    pub const FnvHash_field_number: u32 = 12;
 };
 pub const ExecuteQtePush = struct {
-    pub const msg_id: u16 = 16952;
-    pub const DownEntityId_field_number: u32 = 8;
-    pub const UpEntityId_field_number: u32 = 14;
-    pub const FnvHash_field_number: u32 = 13;
+    pub const msg_id: u16 = 23122;
+    pub const DownEntityId_field_number: u32 = 7;
+    pub const UpEntityId_field_number: u32 = 12;
+    pub const FnvHash_field_number: u32 = 1;
 };
 pub const ExecuteQteResponse = struct {
-    pub const msg_id: u16 = 20100;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 25109;
+    pub const ErrorCode_field_number: u32 = 11;
 };
 pub const NewLinkStateNotify = struct {
-    pub const msg_id: u16 = 21875;
+    pub const msg_id: u16 = 21627;
     pub const LinkConfigId_field_number: u32 = 10;
-    pub const Current_field_number: u32 = 1;
-    pub const PlayerId_field_number: u32 = 3;
+    pub const Current_field_number: u32 = 7;
+    pub const PlayerId_field_number: u32 = 6;
 };
 pub const NewLinkBurstPush = struct {
-    pub const msg_id: u16 = 28450;
+    pub const msg_id: u16 = 28706;
 };
 pub const CharacterAttachRequest = struct {
-    pub const msg_id: u16 = 28910;
+    pub const msg_id: u16 = 29749;
+    pub const CharacterAttachInfo_field_number: u32 = 13;
+    pub const TargetEntity_field_number: u32 = 14;
+};
+pub const AddCombineEntitiesRelationNotify = struct {
+    pub const msg_id: u16 = 29099;
     pub const CharacterAttachInfo_field_number: u32 = 8;
     pub const TargetEntity_field_number: u32 = 3;
 };
-pub const AddCombineEntitiesRelationNotify = struct {
-    pub const msg_id: u16 = 24720;
-    pub const CharacterAttachInfo_field_number: u32 = 13;
-    pub const TargetEntity_field_number: u32 = 3;
-};
 pub const RemoveCombineRelationNotify = struct {
-    pub const msg_id: u16 = 18044;
-    pub const CombineEntity_field_number: u32 = 8;
-    pub const TargetEntity_field_number: u32 = 14;
+    pub const msg_id: u16 = 26930;
+    pub const CombineEntity_field_number: u32 = 10;
+    pub const TargetEntity_field_number: u32 = 6;
 };
 pub const CharacterAttachResponse = struct {
-    pub const msg_id: u16 = 16600;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 19774;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const CharacterDetachRequest = struct {
-    pub const msg_id: u16 = 20585;
-    pub const EntityA_field_number: u32 = 2;
-    pub const EntityB_field_number: u32 = 3;
+    pub const msg_id: u16 = 22155;
+    pub const EntityA_field_number: u32 = 10;
+    pub const EntityB_field_number: u32 = 6;
 };
 pub const CharacterDetachResponse = struct {
-    pub const msg_id: u16 = 20084;
-    pub const ErrorCode_field_number: u32 = 5;
+    pub const msg_id: u16 = 16443;
+    pub const ErrorCode_field_number: u32 = 4;
 };
 pub const ModifyEntityCampNotify = struct {
-    pub const msg_id: u16 = 21724;
-    pub const TargetEntityId_field_number: u32 = 12;
-    pub const Camp_field_number: u32 = 9;
+    pub const msg_id: u16 = 16462;
+    pub const TargetEntityId_field_number: u32 = 5;
+    pub const Camp_field_number: u32 = 1;
 };
 pub const MontagePlayPush = struct {
-    pub const msg_id: u16 = 24591;
-    pub const Name_field_number: u32 = 4;
-    pub const Path_field_number: u32 = 10;
-    pub const SpeedRatio_field_number: u32 = 13;
-    pub const StartSection_field_number: u32 = 5;
-    pub const StartTimeSeconds_field_number: u32 = 2;
+    pub const msg_id: u16 = 16935;
+    pub const Name_field_number: u32 = 12;
+    pub const Path_field_number: u32 = 5;
+    pub const SpeedRatio_field_number: u32 = 4;
+    pub const StartSection_field_number: u32 = 1;
+    pub const StartTimeSeconds_field_number: u32 = 3;
 };
 pub const VisionTriggerPush = struct {
-    pub const msg_id: u16 = 28446;
-    pub const VisionId_field_number: u32 = 10;
+    pub const msg_id: u16 = 15171;
+    pub const VisionId_field_number: u32 = 2;
 };
 pub const VisionTriggerNotify = struct {
-    pub const msg_id: u16 = 24819;
-    pub const VisionId_field_number: u32 = 6;
+    pub const msg_id: u16 = 17173;
+    pub const VisionId_field_number: u32 = 15;
 };
 pub const TransformBuffStackNotify = struct {
-    pub const msg_id: u16 = 21805;
-    pub const BuffHandle_field_number: u32 = 4;
-    pub const BuffId_field_number: u32 = 12;
+    pub const msg_id: u16 = 16493;
+    pub const BuffHandle_field_number: u32 = 14;
+    pub const BuffId_field_number: u32 = 5;
     pub const BuffStackModifier_field_number: u32 = 6;
 };
 pub const MotorSummonAndRidePush = struct {
-    pub const msg_id: u16 = 18805;
-    pub const EntityId_field_number: u32 = 13;
+    pub const msg_id: u16 = 22119;
+    pub const EntityId_field_number: u32 = 12;
     pub const VehicleIncId_field_number: u32 = 10;
-    pub const Transform_field_number: u32 = 8;
+    pub const Transform_field_number: u32 = 4;
 };
 pub const MotorSummonAndRideNotify = struct {
-    pub const msg_id: u16 = 21704;
-    pub const PlayerId_field_number: u32 = 1;
-    pub const EntityId_field_number: u32 = 11;
-    pub const VehicleIncId_field_number: u32 = 14;
-    pub const Transform_field_number: u32 = 2;
+    pub const msg_id: u16 = 25013;
+    pub const PlayerId_field_number: u32 = 5;
+    pub const EntityId_field_number: u32 = 7;
+    pub const VehicleIncId_field_number: u32 = 2;
+    pub const Transform_field_number: u32 = 8;
 };
 pub const GaSwitchCommonEnemyProCampRequest = struct {
-    pub const msg_id: u16 = 18387;
+    pub const msg_id: u16 = 23495;
 };
 pub const GaSwitchCommonEnemyProCampResponse = struct {
-    pub const msg_id: u16 = 20488;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 26594;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const BulletPatternPush = struct {
-    pub const msg_id: u16 = 15914;
-    pub const BulletPatternHandleId_field_number: u32 = 5;
-    pub const BulletPatternId_field_number: u32 = 3;
+    pub const msg_id: u16 = 29391;
+    pub const BulletPatternHandleId_field_number: u32 = 2;
+    pub const BulletPatternId_field_number: u32 = 15;
 };
 pub const BulletPatternNotify = struct {
-    pub const msg_id: u16 = 24460;
-    pub const BulletPatternHandleId_field_number: u32 = 9;
-    pub const BulletPatternId_field_number: u32 = 6;
+    pub const msg_id: u16 = 18925;
+    pub const BulletPatternHandleId_field_number: u32 = 6;
+    pub const BulletPatternId_field_number: u32 = 2;
 };
 pub const QuickHackOpenPush = struct {
-    pub const msg_id: u16 = 25808;
-    pub const DeviceId_field_number: u32 = 9;
-    pub const OwnerEntityId_field_number: u32 = 12;
+    pub const msg_id: u16 = 20745;
+    pub const DeviceId_field_number: u32 = 10;
+    pub const OwnerEntityId_field_number: u32 = 3;
 };
 pub const QuickHackRamVerifyPush = struct {
-    pub const msg_id: u16 = 22375;
-    pub const DeviceId_field_number: u32 = 11;
-    pub const QuickHackSkillIdList_field_number: u32 = 4;
-    pub const OpenQuickHackPreMessageId_field_number: u32 = 10;
+    pub const msg_id: u16 = 29346;
+    pub const DeviceId_field_number: u32 = 8;
+    pub const QuickHackSkillIdList_field_number: u32 = 7;
+    pub const OpenQuickHackPreMessageId_field_number: u32 = 15;
 };
 pub const DodgeInfoPush = struct {
-    pub const msg_id: u16 = 17078;
+    pub const msg_id: u16 = 27376;
     pub const BulletOwnerId_field_number: u32 = 4;
-    pub const BulletId_field_number: u32 = 12;
+    pub const BulletId_field_number: u32 = 7;
 };
 pub const ChangeSummonEntityStateRequest = struct {
-    pub const msg_id: u16 = 23569;
-    pub const SummonEntityId_field_number: u32 = 3;
-    pub const TagId_field_number: u32 = 7;
+    pub const msg_id: u16 = 20372;
+    pub const SummonEntityId_field_number: u32 = 4;
+    pub const TagId_field_number: u32 = 1;
 };
 pub const ChangeSummonEntityStateResponse = struct {
-    pub const msg_id: u16 = 23698;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 17863;
+    pub const ErrorCode_field_number: u32 = 15;
 };
 pub const RoleTrialSceneRollbackPush = struct {
-    pub const msg_id: u16 = 22790;
+    pub const msg_id: u16 = 21763;
+};
+pub const RoleTrialSceneRollbackRequest = struct {
+    pub const msg_id: u16 = 27965;
+};
+pub const RoleTrialSceneRollbackResponse = struct {
+    pub const msg_id: u16 = 27371;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const DamageShowNotify = struct {
-    pub const msg_id: u16 = 16964;
-    pub const Id_field_number: u32 = 8;
-    pub const Damage_field_number: u32 = 2;
+    pub const msg_id: u16 = 26369;
+    pub const Id_field_number: u32 = 6;
+    pub const Damage_field_number: u32 = 7;
+};
+pub const BuffRecordDamageInfoUpdateNotify = struct {
+    pub const msg_id: u16 = 16673;
+    pub const AttackerCount_field_number: u32 = 14;
+    pub const DamageCount_field_number: u32 = 4;
+};
+pub const RecordWeaponDamageInfo = struct {
+    pub const WeaponType_field_number: u32 = 1;
+    pub const DamageCount_field_number: u32 = 2;
+};
+pub const BuffRecordTotalInfoNotify = struct {
+    pub const msg_id: u16 = 17957;
+    pub const AttackerCount_field_number: u32 = 6;
+    pub const DamageCount_field_number: u32 = 10;
+    pub const RecordWeaponDamageInfoList_field_number: u32 = 15;
+};
+pub const AiTakeControlPush = struct {
+    pub const msg_id: u16 = 17003;
+    pub const IsActive_field_number: u32 = 7;
+};
+pub const AiTakeControlNotify = struct {
+    pub const msg_id: u16 = 22932;
+    pub const IsActive_field_number: u32 = 2;
+};
+pub const ActivateLimitResourcePush = struct {
+    pub const msg_id: u16 = 19365;
+    pub const Type_field_number: u32 = 14;
+    pub const Activate_field_number: u32 = 15;
+    pub const Pos_field_number: u32 = 5;
+};
+pub const PBMechaBubbleData = struct {
+    pub const Pos_field_number: u32 = 2;
+};
+pub const ActivateLimitResourceNotify = struct {
+    pub const msg_id: u16 = 18994;
+    Resource: ?union(enum) {
+    } = null,
+    pub const MbResource_field_number: u32 = 13;
+    pub const Type_field_number: u32 = 2;
+    pub const Op_field_number: u32 = 5;
+};
+pub const SwitchMechaModePush = struct {
+    pub const msg_id: u16 = 16264;
+    pub const Mode_field_number: u32 = 10;
 };
 pub const FormationAttr = struct {
     pub const AttrId_field_number: u32 = 1;
@@ -7684,18 +7961,18 @@ pub const FormationAttr = struct {
     pub const CurrentValue_field_number: u32 = 5;
 };
 pub const FormationAttrNotify = struct {
-    pub const msg_id: u16 = 16879;
-    pub const Duration_field_number: u32 = 5;
-    pub const FormationAttrs_field_number: u32 = 11;
-};
-pub const FormationAttrRequest = struct {
-    pub const msg_id: u16 = 19501;
-    pub const Duration_field_number: u32 = 11;
+    pub const msg_id: u16 = 15813;
+    pub const Duration_field_number: u32 = 2;
     pub const FormationAttrs_field_number: u32 = 3;
 };
+pub const FormationAttrRequest = struct {
+    pub const msg_id: u16 = 28614;
+    pub const Duration_field_number: u32 = 12;
+    pub const FormationAttrs_field_number: u32 = 13;
+};
 pub const FormationAttrResponse = struct {
-    pub const msg_id: u16 = 28542;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 26645;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const RecoverPropFromServer = struct {
     pub const AttrId_field_number: u32 = 1;
@@ -7704,18 +7981,18 @@ pub const RecoverPropFromServer = struct {
     pub const ValueIncrement_field_number: u32 = 5;
 };
 pub const RecoverPropChangedNotify = struct {
-    pub const msg_id: u16 = 17789;
-    pub const Attributes_field_number: u32 = 14;
-    pub const Duration_field_number: u32 = 6;
+    pub const msg_id: u16 = 25450;
+    pub const Attributes_field_number: u32 = 4;
+    pub const Duration_field_number: u32 = 14;
 };
 pub const FragileChangeRequest = struct {
-    pub const msg_id: u16 = 22818;
-    pub const EntityId_field_number: u32 = 10;
-    pub const Flag_field_number: u32 = 14;
+    pub const msg_id: u16 = 15973;
+    pub const EntityId_field_number: u32 = 8;
+    pub const Flag_field_number: u32 = 5;
 };
 pub const FragileChangeResponse = struct {
-    pub const msg_id: u16 = 21843;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 20143;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const DamageRecordEntity = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -7746,19 +8023,19 @@ pub const DamageCalculationDetails = struct {
     pub const ADamageBonusRate2_field_number: u32 = 20;
 };
 pub const DamageRecordNotify = struct {
-    pub const msg_id: u16 = 15583;
+    pub const msg_id: u16 = 23189;
     pub const TimestampMs_field_number: u32 = 13;
-    pub const DamageConfId_field_number: u32 = 12;
-    pub const DamageValue_field_number: u32 = 5;
+    pub const DamageConfId_field_number: u32 = 7;
+    pub const DamageValue_field_number: u32 = 14;
     pub const SkillId_field_number: u32 = 3;
-    pub const SkillLevel_field_number: u32 = 6;
+    pub const SkillLevel_field_number: u32 = 2;
     pub const BulletId_field_number: u32 = 8;
-    pub const DamageSourceType_field_number: u32 = 4;
-    pub const IsCritical_field_number: u32 = 15;
-    pub const Attacker_field_number: u32 = 7;
-    pub const Victim_field_number: u32 = 11;
-    pub const DamageCalculationDetails_field_number: u32 = 10;
-    pub const IsWeakness_field_number: u32 = 2;
+    pub const DamageSourceType_field_number: u32 = 1;
+    pub const IsCritical_field_number: u32 = 11;
+    pub const Attacker_field_number: u32 = 12;
+    pub const Victim_field_number: u32 = 10;
+    pub const DamageCalculationDetails_field_number: u32 = 6;
+    pub const IsWeakness_field_number: u32 = 4;
 };
 pub const TestDamageRecordEntity = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -7767,84 +8044,84 @@ pub const TestDamageRecordEntity = struct {
     pub const Attr_field_number: u32 = 4;
 };
 pub const TestDamageRecordNotify = struct {
-    pub const msg_id: u16 = 25211;
-    pub const TimestampMs_field_number: u32 = 1;
-    pub const Entities_field_number: u32 = 4;
+    pub const msg_id: u16 = 25360;
+    pub const TimestampMs_field_number: u32 = 5;
+    pub const Entities_field_number: u32 = 14;
 };
 pub const TimeStopPush = struct {
-    pub const msg_id: u16 = 16707;
-    pub const TimeDilation_field_number: u32 = 11;
+    pub const msg_id: u16 = 23501;
+    pub const TimeDilation_field_number: u32 = 15;
 };
 pub const TsAnimNotifyStateAbsoluteTimeStopRequest = struct {
-    pub const msg_id: u16 = 28674;
-    pub const Duration_field_number: u32 = 2;
-    pub const Dilation_field_number: u32 = 7;
+    pub const msg_id: u16 = 19511;
+    pub const Duration_field_number: u32 = 13;
+    pub const Dilation_field_number: u32 = 4;
 };
 pub const TsAnimNotifyStateAbsoluteTimeStopPush = struct {
-    pub const msg_id: u16 = 28729;
-    pub const Duration_field_number: u32 = 6;
-    pub const Dilation_field_number: u32 = 14;
+    pub const msg_id: u16 = 27218;
+    pub const Duration_field_number: u32 = 5;
+    pub const Dilation_field_number: u32 = 15;
 };
 pub const TsAnimNotifyStateAbsoluteTimeStopResponse = struct {
-    pub const msg_id: u16 = 29834;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 27115;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const RTimeStopRequest = struct {
-    pub const msg_id: u16 = 16580;
-    pub const IsStopCharacter_field_number: u32 = 3;
-    pub const Duration_field_number: u32 = 12;
+    pub const msg_id: u16 = 26724;
+    pub const IsStopCharacter_field_number: u32 = 1;
+    pub const Duration_field_number: u32 = 6;
 };
 pub const RTimeStopPush = struct {
-    pub const msg_id: u16 = 21080;
-    pub const IsStopCharacter_field_number: u32 = 5;
-    pub const Duration_field_number: u32 = 1;
-    pub const Dilation_field_number: u32 = 12;
+    pub const msg_id: u16 = 26866;
+    pub const IsStopCharacter_field_number: u32 = 4;
+    pub const Duration_field_number: u32 = 11;
+    pub const Dilation_field_number: u32 = 5;
 };
 pub const RTimeStopResponse = struct {
-    pub const msg_id: u16 = 24814;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 21800;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const EntityTimeDilationPush = struct {
-    pub const msg_id: u16 = 25621;
-    pub const EntityId_field_number: u32 = 3;
-    pub const TimeDilation_field_number: u32 = 7;
+    pub const msg_id: u16 = 24605;
+    pub const EntityId_field_number: u32 = 1;
+    pub const TimeDilation_field_number: u32 = 14;
 };
 pub const RTimeStopInstRequest = struct {
-    pub const msg_id: u16 = 18157;
-    pub const Flag_field_number: u32 = 13;
-    pub const Duration_field_number: u32 = 10;
+    pub const msg_id: u16 = 25444;
+    pub const Flag_field_number: u32 = 4;
+    pub const Duration_field_number: u32 = 6;
 };
 pub const RTimeStopInstPush = struct {
-    pub const msg_id: u16 = 20960;
-    pub const Flag_field_number: u32 = 9;
-    pub const Duration_field_number: u32 = 3;
+    pub const msg_id: u16 = 16183;
+    pub const Flag_field_number: u32 = 5;
+    pub const Duration_field_number: u32 = 15;
 };
 pub const RTimeStopInstResponse = struct {
-    pub const msg_id: u16 = 15227;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 27309;
+    pub const ErrorCode_field_number: u32 = 1;
 };
 pub const TimeCheckRequest = struct {
-    pub const msg_id: u16 = 28799;
+    pub const msg_id: u16 = 22521;
     pub const ClientTime_field_number: u32 = 8;
-    pub const TimeDilation_field_number: u32 = 15;
-    pub const FlowTimeDilation_field_number: u32 = 7;
+    pub const TimeDilation_field_number: u32 = 6;
+    pub const FlowTimeDilation_field_number: u32 = 5;
 };
 pub const TimeCheckNotify = struct {
-    pub const msg_id: u16 = 18938;
+    pub const msg_id: u16 = 23282;
     pub const ClientTime_field_number: u32 = 13;
-    pub const ServerTime_field_number: u32 = 9;
-    pub const ServerCombatTime_field_number: u32 = 4;
-    pub const ServerStopTime_field_number: u32 = 10;
-    pub const ServerFlowTimestamp_field_number: u32 = 15;
+    pub const ServerTime_field_number: u32 = 8;
+    pub const ServerCombatTime_field_number: u32 = 2;
+    pub const ServerStopTime_field_number: u32 = 14;
+    pub const ServerFlowTimestamp_field_number: u32 = 12;
 };
 pub const TimeCheckResponse = struct {
-    pub const msg_id: u16 = 28031;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const ClientTime_field_number: u32 = 15;
-    pub const ServerTime_field_number: u32 = 1;
-    pub const ServerCombatTime_field_number: u32 = 4;
-    pub const ServerStopTime_field_number: u32 = 13;
-    pub const ServerFlowTimestamp_field_number: u32 = 7;
+    pub const msg_id: u16 = 25841;
+    pub const ErrorCode_field_number: u32 = 5;
+    pub const ClientTime_field_number: u32 = 9;
+    pub const ServerTime_field_number: u32 = 3;
+    pub const ServerCombatTime_field_number: u32 = 12;
+    pub const ServerStopTime_field_number: u32 = 4;
+    pub const ServerFlowTimestamp_field_number: u32 = 2;
 };
 pub const FormationRoleInfo = struct {
     pub const roleId_field_number: u32 = 1;
@@ -7873,101 +8150,101 @@ pub const FightFormation = struct {
     pub const Name_field_number: u32 = 5;
 };
 pub const SwitchRoleRequest = struct {
-    pub const msg_id: u16 = 27457;
+    pub const msg_id: u16 = 27038;
+    transform: ?union(enum) {
+    } = null,
+    pub const Transform_field_number: u32 = 2;
+    pub const RoleId_field_number: u32 = 3;
+    pub const SwitchType_field_number: u32 = 11;
+    pub const OnStageWithoutControl_field_number: u32 = 15;
+};
+pub const SwitchRoleResponse = struct {
+    pub const msg_id: u16 = 15377;
+    pub const ErrorCode_field_number: u32 = 11;
+    pub const RoleId_field_number: u32 = 15;
+};
+pub const SwitchRoleNotify = struct {
+    pub const msg_id: u16 = 21958;
     transform: ?union(enum) {
     } = null,
     pub const Transform_field_number: u32 = 7;
-    pub const RoleId_field_number: u32 = 3;
-    pub const SwitchType_field_number: u32 = 8;
-    pub const OnStageWithoutControl_field_number: u32 = 14;
-};
-pub const SwitchRoleResponse = struct {
-    pub const msg_id: u16 = 16820;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const RoleId_field_number: u32 = 3;
-};
-pub const SwitchRoleNotify = struct {
-    pub const msg_id: u16 = 26835;
-    transform: ?union(enum) {
-    } = null,
-    pub const Transform_field_number: u32 = 1;
-    pub const PlayerId_field_number: u32 = 6;
-    pub const UpEntityId_field_number: u32 = 12;
-    pub const DownEntityId_field_number: u32 = 11;
-    pub const OnStageWithoutControl_field_number: u32 = 14;
+    pub const PlayerId_field_number: u32 = 13;
+    pub const UpEntityId_field_number: u32 = 9;
+    pub const DownEntityId_field_number: u32 = 3;
+    pub const OnStageWithoutControl_field_number: u32 = 10;
 };
 pub const RoleGoDownPush = struct {
-    pub const msg_id: u16 = 16452;
+    pub const msg_id: u16 = 18516;
 };
 pub const UpdateFormationRequest = struct {
-    pub const msg_id: u16 = 23144;
-    pub const Formations_field_number: u32 = 11;
+    pub const msg_id: u16 = 18936;
+    pub const Formations_field_number: u32 = 12;
 };
 pub const UpdateFormationResponse = struct {
-    pub const msg_id: u16 = 24546;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const Formation_field_number: u32 = 15;
+    pub const msg_id: u16 = 23734;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const Formation_field_number: u32 = 10;
 };
 pub const RenameFormationRequest = struct {
-    pub const msg_id: u16 = 26314;
-    pub const FormationId_field_number: u32 = 8;
-    pub const Name_field_number: u32 = 1;
+    pub const msg_id: u16 = 24337;
+    pub const FormationId_field_number: u32 = 3;
+    pub const Name_field_number: u32 = 13;
 };
 pub const RenameFormationResponse = struct {
-    pub const msg_id: u16 = 18743;
-    pub const ErrorCode_field_number: u32 = 5;
+    pub const msg_id: u16 = 15528;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const PlayerFightFormations = struct {
     pub const PlayerId_field_number: u32 = 1;
     pub const Formations_field_number: u32 = 2;
 };
 pub const UpdateFormationNotify = struct {
-    pub const msg_id: u16 = 20593;
-    pub const PlayersFormations_field_number: u32 = 5;
+    pub const msg_id: u16 = 21190;
+    pub const PlayersFormations_field_number: u32 = 15;
 };
 pub const GetFormationDataRequest = struct {
-    pub const msg_id: u16 = 20343;
+    pub const msg_id: u16 = 24960;
 };
 pub const GetFormationDataResponse = struct {
-    pub const msg_id: u16 = 18668;
+    pub const msg_id: u16 = 21423;
     pub const ErrorCode_field_number: u32 = 3;
-    pub const Formations_field_number: u32 = 8;
+    pub const Formations_field_number: u32 = 12;
 };
 pub const ClientCurrentRoleReportRequest = struct {
-    pub const msg_id: u16 = 19037;
-    pub const PlayerId_field_number: u32 = 15;
-    pub const CurrentRoleId_field_number: u32 = 5;
-    pub const CurrentEntityId_field_number: u32 = 13;
+    pub const msg_id: u16 = 27489;
+    pub const PlayerId_field_number: u32 = 12;
+    pub const CurrentRoleId_field_number: u32 = 9;
+    pub const CurrentEntityId_field_number: u32 = 14;
 };
 pub const ClientCurrentRoleReportPush = struct {
-    pub const msg_id: u16 = 29219;
-    pub const PlayerId_field_number: u32 = 5;
-    pub const CurrentRoleId_field_number: u32 = 4;
-    pub const CurrentEntityId_field_number: u32 = 10;
+    pub const msg_id: u16 = 15491;
+    pub const PlayerId_field_number: u32 = 14;
+    pub const CurrentRoleId_field_number: u32 = 5;
+    pub const CurrentEntityId_field_number: u32 = 8;
 };
 pub const ClientCurrentRoleReportResponse = struct {
-    pub const msg_id: u16 = 15392;
-    pub const PlayerId_field_number: u32 = 11;
-    pub const CurrentEntityId_field_number: u32 = 9;
-    pub const ErrorCode_field_number: u32 = 6;
+    pub const msg_id: u16 = 21993;
+    pub const PlayerId_field_number: u32 = 5;
+    pub const CurrentEntityId_field_number: u32 = 7;
+    pub const ErrorCode_field_number: u32 = 8;
 };
 pub const CombatValNotify = struct {
-    pub const msg_id: u16 = 18757;
-    pub const Type_field_number: u32 = 7;
-    pub const Value_field_number: u32 = 3;
+    pub const msg_id: u16 = 21843;
+    pub const Type_field_number: u32 = 14;
+    pub const Value_field_number: u32 = 4;
 };
 pub const CombatValDecayBeginNotify = struct {
-    pub const msg_id: u16 = 27363;
-    pub const Type_field_number: u32 = 6;
-    pub const Value_field_number: u32 = 13;
-    pub const DecayRemain_field_number: u32 = 1;
+    pub const msg_id: u16 = 22090;
+    pub const Type_field_number: u32 = 10;
+    pub const Value_field_number: u32 = 9;
+    pub const DecayRemain_field_number: u32 = 13;
 };
 pub const SquadPropChangedNotify = struct {
-    pub const msg_id: u16 = 20340;
+    pub const msg_id: u16 = 21432;
     pub const Attributes_field_number: u32 = 2;
 };
 pub const ScreenShotTakenPush = struct {
-    pub const msg_id: u16 = 27304;
+    pub const msg_id: u16 = 27667;
 };
 pub const ControlTemporaryTeleportParam = struct {
     pub const TemporaryTeleportIds_field_number: u32 = 1;
@@ -7979,18 +8256,18 @@ pub const ControlParam = struct {
     pub const ControlType_field_number: u32 = 1;
 };
 pub const ControlInfoNotify = struct {
-    pub const msg_id: u16 = 22309;
-    pub const ForbidList_field_number: u32 = 2;
+    pub const msg_id: u16 = 20945;
+    pub const ForbidList_field_number: u32 = 7;
 };
 pub const DirectTrainGetPlayerIdRequest = struct {
-    pub const msg_id: u16 = 29272;
+    pub const msg_id: u16 = 16345;
 };
 pub const DirectTrainGetPlayerIdResponse = struct {
-    pub const msg_id: u16 = 19087;
+    pub const msg_id: u16 = 29756;
     MU1: ?union(enum) {
     } = null,
-    pub const Activities_field_number: u32 = 14;
-    pub const Activitys_field_number: u32 = 1;
+    pub const Activities_field_number: u32 = 5;
+    pub const Activitys_field_number: u32 = 8;
 };
 pub const EnergyInfo = struct {
     pub const EnergyCount_field_number: u32 = 1;
@@ -7998,21 +8275,21 @@ pub const EnergyInfo = struct {
     pub const EnergyType_field_number: u32 = 3;
 };
 pub const EnergyUpdateNotify = struct {
-    pub const msg_id: u16 = 24514;
-    pub const UpdateInfo_field_number: u32 = 14;
+    pub const msg_id: u16 = 15434;
+    pub const UpdateInfo_field_number: u32 = 9;
 };
 pub const EnergySyncRequest = struct {
-    pub const msg_id: u16 = 17150;
-    pub const EnergyTypes_field_number: u32 = 9;
+    pub const msg_id: u16 = 16179;
+    pub const EnergyTypes_field_number: u32 = 10;
 };
 pub const EnergySyncResponse = struct {
-    pub const msg_id: u16 = 16637;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const SyncInfo_field_number: u32 = 3;
+    pub const msg_id: u16 = 23716;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const SyncInfo_field_number: u32 = 1;
 };
 pub const ExploreProgressRequest = struct {
-    pub const msg_id: u16 = 19630;
-    pub const AreaIds_field_number: u32 = 2;
+    pub const msg_id: u16 = 17916;
+    pub const AreaIds_field_number: u32 = 7;
 };
 pub const AreaExploreInfo = struct {
     pub const AreaId_field_number: u32 = 1;
@@ -8027,25 +8304,25 @@ pub const OneExploreItem = struct {
     pub const IsLocked_field_number: u32 = 5;
 };
 pub const ExploreProgressResponse = struct {
-    pub const msg_id: u16 = 29853;
-    pub const AreaProgress_field_number: u32 = 14;
+    pub const msg_id: u16 = 20464;
+    pub const AreaProgress_field_number: u32 = 2;
 };
 pub const MultiExploreScoreRewardRequest = struct {
-    pub const msg_id: u16 = 20889;
-    pub const nBs_field_number: u32 = 13;
+    pub const msg_id: u16 = 18692;
+    pub const nBs_field_number: u32 = 7;
 };
 pub const MultiExploreScoreRewardResponse = struct {
-    pub const msg_id: u16 = 27486;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 25333;
+    pub const ErrorCode_field_number: u32 = 9;
 };
 pub const CountryExploreScoreInfoRequest = struct {
-    pub const msg_id: u16 = 16184;
-    pub const CountryId_field_number: u32 = 7;
+    pub const msg_id: u16 = 24803;
+    pub const CountryId_field_number: u32 = 1;
 };
 pub const CountryExploreScoreInfoResponse = struct {
-    pub const msg_id: u16 = 24983;
-    pub const ExploreScore_field_number: u32 = 8;
-    pub const CountryExploreScoreReceived_field_number: u32 = 15;
+    pub const msg_id: u16 = 29778;
+    pub const ExploreScore_field_number: u32 = 6;
+    pub const CountryExploreScoreReceived_field_number: u32 = 9;
 };
 pub const CountryExploreScoreReceived = struct {
     pub const AreaId_field_number: u32 = 1;
@@ -8056,44 +8333,44 @@ pub const CountryExploreLevel = struct {
     pub const ExploreLevel_field_number: u32 = 2;
 };
 pub const ExploreLevelNotify = struct {
-    pub const msg_id: u16 = 24649;
+    pub const msg_id: u16 = 26861;
     pub const CountryExploreLevel_field_number: u32 = 5;
 };
 pub const ReceiveAreaStageRewardAsyncRequest = struct {
-    pub const msg_id: u16 = 29451;
-    pub const AreaStageRewardDataList_field_number: u32 = 2;
+    pub const msg_id: u16 = 25210;
+    pub const AreaStageRewardDataList_field_number: u32 = 8;
 };
 pub const ReceiveAreaStageRewardAsyncResponse = struct {
-    pub const msg_id: u16 = 28094;
-    pub const AreaStageRewardDataList_field_number: u32 = 1;
+    pub const msg_id: u16 = 18815;
+    pub const AreaStageRewardDataList_field_number: u32 = 11;
 };
 pub const ExploreProgressRewardIdsNotify = struct {
-    pub const msg_id: u16 = 25441;
-    pub const AreaStageRewardDataList_field_number: u32 = 4;
+    pub const msg_id: u16 = 25938;
+    pub const AreaStageRewardDataList_field_number: u32 = 13;
 };
 pub const ExploreToolAllNotify = struct {
-    pub const msg_id: u16 = 23555;
-    pub const SkillList_field_number: u32 = 6;
-    pub const ExploreSkill_field_number: u32 = 14;
-    pub const NewUnlock_field_number: u32 = 12;
+    pub const msg_id: u16 = 25057;
+    pub const SkillList_field_number: u32 = 10;
+    pub const ExploreSkill_field_number: u32 = 13;
+    pub const NewUnlock_field_number: u32 = 6;
 };
 pub const ExploreSkillRouletteUpdateNotify = struct {
-    pub const msg_id: u16 = 25728;
-    pub const RouletteInfo_field_number: u32 = 5;
+    pub const msg_id: u16 = 26061;
+    pub const RouletteInfo_field_number: u32 = 4;
 };
 pub const VisionExploreSkillSetRequest = struct {
-    pub const msg_id: u16 = 16974;
-    pub const SkillId_field_number: u32 = 12;
-    pub const IsAutoChange_field_number: u32 = 4;
-    pub const RouletteType_field_number: u32 = 9;
+    pub const msg_id: u16 = 28168;
+    pub const SkillId_field_number: u32 = 7;
+    pub const IsAutoChange_field_number: u32 = 11;
+    pub const RouletteType_field_number: u32 = 4;
 };
 pub const VisionExploreSkillSetResponse = struct {
-    pub const msg_id: u16 = 18378;
-    pub const ErrorCode_field_number: u32 = 8;
-    pub const SkillId_field_number: u32 = 7;
+    pub const msg_id: u16 = 20563;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const SkillId_field_number: u32 = 13;
 };
 pub const VisionExploreSkillNotify = struct {
-    pub const msg_id: u16 = 17772;
+    pub const msg_id: u16 = 24751;
     pub const ExploreSkill_field_number: u32 = 14;
 };
 pub const ExploreSkillRoulette = struct {
@@ -8102,17 +8379,17 @@ pub const ExploreSkillRoulette = struct {
     pub const ExploreSkill_field_number: u32 = 3;
 };
 pub const ExploreSkillRouletteSetRequest = struct {
-    pub const msg_id: u16 = 15609;
-    pub const SkillRoulette_field_number: u32 = 6;
-    pub const RouletteType_field_number: u32 = 9;
-    pub const SkillRoulettes_field_number: u32 = 3;
+    pub const msg_id: u16 = 28195;
+    pub const SkillRoulette_field_number: u32 = 12;
+    pub const RouletteType_field_number: u32 = 3;
+    pub const SkillRoulettes_field_number: u32 = 2;
 };
 pub const ExploreSkillRouletteSetResponse = struct {
-    pub const msg_id: u16 = 27182;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const SkillRoulette_field_number: u32 = 11;
+    pub const msg_id: u16 = 24531;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const SkillRoulette_field_number: u32 = 6;
     pub const RouletteType_field_number: u32 = 1;
-    pub const SkillRoulettes_field_number: u32 = 12;
+    pub const SkillRoulettes_field_number: u32 = 8;
 };
 pub const UnlockIllustratedPhantom = struct {
     pub const MonsterId_field_number: u32 = 1;
@@ -8121,33 +8398,33 @@ pub const UnlockIllustratedPhantom = struct {
     pub const IsSpecial_field_number: u32 = 4;
 };
 pub const PhantomInteractionUnlockNotify = struct {
-    pub const msg_id: u16 = 23244;
-    pub const UnlockIllustratedPhantoms_field_number: u32 = 15;
-    pub const EquipedMonsterIds_field_number: u32 = 14;
+    pub const msg_id: u16 = 24854;
+    pub const UnlockIllustratedPhantoms_field_number: u32 = 1;
+    pub const EquipedMonsterIds_field_number: u32 = 5;
 };
 pub const PhantomInteractionInfoUpdateNotify = struct {
-    pub const msg_id: u16 = 29193;
-    pub const UnlockIllustratedPhantom_field_number: u32 = 15;
+    pub const msg_id: u16 = 28279;
+    pub const UnlockIllustratedPhantom_field_number: u32 = 9;
 };
 pub const PhantomInteractionEquipRequest = struct {
-    pub const msg_id: u16 = 21354;
-    pub const EquipedMonsterIds_field_number: u32 = 4;
+    pub const msg_id: u16 = 22676;
+    pub const EquipedMonsterIds_field_number: u32 = 1;
 };
 pub const PhantomInteractionEquipResponse = struct {
-    pub const msg_id: u16 = 21997;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 29471;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const SkinChangeInfo = struct {
     pub const MonsterId_field_number: u32 = 1;
     pub const SkinId_field_number: u32 = 2;
 };
 pub const PhantomInteractionSkinChangeRequest = struct {
-    pub const msg_id: u16 = 21448;
-    pub const SkinChangeInfos_field_number: u32 = 4;
+    pub const msg_id: u16 = 25654;
+    pub const SkinChangeInfos_field_number: u32 = 2;
 };
 pub const PhantomInteractionSkinChangeResponse = struct {
-    pub const msg_id: u16 = 18194;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 15800;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const FavorQuest = struct {
     pub const Chapter_field_number: u32 = 1;
@@ -8167,17 +8444,17 @@ pub const RoleFavor = struct {
     pub const FavorQuest_field_number: u32 = 7;
 };
 pub const RoleFavorListRequest = struct {
-    pub const msg_id: u16 = 22639;
+    pub const msg_id: u16 = 15873;
 };
 pub const RoleFavorListResponse = struct {
-    pub const msg_id: u16 = 28736;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const FavorList_field_number: u32 = 2;
+    pub const msg_id: u16 = 24604;
+    pub const ErrorCode_field_number: u32 = 15;
+    pub const FavorList_field_number: u32 = 12;
 };
 pub const RoleFavorListNotify = struct {
-    pub const msg_id: u16 = 29381;
-    pub const FavorList_field_number: u32 = 10;
-    pub const RoleConditionInfoMap_field_number: u32 = 2;
+    pub const msg_id: u16 = 21489;
+    pub const FavorList_field_number: u32 = 14;
+    pub const RoleConditionInfoMap_field_number: u32 = 9;
 };
 pub const ItemFinishList = struct {
     pub const ConditionIdList_field_number: u32 = 1;
@@ -8193,16 +8470,16 @@ pub const RoleMotion = struct {
     pub const MotionIds_field_number: u32 = 2;
 };
 pub const RoleMotionListNotify = struct {
-    pub const msg_id: u16 = 16046;
-    pub const MotionList_field_number: u32 = 2;
+    pub const msg_id: u16 = 22629;
+    pub const MotionList_field_number: u32 = 12;
     pub const RoleConditionInfoMap_field_number: u32 = 7;
 };
 pub const FishingDataRequest = struct {
-    pub const msg_id: u16 = 18438;
+    pub const msg_id: u16 = 21431;
 };
 pub const FishingDataResponse = struct {
-    pub const msg_id: u16 = 22673;
-    pub const FishingData_field_number: u32 = 6;
+    pub const msg_id: u16 = 26246;
+    pub const FishingData_field_number: u32 = 8;
 };
 pub const FishingData = struct {
     pub const Entrusts_field_number: u32 = 3;
@@ -8311,24 +8588,24 @@ pub const HandInInfo = struct {
     pub const FishingItem_field_number: u32 = 2;
 };
 pub const FlowStartNotify = struct {
-    pub const msg_id: u16 = 25049;
-    pub const FlowIncId_field_number: u32 = 6;
-    pub const FlowListName_field_number: u32 = 8;
-    pub const FlowId_field_number: u32 = 12;
-    pub const StateId_field_number: u32 = 4;
-    pub const GameCtx_field_number: u32 = 14;
-    pub const PlotMode_field_number: u32 = 9;
-    pub const aAsync_field_number: u32 = 10;
-    pub const IsSkip_field_number: u32 = 15;
-    pub const HasPlotPos_field_number: u32 = 3;
-    pub const PlotCoordinates_field_number: u32 = 5;
+    pub const msg_id: u16 = 22773;
+    pub const FlowIncId_field_number: u32 = 11;
+    pub const FlowListName_field_number: u32 = 7;
+    pub const FlowId_field_number: u32 = 14;
+    pub const StateId_field_number: u32 = 5;
+    pub const GameCtx_field_number: u32 = 10;
+    pub const PlotMode_field_number: u32 = 15;
+    pub const aAsync_field_number: u32 = 8;
+    pub const IsSkip_field_number: u32 = 6;
+    pub const HasPlotPos_field_number: u32 = 1;
+    pub const PlotCoordinates_field_number: u32 = 13;
 };
 pub const FlowEndRequest = struct {
-    pub const msg_id: u16 = 26672;
-    pub const FlowIncId_field_number: u32 = 9;
-    pub const IsSkip_field_number: u32 = 12;
-    pub const OptionInfos_field_number: u32 = 3;
-    pub const ClientError_field_number: u32 = 14;
+    pub const msg_id: u16 = 17396;
+    pub const FlowIncId_field_number: u32 = 6;
+    pub const IsSkip_field_number: u32 = 3;
+    pub const OptionInfos_field_number: u32 = 14;
+    pub const ClientError_field_number: u32 = 12;
 };
 pub const FlowOptionInfoList = struct {
     pub const OptionIndexList_field_number: u32 = 1;
@@ -8338,51 +8615,51 @@ pub const FlowOptionInfo = struct {
     pub const OptionIndex_field_number: u32 = 2;
 };
 pub const FlowEndResponse = struct {
-    pub const msg_id: u16 = 29872;
+    pub const msg_id: u16 = 15097;
     pub const ErrorCode_field_number: u32 = 8;
 };
 pub const FlowActionRequest = struct {
-    pub const msg_id: u16 = 22962;
-    pub const FlowIncId_field_number: u32 = 14;
-    pub const ActionId_field_number: u32 = 11;
+    pub const msg_id: u16 = 24426;
+    pub const FlowIncId_field_number: u32 = 3;
+    pub const ActionId_field_number: u32 = 6;
 };
 pub const FlowActionResponse = struct {
-    pub const msg_id: u16 = 29226;
-    pub const ErrorCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 20548;
+    pub const ErrorCode_field_number: u32 = 15;
 };
 pub const FlySkinEquipData = struct {
     pub const SkinId_field_number: u32 = 1;
     pub const RoleIds_field_number: u32 = 2;
 };
 pub const RoleFlyEquipNotify = struct {
-    pub const msg_id: u16 = 21114;
-    pub const FlySkinEquipData_field_number: u32 = 1;
+    pub const msg_id: u16 = 21502;
+    pub const FlySkinEquipData_field_number: u32 = 6;
 };
 pub const FlySkinWearRequest = struct {
-    pub const msg_id: u16 = 22343;
-    pub const RoleId_field_number: u32 = 8;
-    pub const SkinId_field_number: u32 = 1;
+    pub const msg_id: u16 = 16100;
+    pub const RoleId_field_number: u32 = 11;
+    pub const SkinId_field_number: u32 = 12;
 };
 pub const FlySkinWearResponse = struct {
-    pub const msg_id: u16 = 25179;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 29686;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const EquipFlySkinData = struct {
     pub const RoleId_field_number: u32 = 1;
     pub const SkinId_field_number: u32 = 2;
 };
 pub const FlySkinWearAllRoleRequest = struct {
-    pub const msg_id: u16 = 17655;
-    pub const SkinId_field_number: u32 = 14;
+    pub const msg_id: u16 = 15614;
+    pub const SkinId_field_number: u32 = 8;
 };
 pub const FlySkinWearAllRoleResponse = struct {
-    pub const msg_id: u16 = 15632;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const FlySkinData_field_number: u32 = 4;
+    pub const msg_id: u16 = 24309;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const FlySkinData_field_number: u32 = 12;
 };
 pub const RoleFlyEquipChangeNotify = struct {
-    pub const msg_id: u16 = 19754;
-    pub const FlySkinData_field_number: u32 = 12;
+    pub const msg_id: u16 = 26747;
+    pub const FlySkinData_field_number: u32 = 10;
 };
 pub const FlySkinConfigData = struct {
     pub const SkinId_field_number: u32 = 1;
@@ -8393,22 +8670,22 @@ pub const EntityFlySkinChangeData = struct {
     pub const FlySkinConfigData_field_number: u32 = 2;
 };
 pub const SoarWingOrParaglidingSkinChangeNotify = struct {
-    pub const msg_id: u16 = 16196;
-    pub const FlySkinData_field_number: u32 = 7;
+    pub const msg_id: u16 = 20351;
+    pub const FlySkinData_field_number: u32 = 3;
 };
 pub const FlyEquipAddNotify = struct {
-    pub const msg_id: u16 = 21836;
-    pub const UnlockFlySkinIds_field_number: u32 = 15;
+    pub const msg_id: u16 = 22862;
+    pub const UnlockFlySkinIds_field_number: u32 = 10;
 };
 pub const ForgeInfoRequest = struct {
-    pub const msg_id: u16 = 16907;
+    pub const msg_id: u16 = 24509;
 };
 pub const ForgeInfoResponse = struct {
-    pub const msg_id: u16 = 18747;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const ForgeInfoList_field_number: u32 = 13;
-    pub const ForgeConfigs_field_number: u32 = 5;
-    pub const LimitRefreshTime_field_number: u32 = 2;
+    pub const msg_id: u16 = 16936;
+    pub const ErrorCode_field_number: u32 = 8;
+    pub const ForgeInfoList_field_number: u32 = 3;
+    pub const ForgeConfigs_field_number: u32 = 1;
+    pub const LimitRefreshTime_field_number: u32 = 7;
 };
 pub const OneForgeInfo = struct {
     pub const Id_field_number: u32 = 1;
@@ -8438,21 +8715,21 @@ pub const FriendApply = struct {
     pub const CreatedTime_field_number: u32 = 2;
 };
 pub const FriendAllRequest = struct {
-    pub const msg_id: u16 = 29479;
+    pub const msg_id: u16 = 29759;
 };
 pub const FriendAllResponse = struct {
-    pub const msg_id: u16 = 20502;
-    pub const FriendInfoList_field_number: u32 = 7;
-    pub const FriendApplyList_field_number: u32 = 3;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 28800;
+    pub const FriendInfoList_field_number: u32 = 6;
+    pub const FriendApplyList_field_number: u32 = 10;
+    pub const ErrorCode_field_number: u32 = 9;
 };
 pub const Function = struct {
     pub const Id_field_number: u32 = 1;
     pub const Flag_field_number: u32 = 5;
 };
 pub const FuncOpenNotify = struct {
-    pub const msg_id: u16 = 19093;
-    pub const Func_field_number: u32 = 3;
+    pub const msg_id: u16 = 27777;
+    pub const Func_field_number: u32 = 13;
 };
 pub const GachaConsume = struct {
     pub const Times_field_number: u32 = 1;
@@ -8509,34 +8786,34 @@ pub const GachaResult = struct {
     pub const TransformRewards_field_number: u32 = 4;
 };
 pub const GachaInfoRequest = struct {
-    pub const msg_id: u16 = 25069;
-    pub const Language_field_number: u32 = 1;
+    pub const msg_id: u16 = 24769;
+    pub const Language_field_number: u32 = 12;
 };
 pub const GachaInfoResponse = struct {
-    pub const msg_id: u16 = 22256;
+    pub const msg_id: u16 = 24599;
     pub const ErrorCode_field_number: u32 = 2;
-    pub const GachaInfos_field_number: u32 = 5;
-    pub const DailyTotalLeftTimes_field_number: u32 = 10;
-    pub const RecordId_field_number: u32 = 9;
+    pub const GachaInfos_field_number: u32 = 3;
+    pub const DailyTotalLeftTimes_field_number: u32 = 1;
+    pub const RecordId_field_number: u32 = 5;
 };
 pub const GachaRequest = struct {
-    pub const msg_id: u16 = 19232;
-    pub const GachaId_field_number: u32 = 12;
-    pub const GachaTimes_field_number: u32 = 14;
+    pub const msg_id: u16 = 15674;
+    pub const GachaId_field_number: u32 = 15;
+    pub const GachaTimes_field_number: u32 = 1;
 };
 pub const GachaResponse = struct {
-    pub const msg_id: u16 = 28271;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const GachaResults_field_number: u32 = 10;
+    pub const msg_id: u16 = 24377;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const GachaResults_field_number: u32 = 4;
 };
 pub const GachaUsePoolRequest = struct {
-    pub const msg_id: u16 = 29160;
-    pub const GachaId_field_number: u32 = 9;
-    pub const PoolId_field_number: u32 = 1;
+    pub const msg_id: u16 = 18382;
+    pub const GachaId_field_number: u32 = 2;
+    pub const PoolId_field_number: u32 = 8;
 };
 pub const GachaUsePoolResponse = struct {
-    pub const msg_id: u16 = 19735;
-    pub const ErrorCode_field_number: u32 = 1;
+    pub const msg_id: u16 = 26770;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const GachaItem = struct {
     pub const ItemId_field_number: u32 = 1;
@@ -8557,45 +8834,45 @@ pub const GachaPoolDetail = struct {
     pub const ThreeStarDetail_field_number: u32 = 12;
 };
 pub const GachaPoolDetailRequest = struct {
-    pub const msg_id: u16 = 21264;
-    pub const PoolId_field_number: u32 = 7;
+    pub const msg_id: u16 = 22753;
+    pub const PoolId_field_number: u32 = 4;
 };
 pub const GachaPoolDetailResponse = struct {
-    pub const msg_id: u16 = 18488;
-    pub const ErrorCode_field_number: u32 = 3;
-    pub const GachaPoolDetail_field_number: u32 = 10;
+    pub const msg_id: u16 = 29972;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const GachaPoolDetail_field_number: u32 = 8;
 };
 pub const GivebackInfoRequest = struct {
-    pub const msg_id: u16 = 15189;
+    pub const msg_id: u16 = 19514;
 };
 pub const GivebackInfoResponse = struct {
-    pub const msg_id: u16 = 19180;
-    pub const ErrorCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 24467;
+    pub const ErrorCode_field_number: u32 = 3;
 };
 pub const GuideInfoRequest = struct {
-    pub const msg_id: u16 = 15732;
+    pub const msg_id: u16 = 17573;
 };
 pub const GuideInfoResponse = struct {
-    pub const msg_id: u16 = 26611;
-    pub const GuideGroupFinishList_field_number: u32 = 12;
+    pub const msg_id: u16 = 16192;
+    pub const GuideGroupFinishList_field_number: u32 = 2;
 };
 pub const GuideTriggerRequest = struct {
-    pub const msg_id: u16 = 27818;
-    pub const GroupId_field_number: u32 = 6;
+    pub const msg_id: u16 = 16798;
+    pub const GroupId_field_number: u32 = 10;
 };
 pub const GuideTriggerResponse = struct {
-    pub const msg_id: u16 = 25835;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const ErrorParams_field_number: u32 = 5;
+    pub const msg_id: u16 = 21948;
+    pub const ErrorCode_field_number: u32 = 15;
+    pub const ErrorParams_field_number: u32 = 2;
 };
 pub const GuideFinishRequest = struct {
-    pub const msg_id: u16 = 22758;
-    pub const GroupId_field_number: u32 = 8;
+    pub const msg_id: u16 = 25632;
+    pub const GroupId_field_number: u32 = 12;
 };
 pub const GuideFinishResponse = struct {
-    pub const msg_id: u16 = 21373;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const ErrorParams_field_number: u32 = 1;
+    pub const msg_id: u16 = 20837;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const ErrorParams_field_number: u32 = 5;
 };
 pub const HeartbeatRequest = struct {
     pub const msg_id: u16 = 1650;
@@ -8618,21 +8895,21 @@ pub const IllustratedClass = struct {
     pub const IllustratedEntryList_field_number: u32 = 2;
 };
 pub const IllustratedInfoRequest = struct {
-    pub const msg_id: u16 = 15484;
-    pub const TypeList_field_number: u32 = 9;
+    pub const msg_id: u16 = 20418;
+    pub const TypeList_field_number: u32 = 14;
 };
 pub const IllustratedInfoResponse = struct {
-    pub const msg_id: u16 = 28603;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const ErrorParams_field_number: u32 = 15;
+    pub const msg_id: u16 = 29657;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const ErrorParams_field_number: u32 = 14;
     pub const IllustratedClassList_field_number: u32 = 2;
 };
 pub const RoleIllustratedInfoRequest = struct {
-    pub const msg_id: u16 = 23991;
+    pub const msg_id: u16 = 24455;
 };
 pub const RoleIllustratedInfoResponse = struct {
-    pub const msg_id: u16 = 22483;
-    pub const Roles_field_number: u32 = 12;
+    pub const msg_id: u16 = 26663;
+    pub const Roles_field_number: u32 = 11;
     pub const Weapons_field_number: u32 = 3;
 };
 pub const RoleHandbookInfo = struct {
@@ -8644,11 +8921,11 @@ pub const WeaponHandbookInfo = struct {
     pub const UnlockTime_field_number: u32 = 2;
 };
 pub const InfluenceInfoRequest = struct {
-    pub const msg_id: u16 = 29194;
+    pub const msg_id: u16 = 16854;
 };
 pub const InfluenceInfoResponse = struct {
-    pub const msg_id: u16 = 21485;
-    pub const InfluenceInfos_field_number: u32 = 3;
+    pub const msg_id: u16 = 20133;
+    pub const InfluenceInfos_field_number: u32 = 6;
 };
 pub const InfluenceInfo = struct {
     pub const InfluenceId_field_number: u32 = 1;
@@ -8656,16 +8933,16 @@ pub const InfluenceInfo = struct {
     pub const Relation_field_number: u32 = 3;
 };
 pub const InfrInfoRequest = struct {
-    pub const msg_id: u16 = 21330;
+    pub const msg_id: u16 = 19492;
 };
 pub const InfrInfoResponse = struct {
-    pub const msg_id: u16 = 29855;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const InfrInfo_field_number: u32 = 1;
+    pub const msg_id: u16 = 26842;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const InfrInfo_field_number: u32 = 10;
 };
 pub const InfrRoadUpdateNotify = struct {
-    pub const msg_id: u16 = 23036;
-    pub const RoadInfo_field_number: u32 = 13;
+    pub const msg_id: u16 = 21772;
+    pub const RoadInfo_field_number: u32 = 9;
 };
 pub const InfrPb = struct {
     pub const FireInfo_field_number: u32 = 1;
@@ -8715,12 +8992,12 @@ pub const InfrV2Pb = struct {
     pub const TreeFinishCond_field_number: u32 = 5;
 };
 pub const InfrV2InfoRequest = struct {
-    pub const msg_id: u16 = 20516;
+    pub const msg_id: u16 = 18838;
 };
 pub const InfrV2InfoResponse = struct {
-    pub const msg_id: u16 = 26149;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const InfrInfo_field_number: u32 = 9;
+    pub const msg_id: u16 = 20159;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const InfrInfo_field_number: u32 = 12;
 };
 pub const InfrV2FirePb = struct {
     pub const FireExp_field_number: u32 = 1;
@@ -8740,24 +9017,25 @@ pub const InfrV2OneTree = struct {
     pub const LastGiftTime_field_number: u32 = 5;
 };
 pub const InstDataNotify = struct {
-    pub const msg_id: u16 = 18211;
-    pub const EnterInfos_field_number: u32 = 4;
+    pub const msg_id: u16 = 28232;
+    pub const EnterInfos_field_number: u32 = 15;
+    pub const PassedInstanceIds_field_number: u32 = 11;
 };
 pub const InstEnterInfoPb = struct {
     pub const Id_field_number: u32 = 1;
     pub const ChallengedTimes_field_number: u32 = 2;
 };
 pub const CreateInstanceDungeonNotify = struct {
-    pub const msg_id: u16 = 18768;
-    pub const LevelPlayId_field_number: u32 = 14;
+    pub const msg_id: u16 = 29042;
+    pub const LevelPlayId_field_number: u32 = 2;
 };
 pub const ExchangeRewardRequest = struct {
-    pub const msg_id: u16 = 25606;
+    pub const msg_id: u16 = 16638;
 };
 pub const ExchangeRewardResponse = struct {
-    pub const msg_id: u16 = 23945;
-    pub const ExchangeShareData_field_number: u32 = 13;
-    pub const ExchangeRewardData_field_number: u32 = 12;
+    pub const msg_id: u16 = 26788;
+    pub const ExchangeShareData_field_number: u32 = 3;
+    pub const ExchangeRewardData_field_number: u32 = 4;
 };
 pub const ItemExchangeInfo = struct {
     pub const ItemId_field_number: u32 = 1;
@@ -8767,11 +9045,11 @@ pub const ItemExchangeInfo = struct {
     pub const TotalLimit_field_number: u32 = 5;
 };
 pub const ItemExchangeInfoRequest = struct {
-    pub const msg_id: u16 = 16256;
+    pub const msg_id: u16 = 19316;
 };
 pub const ItemExchangeInfoResponse = struct {
-    pub const msg_id: u16 = 19721;
-    pub const ItemExchangeInfos_field_number: u32 = 7;
+    pub const msg_id: u16 = 26283;
+    pub const ItemExchangeInfos_field_number: u32 = 15;
 };
 pub const SimpleCombatEntityAttributePbInfo = struct {
     pub const AttributeMap_field_number: u32 = 1;
@@ -8785,15 +9063,15 @@ pub const LevelPlayInfo = struct {
     pub const GetRewardCount_field_number: u32 = 5;
 };
 pub const LevelPlayInfoNotify = struct {
-    pub const msg_id: u16 = 28525;
-    pub const LevelPlayInfo_field_number: u32 = 11;
+    pub const msg_id: u16 = 16382;
+    pub const LevelPlayInfo_field_number: u32 = 13;
 };
 pub const SimpleTrackReportAsyncRequest = struct {
-    pub const msg_id: u16 = 15365;
+    pub const msg_id: u16 = 16908;
 };
 pub const SimpleTrackReportAsyncResponse = struct {
-    pub const msg_id: u16 = 23444;
-    pub const ErrorCode_field_number: u32 = 6;
+    pub const msg_id: u16 = 26759;
+    pub const ErrorCode_field_number: u32 = 12;
     pub const SimpleTrackReportMsgs_field_number: u32 = 8;
 };
 pub const SimpleTrackReportMsg = struct {
@@ -8802,24 +9080,24 @@ pub const SimpleTrackReportMsg = struct {
     pub const GainTreasureCount_field_number: u32 = 3;
 };
 pub const LevelPlayVarAsyncRequest = struct {
-    pub const msg_id: u16 = 17974;
-    pub const InstId_field_number: u32 = 3;
-    pub const LevelPlayId_field_number: u32 = 12;
+    pub const msg_id: u16 = 15081;
+    pub const InstId_field_number: u32 = 7;
+    pub const LevelPlayId_field_number: u32 = 4;
 };
 pub const LevelPlayVarAsyncResponse = struct {
-    pub const msg_id: u16 = 21256;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const Vars_field_number: u32 = 14;
+    pub const msg_id: u16 = 24397;
+    pub const ErrorCode_field_number: u32 = 3;
+    pub const Vars_field_number: u32 = 1;
 };
 pub const PlayPointStateAsyncRequest = struct {
-    pub const msg_id: u16 = 16155;
-    pub const InstId_field_number: u32 = 11;
-    pub const ArenaId_field_number: u32 = 3;
+    pub const msg_id: u16 = 15101;
+    pub const InstId_field_number: u32 = 14;
+    pub const ArenaId_field_number: u32 = 4;
 };
 pub const PlayPointStateAsyncResponse = struct {
-    pub const msg_id: u16 = 29313;
+    pub const msg_id: u16 = 27082;
     pub const ErrorCode_field_number: u32 = 11;
-    pub const LevelPlayStateDict_field_number: u32 = 5;
+    pub const LevelPlayStateDict_field_number: u32 = 9;
 };
 pub const LevelPlayStateMsg = struct {
     pub const LevelPlayEntityId_field_number: u32 = 1;
@@ -8847,20 +9125,20 @@ pub const LivenessTask = struct {
     pub const ConditionFinishState_field_number: u32 = 6;
 };
 pub const LivenessRequest = struct {
-    pub const msg_id: u16 = 19066;
+    pub const msg_id: u16 = 20713;
 };
 pub const LivenessResponse = struct {
-    pub const msg_id: u16 = 26035;
-    pub const LivenessInfo_field_number: u32 = 1;
+    pub const msg_id: u16 = 22390;
+    pub const LivenessInfo_field_number: u32 = 5;
 };
 pub const LivenessTakeRequest = struct {
-    pub const msg_id: u16 = 24082;
-    pub const Ids_field_number: u32 = 7;
+    pub const msg_id: u16 = 20597;
+    pub const Ids_field_number: u32 = 10;
 };
 pub const LivenessTakeResponse = struct {
-    pub const msg_id: u16 = 15626;
-    pub const Ids_field_number: u32 = 3;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 19798;
+    pub const Ids_field_number: u32 = 9;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const RoleLoadEquipData = struct {
     pub const RoleId_field_number: u32 = 1;
@@ -8872,52 +9150,52 @@ pub const LoadEquipData = struct {
     pub const SkinId_field_number: u32 = 2;
 };
 pub const WeaponSkinRequest = struct {
-    pub const msg_id: u16 = 28824;
+    pub const msg_id: u16 = 29826;
 };
 pub const WeaponSkinResponse = struct {
-    pub const msg_id: u16 = 29155;
-    pub const ErrorCode_field_number: u32 = 11;
-    pub const EquipList_field_number: u32 = 5;
+    pub const msg_id: u16 = 23184;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const EquipList_field_number: u32 = 9;
 };
 pub const EquipTakeOnRequest = struct {
-    pub const msg_id: u16 = 21385;
-    pub const Data_field_number: u32 = 8;
+    pub const msg_id: u16 = 24059;
+    pub const Data_field_number: u32 = 15;
 };
 pub const EquipTakeOnResponse = struct {
-    pub const msg_id: u16 = 29980;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const DataList_field_number: u32 = 5;
+    pub const msg_id: u16 = 20376;
+    pub const ErrorCode_field_number: u32 = 2;
+    pub const DataList_field_number: u32 = 3;
 };
 pub const EquipTakeOnNotify = struct {
-    pub const msg_id: u16 = 25950;
+    pub const msg_id: u16 = 17697;
     pub const DataList_field_number: u32 = 8;
 };
 pub const UnlockSkinDataNotify = struct {
-    pub const msg_id: u16 = 17173;
-    pub const PhantomSkinList_field_number: u32 = 1;
-    pub const IsLogin_field_number: u32 = 11;
+    pub const msg_id: u16 = 27225;
+    pub const PhantomSkinList_field_number: u32 = 10;
+    pub const IsLogin_field_number: u32 = 2;
 };
 pub const WeaponSkinDeleteNotify = struct {
-    pub const msg_id: u16 = 17893;
-    pub const RoleId_field_number: u32 = 2;
-    pub const SkinId_field_number: u32 = 10;
+    pub const msg_id: u16 = 17822;
+    pub const RoleId_field_number: u32 = 3;
+    pub const SkinId_field_number: u32 = 7;
 };
 pub const EquipWeaponSkinRequest = struct {
-    pub const msg_id: u16 = 16426;
-    pub const Data_field_number: u32 = 10;
+    pub const msg_id: u16 = 18284;
+    pub const Data_field_number: u32 = 1;
 };
 pub const EquipWeaponSkinResponse = struct {
-    pub const msg_id: u16 = 26442;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const DataList_field_number: u32 = 10;
+    pub const msg_id: u16 = 24441;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const DataList_field_number: u32 = 1;
 };
 pub const SendEquipSkinRequest = struct {
-    pub const msg_id: u16 = 25017;
-    pub const RoleId_field_number: u32 = 7;
+    pub const msg_id: u16 = 24976;
+    pub const RoleId_field_number: u32 = 6;
 };
 pub const SendEquipSkinResponse = struct {
-    pub const msg_id: u16 = 15525;
-    pub const ErrorCode_field_number: u32 = 8;
+    pub const msg_id: u16 = 29031;
+    pub const ErrorCode_field_number: u32 = 1;
 };
 pub const AceBlackProductAccountInfo = struct {
     pub const TdmDeviceId_field_number: u32 = 1;
@@ -9034,11 +9312,11 @@ pub const VersionInfoPush = struct {
     pub const ResourceVersion_field_number: u32 = 3;
 };
 pub const LoadingConfigRequest = struct {
-    pub const msg_id: u16 = 15203;
+    pub const msg_id: u16 = 24984;
 };
 pub const LoadingConfigResponse = struct {
-    pub const msg_id: u16 = 20507;
-    pub const LoadingConfig_field_number: u32 = 2;
+    pub const msg_id: u16 = 18883;
+    pub const LoadingConfig_field_number: u32 = 1;
 };
 pub const LoadingConfig = struct {
     pub const Id_field_number: u32 = 1;
@@ -9071,15 +9349,15 @@ pub const PbMailInfo = struct {
     pub const IsIntervalMail_field_number: u32 = 14;
 };
 pub const MailInfosNotify = struct {
-    pub const msg_id: u16 = 20632;
-    pub const MailInfos_field_number: u32 = 7;
+    pub const msg_id: u16 = 21469;
+    pub const MailInfos_field_number: u32 = 10;
 };
 pub const MailBindInfoRequest = struct {
-    pub const msg_id: u16 = 19713;
+    pub const msg_id: u16 = 16594;
 };
 pub const MailBindInfoResponse = struct {
-    pub const msg_id: u16 = 24222;
-    pub const MailBind_field_number: u32 = 14;
+    pub const msg_id: u16 = 22712;
+    pub const MailBind_field_number: u32 = 3;
 };
 pub const MailBind = struct {
     pub const IsBind_field_number: u32 = 1;
@@ -9119,12 +9397,12 @@ pub const AttachMarkInfo = struct {
     pub const MarkPointInfo_field_number: u32 = 1;
 };
 pub const MapUnlockFieldInfoRequest = struct {
-    pub const msg_id: u16 = 15442;
+    pub const msg_id: u16 = 25666;
 };
 pub const MapUnlockFieldInfoResponse = struct {
-    pub const msg_id: u16 = 19902;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const FieldId_field_number: u32 = 10;
+    pub const msg_id: u16 = 18946;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const FieldId_field_number: u32 = 11;
 };
 pub const MapMarkShowInfo = struct {
     pub const MarkId_field_number: u32 = 1;
@@ -9134,76 +9412,76 @@ pub const TemporaryTeleportParam = struct {
     pub const temporaryTeleportId_field_number: u32 = 1;
 };
 pub const MapMarkRequest = struct {
-    pub const msg_id: u16 = 16871;
+    pub const msg_id: u16 = 19537;
     Params: ?union(enum) {
     } = null,
-    pub const TemporaryTeleportParam_field_number: u32 = 3;
-    pub const TreasureBoxParam_field_number: u32 = 4;
-    pub const MarkPointRequestInfo_field_number: u32 = 12;
+    pub const TemporaryTeleportParam_field_number: u32 = 14;
+    pub const TreasureBoxParam_field_number: u32 = 15;
+    pub const MarkPointRequestInfo_field_number: u32 = 6;
 };
 pub const MapMarkResponse = struct {
-    pub const msg_id: u16 = 18621;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const Info_field_number: u32 = 8;
+    pub const msg_id: u16 = 15940;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const Info_field_number: u32 = 10;
 };
 pub const RemoveMapMarkRequest = struct {
-    pub const msg_id: u16 = 16284;
-    pub const MarkList_field_number: u32 = 14;
+    pub const msg_id: u16 = 20867;
+    pub const MarkList_field_number: u32 = 4;
 };
 pub const RemoveMapMarkResponse = struct {
-    pub const msg_id: u16 = 29212;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const MarkList_field_number: u32 = 2;
+    pub const msg_id: u16 = 19649;
+    pub const ErrorCode_field_number: u32 = 11;
+    pub const MarkList_field_number: u32 = 6;
 };
 pub const MapUnlockFieldNotify = struct {
-    pub const msg_id: u16 = 22762;
-    pub const FieldId_field_number: u32 = 10;
+    pub const msg_id: u16 = 29647;
+    pub const FieldId_field_number: u32 = 8;
 };
 pub const MapTraceInfoRequest = struct {
-    pub const msg_id: u16 = 20733;
+    pub const msg_id: u16 = 24891;
 };
 pub const MapTraceInfoResponse = struct {
-    pub const msg_id: u16 = 20456;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const MarkIdList_field_number: u32 = 5;
+    pub const msg_id: u16 = 26766;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const MarkIdList_field_number: u32 = 2;
 };
 pub const MapTraceRequest = struct {
-    pub const msg_id: u16 = 24772;
-    pub const MarkId_field_number: u32 = 11;
+    pub const msg_id: u16 = 16416;
+    pub const MarkId_field_number: u32 = 13;
 };
 pub const MapTraceResponse = struct {
-    pub const msg_id: u16 = 24396;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const MarkId_field_number: u32 = 15;
+    pub const msg_id: u16 = 29806;
+    pub const ErrorCode_field_number: u32 = 5;
+    pub const MarkId_field_number: u32 = 12;
 };
 pub const MapCancelTraceRequest = struct {
-    pub const msg_id: u16 = 17205;
-    pub const MarkId_field_number: u32 = 2;
+    pub const msg_id: u16 = 25256;
+    pub const MarkId_field_number: u32 = 6;
 };
 pub const MapCancelTraceResponse = struct {
-    pub const msg_id: u16 = 26282;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const MarkId_field_number: u32 = 5;
+    pub const msg_id: u16 = 17031;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const MarkId_field_number: u32 = 10;
 };
 pub const MapMarkInfoNotify = struct {
-    pub const msg_id: u16 = 27725;
-    pub const InfoList_field_number: u32 = 5;
-    pub const ShowMarkIds_field_number: u32 = 6;
-    pub const UnlockMarkIds_field_number: u32 = 9;
-    pub const EntityMapMarkInfo_field_number: u32 = 14;
-    pub const SystemMarkHideInfo_field_number: u32 = 2;
-    pub const CompleteMarkIds_field_number: u32 = 4;
+    pub const msg_id: u16 = 19553;
+    pub const InfoList_field_number: u32 = 11;
+    pub const ShowMarkIds_field_number: u32 = 8;
+    pub const UnlockMarkIds_field_number: u32 = 6;
+    pub const EntityMapMarkInfo_field_number: u32 = 7;
+    pub const SystemMarkHideInfo_field_number: u32 = 4;
+    pub const CompleteMarkIds_field_number: u32 = 9;
 };
 pub const MapMarkAddNotify = struct {
-    pub const msg_id: u16 = 19623;
-    pub const Info_field_number: u32 = 2;
-    pub const TreasureBoxMarkInfo_field_number: u32 = 3;
-    pub const AttackMark_field_number: u32 = 14;
+    pub const msg_id: u16 = 22244;
+    pub const Info_field_number: u32 = 9;
+    pub const TreasureBoxMarkInfo_field_number: u32 = 10;
+    pub const AttackMark_field_number: u32 = 15;
 };
 pub const MapUnlockDataNotify = struct {
-    pub const msg_id: u16 = 20261;
-    pub const UnlockMultiMapIds_field_number: u32 = 3;
-    pub const UnlockMapBlockIds_field_number: u32 = 12;
+    pub const msg_id: u16 = 23558;
+    pub const UnlockMultiMapIds_field_number: u32 = 14;
+    pub const UnlockMapBlockIds_field_number: u32 = 9;
 };
 pub const EntityMapMarkInfoPb = struct {
     pub const InstId_field_number: u32 = 1;
@@ -9216,19 +9494,19 @@ pub const SystemMarkHideInfoPb = struct {
     pub const HideInfo_field_number: u32 = 3;
 };
 pub const MonthCardRequest = struct {
-    pub const msg_id: u16 = 22235;
+    pub const msg_id: u16 = 17398;
 };
 pub const MonthCardResponse = struct {
-    pub const msg_id: u16 = 26286;
-    pub const Days_field_number: u32 = 7;
-    pub const IsDailyGot_field_number: u32 = 11;
+    pub const msg_id: u16 = 17751;
+    pub const Days_field_number: u32 = 2;
+    pub const IsDailyGot_field_number: u32 = 1;
     pub const ErrorCode_field_number: u32 = 15;
 };
 pub const MonthCardDailyRewardNotify = struct {
-    pub const msg_id: u16 = 28994;
-    pub const ItemId_field_number: u32 = 14;
-    pub const Count_field_number: u32 = 15;
-    pub const Days_field_number: u32 = 1;
+    pub const msg_id: u16 = 29224;
+    pub const ItemId_field_number: u32 = 1;
+    pub const Count_field_number: u32 = 9;
+    pub const Days_field_number: u32 = 12;
 };
 pub const MotorTaskProcessPb = struct {
     pub const Current_field_number: u32 = 1;
@@ -9248,55 +9526,55 @@ pub const MotorTaskPb = struct {
     pub const StartTime_field_number: u32 = 6;
 };
 pub const MotorInfoRequest = struct {
-    pub const msg_id: u16 = 17813;
+    pub const msg_id: u16 = 25016;
 };
 pub const MotorInfoResponse = struct {
-    pub const msg_id: u16 = 22936;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 27483;
+    pub const ErrorCode_field_number: u32 = 5;
     pub const Motor_field_number: u32 = 1;
 };
 pub const MotorTechLevelUpRequest = struct {
-    pub const msg_id: u16 = 27727;
-    pub const TechId_field_number: u32 = 10;
+    pub const msg_id: u16 = 16662;
+    pub const TechId_field_number: u32 = 1;
 };
 pub const MotorTechLevelUpResponse = struct {
-    pub const msg_id: u16 = 15127;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const Tree_field_number: u32 = 10;
+    pub const msg_id: u16 = 22236;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const Tree_field_number: u32 = 11;
 };
 pub const MotorTechTreeSwitchRequest = struct {
-    pub const msg_id: u16 = 25166;
-    pub const TreeId_field_number: u32 = 11;
+    pub const msg_id: u16 = 22573;
+    pub const TreeId_field_number: u32 = 3;
 };
 pub const MotorTechTreeSwitchResponse = struct {
-    pub const msg_id: u16 = 17554;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const TreeInUse_field_number: u32 = 1;
+    pub const msg_id: u16 = 28407;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const TreeInUse_field_number: u32 = 15;
 };
 pub const MotorLevelOneKeyRewardRequest = struct {
-    pub const msg_id: u16 = 15900;
+    pub const msg_id: u16 = 24916;
 };
 pub const MotorLevelOneKeyRewardResponse = struct {
-    pub const msg_id: u16 = 17604;
+    pub const msg_id: u16 = 28021;
     pub const ErrorCode_field_number: u32 = 2;
     pub const MotorRewardedLvMax_field_number: u32 = 12;
 };
 pub const MotorTaskOneKeyRewardRequest = struct {
-    pub const msg_id: u16 = 27567;
-    pub const TaskIds_field_number: u32 = 9;
+    pub const msg_id: u16 = 23284;
+    pub const TaskIds_field_number: u32 = 3;
 };
 pub const MotorTaskOneKeyRewardResponse = struct {
-    pub const msg_id: u16 = 26986;
+    pub const msg_id: u16 = 20310;
     pub const ErrorCode_field_number: u32 = 4;
 };
 pub const MotorTaskUpdateNotify = struct {
-    pub const msg_id: u16 = 22342;
-    pub const Task_field_number: u32 = 6;
+    pub const msg_id: u16 = 25100;
+    pub const Task_field_number: u32 = 4;
 };
 pub const MotorLockedTechUpdateNotify = struct {
-    pub const msg_id: u16 = 23811;
-    pub const TreeId_field_number: u32 = 7;
-    pub const Tech_field_number: u32 = 14;
+    pub const msg_id: u16 = 26030;
+    pub const TreeId_field_number: u32 = 11;
+    pub const Tech_field_number: u32 = 2;
 };
 pub const MotorTechPb = struct {
     pub const Id_field_number: u32 = 1;
@@ -9325,12 +9603,12 @@ pub const MotorTaskTreePb = struct {
     pub const TpRewarded_field_number: u32 = 3;
 };
 pub const MotorCreateRequest = struct {
-    pub const msg_id: u16 = 29157;
-    pub const IsCreate_field_number: u32 = 12;
+    pub const msg_id: u16 = 27261;
+    pub const IsCreate_field_number: u32 = 4;
 };
 pub const MotorCreateResponse = struct {
-    pub const msg_id: u16 = 16761;
-    pub const ErrorCode_field_number: u32 = 9;
+    pub const msg_id: u16 = 26454;
+    pub const ErrorCode_field_number: u32 = 14;
 };
 pub const OrnamentInfo = struct {
     pub const UnlockOrnamentIds_field_number: u32 = 1;
@@ -9342,22 +9620,22 @@ pub const OrnamentDressInfo = struct {
     pub const DressOrnamentIds_field_number: u32 = 2;
 };
 pub const OrnamentInfoNotify = struct {
-    pub const msg_id: u16 = 15327;
-    pub const OrnamentInfo_field_number: u32 = 12;
+    pub const msg_id: u16 = 19664;
+    pub const OrnamentInfo_field_number: u32 = 2;
 };
 pub const OrnamentDressInfoUpdateNotify = struct {
-    pub const msg_id: u16 = 29379;
-    pub const OrnamentDressInfos_field_number: u32 = 4;
+    pub const msg_id: u16 = 21034;
+    pub const OrnamentDressInfos_field_number: u32 = 10;
 };
 pub const ChangeOrnamentRequest = struct {
-    pub const msg_id: u16 = 16754;
-    pub const RoleSkinId_field_number: u32 = 14;
-    pub const OrnamentId_field_number: u32 = 4;
-    pub const IsDress_field_number: u32 = 10;
+    pub const msg_id: u16 = 25185;
+    pub const RoleSkinId_field_number: u32 = 3;
+    pub const OrnamentId_field_number: u32 = 2;
+    pub const IsDress_field_number: u32 = 7;
 };
 pub const ChangeOrnamentResponse = struct {
-    pub const msg_id: u16 = 23664;
-    pub const ErrorCode_field_number: u32 = 11;
+    pub const msg_id: u16 = 21483;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const PayItemInfo = struct {
     pub const Id_field_number: u32 = 1;
@@ -9407,16 +9685,19 @@ pub const PayGiftInfo = struct {
     pub const VersionId_field_number: u32 = 31;
     pub const ShopId_field_number: u32 = 32;
     pub const NeedConsoleRulePrompt_field_number: u32 = 33;
+    pub const BuyLimitGroup_field_number: u32 = 34;
+    pub const OriPayId_field_number: u32 = 35;
+    pub const OriProductId_field_number: u32 = 36;
 };
 pub const PayInfoRequest = struct {
-    pub const msg_id: u16 = 23421;
-    pub const Version_field_number: u32 = 10;
+    pub const msg_id: u16 = 25873;
+    pub const Version_field_number: u32 = 5;
 };
 pub const PayInfoResponse = struct {
-    pub const msg_id: u16 = 21829;
-    pub const Infos_field_number: u32 = 12;
-    pub const Version_field_number: u32 = 2;
-    pub const ErrorCode_field_number: u32 = 14;
+    pub const msg_id: u16 = 16126;
+    pub const Infos_field_number: u32 = 11;
+    pub const Version_field_number: u32 = 7;
+    pub const ErrorCode_field_number: u32 = 6;
 };
 pub const PayShopPrice = struct {
     pub const Id_field_number: u32 = 1;
@@ -9465,6 +9746,9 @@ pub const PayShopItem = struct {
     pub const ConfirmLimitCount_field_number: u32 = 44;
     pub const ShowBeginTime_field_number: u32 = 45;
     pub const ShowEndTime_field_number: u32 = 46;
+    pub const ShowBuyCondition_field_number: u32 = 47;
+    pub const BuyConditionCurrent_field_number: u32 = 48;
+    pub const BuyConditionTarget_field_number: u32 = 49;
 };
 pub const PayShopInfo = struct {
     pub const Id_field_number: u32 = 1;
@@ -9484,17 +9768,17 @@ pub const PayGiftShopInfo = struct {
     pub const Version_field_number: u32 = 2;
 };
 pub const PayShopInfoRequest = struct {
-    pub const msg_id: u16 = 21126;
-    pub const Version_field_number: u32 = 15;
+    pub const msg_id: u16 = 25033;
+    pub const Version_field_number: u32 = 5;
 };
 pub const PayShopInfoResponse = struct {
-    pub const msg_id: u16 = 28666;
-    pub const Infos_field_number: u32 = 2;
-    pub const Version_field_number: u32 = 3;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const PayGiftShopInfo_field_number: u32 = 10;
-    pub const PayShopTabData_field_number: u32 = 6;
-    pub const PayShopRecommendData_field_number: u32 = 8;
+    pub const msg_id: u16 = 26257;
+    pub const Infos_field_number: u32 = 7;
+    pub const Version_field_number: u32 = 14;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const PayGiftShopInfo_field_number: u32 = 6;
+    pub const PayShopTabData_field_number: u32 = 11;
+    pub const PayShopRecommendData_field_number: u32 = 3;
 };
 pub const ShopTab = struct {
     pub const ShopId_field_number: u32 = 1;
@@ -9537,76 +9821,76 @@ pub const PhBaOneAllSuitPlan = struct {
     pub const Name_field_number: u32 = 2;
 };
 pub const PhBaPlanUsePlanRequest = struct {
-    pub const msg_id: u16 = 27699;
+    pub const msg_id: u16 = 16643;
 };
 pub const PhBaPlanUsePlanResponse = struct {
-    pub const msg_id: u16 = 17771;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const SelfPlanCode_field_number: u32 = 5;
-    pub const UsePlan_field_number: u32 = 14;
-    pub const FiveStarSwitch_field_number: u32 = 10;
-    pub const TowPlanSame_field_number: u32 = 8;
-};
-pub const PhBaPlanSaveUsePlanRequest = struct {
-    pub const msg_id: u16 = 15491;
-    pub const UsePlan_field_number: u32 = 13;
-};
-pub const PhBaPlanSaveUsePlanResponse = struct {
-    pub const msg_id: u16 = 26457;
-    pub const ErrorCode_field_number: u32 = 5;
-    pub const SelfPlanCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 23994;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const SelfPlanCode_field_number: u32 = 10;
+    pub const UsePlan_field_number: u32 = 11;
+    pub const FiveStarSwitch_field_number: u32 = 7;
     pub const TowPlanSame_field_number: u32 = 1;
 };
+pub const PhBaPlanSaveUsePlanRequest = struct {
+    pub const msg_id: u16 = 16509;
+    pub const UsePlan_field_number: u32 = 1;
+};
+pub const PhBaPlanSaveUsePlanResponse = struct {
+    pub const msg_id: u16 = 26365;
+    pub const ErrorCode_field_number: u32 = 11;
+    pub const SelfPlanCode_field_number: u32 = 3;
+    pub const TowPlanSame_field_number: u32 = 2;
+};
 pub const PhBaPlanFindPlanRequest = struct {
-    pub const msg_id: u16 = 29810;
+    pub const msg_id: u16 = 26368;
     pub const TargetCode_field_number: u32 = 2;
 };
 pub const PhBaPlanFindPlanResponse = struct {
-    pub const msg_id: u16 = 26108;
-    pub const ErrorCode_field_number: u32 = 4;
-    pub const Plan_field_number: u32 = 14;
-    pub const TowPlanSame_field_number: u32 = 9;
+    pub const msg_id: u16 = 16851;
+    pub const ErrorCode_field_number: u32 = 8;
+    pub const Plan_field_number: u32 = 6;
+    pub const TowPlanSame_field_number: u32 = 10;
 };
 pub const PhBaPlanSetStatusInfo = struct {
     pub const Open_field_number: u32 = 1;
     pub const Suit_field_number: u32 = 2;
 };
 pub const PhBaPlanSetPlanStatusRequest = struct {
-    pub const msg_id: u16 = 24251;
-    pub const SetInfo_field_number: u32 = 3;
+    pub const msg_id: u16 = 24879;
+    pub const SetInfo_field_number: u32 = 9;
 };
 pub const PhBaPlanSetPlanStatusResponse = struct {
-    pub const msg_id: u16 = 26043;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const TowPlanSame_field_number: u32 = 14;
+    pub const msg_id: u16 = 27500;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const TowPlanSame_field_number: u32 = 3;
 };
 pub const PhBaPlanUpdatePlanRequest = struct {
-    pub const msg_id: u16 = 23537;
+    pub const msg_id: u16 = 18885;
 };
 pub const PhBaPlanUpdatePlanResponse = struct {
-    pub const msg_id: u16 = 20521;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const SelfPlanCode_field_number: u32 = 7;
+    pub const msg_id: u16 = 29331;
+    pub const ErrorCode_field_number: u32 = 5;
+    pub const SelfPlanCode_field_number: u32 = 12;
 };
 pub const PhBaPlanSetFiveStarSwitchRequest = struct {
-    pub const msg_id: u16 = 17981;
-    pub const Open_field_number: u32 = 7;
+    pub const msg_id: u16 = 15407;
+    pub const Open_field_number: u32 = 15;
 };
 pub const PhBaPlanSetFiveStarSwitchResponse = struct {
-    pub const msg_id: u16 = 24842;
-    pub const ErrorCode_field_number: u32 = 13;
+    pub const msg_id: u16 = 27157;
+    pub const ErrorCode_field_number: u32 = 9;
 };
 pub const PhBaPlanBatchOper = struct {
     pub const Oper_field_number: u32 = 1;
     pub const IncrId_field_number: u32 = 2;
 };
 pub const PhBaPlanBatchOperRequest = struct {
-    pub const msg_id: u16 = 26395;
-    pub const BatchOper_field_number: u32 = 5;
+    pub const msg_id: u16 = 15717;
+    pub const BatchOper_field_number: u32 = 11;
 };
 pub const PhBaPlanBatchOperResponse = struct {
-    pub const msg_id: u16 = 28424;
-    pub const errCode_field_number: u32 = 4;
+    pub const msg_id: u16 = 19179;
+    pub const errCode_field_number: u32 = 5;
 };
 pub const PhantomConsumeItem = struct {
     pub const IncId_field_number: u32 = 1;
@@ -9627,155 +9911,155 @@ pub const PhantomStackMergeInfo = struct {
     pub const RepresentativeItem_field_number: u32 = 2;
 };
 pub const PhantomLevelUpRequest = struct {
-    pub const msg_id: u16 = 25666;
-    pub const IncId_field_number: u32 = 14;
-    pub const ConsumeList_field_number: u32 = 8;
-    pub const SlotCount_field_number: u32 = 2;
+    pub const msg_id: u16 = 23167;
+    pub const IncId_field_number: u32 = 5;
+    pub const ConsumeList_field_number: u32 = 15;
+    pub const SlotCount_field_number: u32 = 3;
 };
 pub const PhantomLevelUpResponse = struct {
-    pub const msg_id: u16 = 29647;
-    pub const ErrorCode_field_number: u32 = 2;
-    pub const UpdateInfo_field_number: u32 = 9;
-    pub const ItemMap_field_number: u32 = 8;
-    pub const StackSplitInfo_field_number: u32 = 15;
+    pub const msg_id: u16 = 21902;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const UpdateInfo_field_number: u32 = 12;
+    pub const ItemMap_field_number: u32 = 6;
+    pub const StackSplitInfo_field_number: u32 = 14;
 };
 pub const PhantomPutOnNotify = struct {
-    pub const msg_id: u16 = 29430;
-    pub const EquipInfoList_field_number: u32 = 6;
+    pub const msg_id: u16 = 27692;
+    pub const EquipInfoList_field_number: u32 = 5;
 };
 pub const PhantomPutOnRequest = struct {
-    pub const msg_id: u16 = 25608;
-    pub const IncId_field_number: u32 = 14;
-    pub const RoleId_field_number: u32 = 13;
-    pub const Pos_field_number: u32 = 7;
+    pub const msg_id: u16 = 17720;
+    pub const IncId_field_number: u32 = 12;
+    pub const RoleId_field_number: u32 = 1;
+    pub const Pos_field_number: u32 = 6;
 };
 pub const PhantomPutOnResponse = struct {
-    pub const msg_id: u16 = 21144;
-    pub const ErrorCode_field_number: u32 = 7;
-    pub const EquipInfoList_field_number: u32 = 15;
-    pub const StackSplitInfos_field_number: u32 = 11;
-    pub const StackMergeInfos_field_number: u32 = 2;
+    pub const msg_id: u16 = 26875;
+    pub const ErrorCode_field_number: u32 = 8;
+    pub const EquipInfoList_field_number: u32 = 7;
+    pub const StackSplitInfos_field_number: u32 = 15;
+    pub const StackMergeInfos_field_number: u32 = 13;
 };
 pub const PhantomAutoPutRequest = struct {
-    pub const msg_id: u16 = 25130;
+    pub const msg_id: u16 = 20634;
     pub const RoleId_field_number: u32 = 10;
     pub const PhantomItemIncrId_field_number: u32 = 8;
 };
 pub const PhantomAutoPutResponse = struct {
-    pub const msg_id: u16 = 21508;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const EquipInfoList_field_number: u32 = 5;
-    pub const StackSplitInfos_field_number: u32 = 11;
-    pub const StackMergeInfos_field_number: u32 = 3;
+    pub const msg_id: u16 = 29056;
+    pub const ErrorCode_field_number: u32 = 8;
+    pub const EquipInfoList_field_number: u32 = 11;
+    pub const StackSplitInfos_field_number: u32 = 10;
+    pub const StackMergeInfos_field_number: u32 = 4;
 };
 pub const PhantomItemUpdateNotify = struct {
-    pub const msg_id: u16 = 16679;
-    pub const UpdateInfo_field_number: u32 = 11;
+    pub const msg_id: u16 = 18567;
+    pub const UpdateInfo_field_number: u32 = 6;
 };
 pub const RolePhantomPropUpdateNotify = struct {
-    pub const msg_id: u16 = 23146;
-    pub const PropInfo_field_number: u32 = 15;
+    pub const msg_id: u16 = 18580;
+    pub const PropInfo_field_number: u32 = 4;
 };
 pub const PhantomIdentifyRequest = struct {
-    pub const msg_id: u16 = 26204;
-    pub const IncrId_field_number: u32 = 3;
-    pub const Count_field_number: u32 = 10;
+    pub const msg_id: u16 = 23345;
+    pub const IncrId_field_number: u32 = 6;
+    pub const Count_field_number: u32 = 15;
 };
 pub const PhantomIdentifyResponse = struct {
-    pub const msg_id: u16 = 19102;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const UpdateInfo_field_number: u32 = 11;
+    pub const msg_id: u16 = 20256;
+    pub const ErrorCode_field_number: u32 = 15;
+    pub const UpdateInfo_field_number: u32 = 14;
 };
 pub const PhantomSkinUnlockNotify = struct {
-    pub const msg_id: u16 = 20095;
-    pub const PhantomSkinList_field_number: u32 = 4;
+    pub const msg_id: u16 = 26148;
+    pub const PhantomSkinList_field_number: u32 = 13;
 };
 pub const PhantomSkinChangeRequest = struct {
-    pub const msg_id: u16 = 22400;
-    pub const IncrId_field_number: u32 = 14;
-    pub const SkinId_field_number: u32 = 1;
+    pub const msg_id: u16 = 19644;
+    pub const IncrId_field_number: u32 = 7;
+    pub const SkinId_field_number: u32 = 11;
     pub const ChangeDefault_field_number: u32 = 6;
 };
 pub const PhantomSkinChangeResponse = struct {
-    pub const msg_id: u16 = 26665;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 16421;
+    pub const ErrorCode_field_number: u32 = 5;
 };
 pub const PhantomRefiningRequest = struct {
-    pub const msg_id: u16 = 27747;
-    pub const StackEntries_field_number: u32 = 2;
+    pub const msg_id: u16 = 18241;
+    pub const StackEntries_field_number: u32 = 14;
 };
 pub const PhantomRefiningResponse = struct {
-    pub const msg_id: u16 = 27651;
-    pub const ErrorCode_field_number: u32 = 4;
-    pub const Items_field_number: u32 = 6;
-    pub const ExtraItems_field_number: u32 = 7;
-    pub const CostPhantoms_field_number: u32 = 9;
+    pub const msg_id: u16 = 23831;
+    pub const ErrorCode_field_number: u32 = 11;
+    pub const Items_field_number: u32 = 2;
+    pub const ExtraItems_field_number: u32 = 4;
+    pub const CostPhantoms_field_number: u32 = 5;
 };
 pub const CalabashBatchRefiningRequest = struct {
-    pub const msg_id: u16 = 27203;
-    pub const StackEntries_field_number: u32 = 6;
+    pub const msg_id: u16 = 27681;
+    pub const StackEntries_field_number: u32 = 10;
 };
 pub const CalabashBatchRefiningResponse = struct {
-    pub const msg_id: u16 = 18643;
+    pub const msg_id: u16 = 25267;
     pub const ErrorCode_field_number: u32 = 5;
-    pub const Items_field_number: u32 = 10;
-    pub const ExtraItems_field_number: u32 = 9;
-    pub const CostPhantoms_field_number: u32 = 2;
+    pub const Items_field_number: u32 = 4;
+    pub const ExtraItems_field_number: u32 = 10;
+    pub const CostPhantoms_field_number: u32 = 11;
 };
 pub const PhantomBatchDirectRefiningRequest = struct {
-    pub const msg_id: u16 = 29456;
-    pub const TargetFetterGroupId_field_number: u32 = 1;
-    pub const StackEntries_field_number: u32 = 2;
+    pub const msg_id: u16 = 21585;
+    pub const TargetFetterGroupId_field_number: u32 = 2;
+    pub const StackEntries_field_number: u32 = 4;
 };
 pub const PhantomBatchDirectRefiningResponse = struct {
-    pub const msg_id: u16 = 28755;
-    pub const ErrorCode_field_number: u32 = 8;
+    pub const msg_id: u16 = 25536;
+    pub const ErrorCode_field_number: u32 = 12;
     pub const Items_field_number: u32 = 11;
-    pub const CostPhantoms_field_number: u32 = 3;
-    pub const DirectRefineWeekTimes_field_number: u32 = 2;
+    pub const CostPhantoms_field_number: u32 = 4;
+    pub const DirectRefineWeekTimes_field_number: u32 = 1;
 };
 pub const PhantomPolishRequest = struct {
-    pub const msg_id: u16 = 25622;
-    pub const IncrId_field_number: u32 = 14;
+    pub const msg_id: u16 = 29975;
+    pub const IncrId_field_number: u32 = 2;
     pub const PhantomMainPropItemId_field_number: u32 = 10;
 };
 pub const PhantomPolishResponse = struct {
-    pub const msg_id: u16 = 25461;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const UpdateInfo_field_number: u32 = 8;
-    pub const StackSplitInfo_field_number: u32 = 2;
-    pub const StackMergeInfos_field_number: u32 = 5;
+    pub const msg_id: u16 = 19231;
+    pub const ErrorCode_field_number: u32 = 5;
+    pub const UpdateInfo_field_number: u32 = 2;
+    pub const StackSplitInfo_field_number: u32 = 3;
+    pub const StackMergeInfos_field_number: u32 = 15;
 };
 pub const PhantomManageConfigUpdateRequest = struct {
-    pub const msg_id: u16 = 27251;
-    pub const Setting_field_number: u32 = 8;
-    pub const SettingType_field_number: u32 = 1;
+    pub const msg_id: u16 = 20880;
+    pub const Setting_field_number: u32 = 10;
+    pub const SettingType_field_number: u32 = 12;
 };
 pub const PhantomManageConfigUpdateResponse = struct {
-    pub const msg_id: u16 = 25467;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const Setting_field_number: u32 = 12;
+    pub const msg_id: u16 = 15484;
+    pub const ErrorCode_field_number: u32 = 2;
+    pub const Setting_field_number: u32 = 14;
 };
 pub const PhantomSettingInfo = struct {
     pub const Setting_field_number: u32 = 1;
     pub const SettingType_field_number: u32 = 2;
 };
 pub const PhantomSettingBatchUpdateRequest = struct {
-    pub const msg_id: u16 = 21039;
-    pub const Settings_field_number: u32 = 1;
+    pub const msg_id: u16 = 15903;
+    pub const Settings_field_number: u32 = 6;
 };
 pub const PhantomSettingBatchUpdateResponse = struct {
-    pub const msg_id: u16 = 28959;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const Settings_field_number: u32 = 9;
+    pub const msg_id: u16 = 16205;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const Settings_field_number: u32 = 13;
 };
 pub const PhantomManageConfigRequest = struct {
-    pub const msg_id: u16 = 24025;
+    pub const msg_id: u16 = 20830;
 };
 pub const PhantomManageConfigResponse = struct {
-    pub const msg_id: u16 = 29760;
-    pub const AutoLock_field_number: u32 = 13;
-    pub const AutoDisuse_field_number: u32 = 1;
+    pub const msg_id: u16 = 20231;
+    pub const AutoLock_field_number: u32 = 8;
+    pub const AutoDisuse_field_number: u32 = 9;
 };
 pub const PhantomManageConfig = struct {
     pub const Index_field_number: u32 = 1;
@@ -9788,131 +10072,131 @@ pub const PhantomRuleMap = struct {
     pub const ValueList_field_number: u32 = 2;
 };
 pub const PhantomFuncValueBatchRequest = struct {
-    pub const msg_id: u16 = 15779;
-    pub const FuncValue_field_number: u32 = 1;
-    pub const IncrId_field_number: u32 = 10;
+    pub const msg_id: u16 = 22129;
+    pub const FuncValue_field_number: u32 = 9;
+    pub const IncrId_field_number: u32 = 4;
 };
 pub const PhantomFuncValueBatchResponse = struct {
-    pub const msg_id: u16 = 25271;
+    pub const msg_id: u16 = 24903;
     pub const ErrorCode_field_number: u32 = 11;
 };
 pub const PhantomBatchPolishRequest = struct {
-    pub const msg_id: u16 = 17121;
+    pub const msg_id: u16 = 20797;
     pub const PhantomMainPropItemId_field_number: u32 = 6;
-    pub const StackEntries_field_number: u32 = 14;
+    pub const StackEntries_field_number: u32 = 4;
 };
 pub const PhantomBatchPolishResponse = struct {
-    pub const msg_id: u16 = 21024;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const UpdateInfos_field_number: u32 = 15;
-    pub const StackSplitInfos_field_number: u32 = 3;
-    pub const StackMergeInfos_field_number: u32 = 14;
+    pub const msg_id: u16 = 28353;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const UpdateInfos_field_number: u32 = 11;
+    pub const StackSplitInfos_field_number: u32 = 7;
+    pub const StackMergeInfos_field_number: u32 = 9;
 };
 pub const PhantomVicePolishRequest = struct {
-    pub const msg_id: u16 = 21223;
-    pub const IncrId_field_number: u32 = 7;
-    pub const LockPropIndex_field_number: u32 = 8;
+    pub const msg_id: u16 = 21516;
+    pub const IncrId_field_number: u32 = 12;
+    pub const LockPropIndex_field_number: u32 = 1;
 };
 pub const PhantomVicePolishResponse = struct {
-    pub const msg_id: u16 = 25546;
-    pub const ErrorCode_field_number: u32 = 9;
-    pub const PhantomSubProp_field_number: u32 = 6;
+    pub const msg_id: u16 = 23904;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const PhantomSubProp_field_number: u32 = 11;
 };
 pub const PhantomVicePolishAckRequest = struct {
-    pub const msg_id: u16 = 26021;
-    pub const IncrId_field_number: u32 = 4;
-    pub const Ack_field_number: u32 = 15;
+    pub const msg_id: u16 = 19970;
+    pub const IncrId_field_number: u32 = 8;
+    pub const Ack_field_number: u32 = 3;
 };
 pub const PhantomVicePolishAckResponse = struct {
-    pub const msg_id: u16 = 22940;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const UpdateInfo_field_number: u32 = 12;
+    pub const msg_id: u16 = 22960;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const UpdateInfo_field_number: u32 = 10;
 };
 pub const RefreshVisionEquipGroupData = struct {
     pub const IncId_field_number: u32 = 1;
     pub const Name_field_number: u32 = 2;
 };
 pub const VisionEquipGroupInfoRequest = struct {
-    pub const msg_id: u16 = 25068;
-    pub const RoleId_field_number: u32 = 11;
-};
-pub const VisionEquipGroupInfoResponse = struct {
-    pub const msg_id: u16 = 17071;
-    pub const ErrorCode_field_number: u32 = 4;
-    pub const VisionEquipList_field_number: u32 = 7;
-    pub const IsOldData_field_number: u32 = 6;
-};
-pub const AddVisionEquipGroupRequest = struct {
-    pub const msg_id: u16 = 18869;
-    pub const RoleId_field_number: u32 = 15;
-    pub const Name_field_number: u32 = 7;
-};
-pub const AddVisionEquipGroupResponse = struct {
-    pub const msg_id: u16 = 17340;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const VisionEquipList_field_number: u32 = 3;
-    pub const IsOldData_field_number: u32 = 6;
-};
-pub const DeleteVisionEquipGroupRequest = struct {
-    pub const msg_id: u16 = 28863;
-    pub const Index_field_number: u32 = 7;
-    pub const RoleId_field_number: u32 = 6;
-};
-pub const DeleteVisionEquipGroupResponse = struct {
-    pub const msg_id: u16 = 16721;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const VisionEquipList_field_number: u32 = 3;
-};
-pub const PutVisionGroupToTopRequest = struct {
-    pub const msg_id: u16 = 19922;
-    pub const Index_field_number: u32 = 4;
-    pub const RoleId_field_number: u32 = 1;
-};
-pub const PutVisionGroupToTopResponse = struct {
-    pub const msg_id: u16 = 24824;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const VisionEquipList_field_number: u32 = 15;
-};
-pub const ChangeVisionGroupNameRequest = struct {
-    pub const msg_id: u16 = 18907;
-    pub const Index_field_number: u32 = 9;
-    pub const Name_field_number: u32 = 13;
-    pub const RoleId_field_number: u32 = 6;
-};
-pub const ChangeVisionGroupNameResponse = struct {
-    pub const msg_id: u16 = 16060;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const VisionEquipList_field_number: u32 = 6;
-};
-pub const ApplyVisionGroupRequest = struct {
-    pub const msg_id: u16 = 23641;
-    pub const Index_field_number: u32 = 12;
+    pub const msg_id: u16 = 17188;
     pub const RoleId_field_number: u32 = 7;
 };
+pub const VisionEquipGroupInfoResponse = struct {
+    pub const msg_id: u16 = 22258;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const VisionEquipList_field_number: u32 = 6;
+    pub const IsOldData_field_number: u32 = 3;
+};
+pub const AddVisionEquipGroupRequest = struct {
+    pub const msg_id: u16 = 29614;
+    pub const RoleId_field_number: u32 = 4;
+    pub const Name_field_number: u32 = 12;
+};
+pub const AddVisionEquipGroupResponse = struct {
+    pub const msg_id: u16 = 25327;
+    pub const ErrorCode_field_number: u32 = 12;
+    pub const VisionEquipList_field_number: u32 = 3;
+    pub const IsOldData_field_number: u32 = 14;
+};
+pub const DeleteVisionEquipGroupRequest = struct {
+    pub const msg_id: u16 = 23423;
+    pub const Index_field_number: u32 = 4;
+    pub const RoleId_field_number: u32 = 2;
+};
+pub const DeleteVisionEquipGroupResponse = struct {
+    pub const msg_id: u16 = 15716;
+    pub const ErrorCode_field_number: u32 = 15;
+    pub const VisionEquipList_field_number: u32 = 9;
+};
+pub const PutVisionGroupToTopRequest = struct {
+    pub const msg_id: u16 = 17197;
+    pub const Index_field_number: u32 = 10;
+    pub const RoleId_field_number: u32 = 7;
+};
+pub const PutVisionGroupToTopResponse = struct {
+    pub const msg_id: u16 = 15428;
+    pub const ErrorCode_field_number: u32 = 11;
+    pub const VisionEquipList_field_number: u32 = 9;
+};
+pub const ChangeVisionGroupNameRequest = struct {
+    pub const msg_id: u16 = 25395;
+    pub const Index_field_number: u32 = 4;
+    pub const Name_field_number: u32 = 7;
+    pub const RoleId_field_number: u32 = 2;
+};
+pub const ChangeVisionGroupNameResponse = struct {
+    pub const msg_id: u16 = 15912;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const VisionEquipList_field_number: u32 = 15;
+};
+pub const ApplyVisionGroupRequest = struct {
+    pub const msg_id: u16 = 19499;
+    pub const Index_field_number: u32 = 9;
+    pub const RoleId_field_number: u32 = 15;
+};
 pub const ApplyVisionGroupResponse = struct {
-    pub const msg_id: u16 = 19113;
-    pub const ErrorCode_field_number: u32 = 14;
-    pub const EquipInfoList_field_number: u32 = 12;
-    pub const StackSplitInfos_field_number: u32 = 13;
-    pub const StackMergeInfos_field_number: u32 = 11;
+    pub const msg_id: u16 = 29599;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const EquipInfoList_field_number: u32 = 4;
+    pub const StackSplitInfos_field_number: u32 = 11;
+    pub const StackMergeInfos_field_number: u32 = 3;
 };
 pub const GetMusicInfoRequest = struct {
-    pub const msg_id: u16 = 16180;
+    pub const msg_id: u16 = 23419;
 };
 pub const GetMusicInfoResponse = struct {
-    pub const msg_id: u16 = 16334;
-    pub const CurMusicId_field_number: u32 = 13;
-    pub const ErrorCode_field_number: u32 = 1;
-    pub const AlbumTimeInfos_field_number: u32 = 7;
+    pub const msg_id: u16 = 25670;
+    pub const CurMusicId_field_number: u32 = 11;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const AlbumTimeInfos_field_number: u32 = 14;
     pub const CollectMusicIds_field_number: u32 = 2;
 };
 pub const FavoriteMusicMotorCycleUpdateRequest = struct {
-    pub const msg_id: u16 = 18730;
-    pub const FavoriteMusicList_field_number: u32 = 6;
+    pub const msg_id: u16 = 15951;
+    pub const FavoriteMusicList_field_number: u32 = 13;
 };
 pub const FavoriteMusicMotorCycleUpdateResponse = struct {
-    pub const msg_id: u16 = 18049;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 21109;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const PhonographAlbumTimeInfo = struct {
     pub const AlbumId_field_number: u32 = 1;
@@ -9931,11 +10215,11 @@ pub const FragmentMemoryItem = struct {
     pub const IsUnlock_field_number: u32 = 3;
 };
 pub const PhotoMemoryRequest = struct {
-    pub const msg_id: u16 = 25225;
+    pub const msg_id: u16 = 18699;
 };
 pub const PhotoMemoryResponse = struct {
-    pub const msg_id: u16 = 22761;
-    pub const Item_field_number: u32 = 15;
+    pub const msg_id: u16 = 24306;
+    pub const Item_field_number: u32 = 13;
 };
 pub const VisionFetterRecommendInfo = struct {
     pub const Usage_field_number: u32 = 2;
@@ -9962,22 +10246,22 @@ pub const CostVisionAttrRecommendInfo = struct {
     pub const GetSubAttrRecommendInfo_field_number: u32 = 3;
 };
 pub const RoleVisionRecommendDataRequest = struct {
-    pub const msg_id: u16 = 29643;
-    pub const RoleId_field_number: u32 = 10;
+    pub const msg_id: u16 = 27718;
+    pub const RoleId_field_number: u32 = 5;
 };
 pub const RoleVisionRecommendDataResponse = struct {
-    pub const msg_id: u16 = 25672;
-    pub const ErrorCode_field_number: u32 = 8;
-    pub const VisionFetterRecommendInfo_field_number: u32 = 10;
+    pub const msg_id: u16 = 21680;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const VisionFetterRecommendInfo_field_number: u32 = 8;
 };
 pub const RoleVisionRecommendAttrRequest = struct {
-    pub const msg_id: u16 = 18178;
-    pub const RoleId_field_number: u32 = 9;
+    pub const msg_id: u16 = 23725;
+    pub const RoleId_field_number: u32 = 2;
 };
 pub const RoleVisionRecommendAttrResponse = struct {
-    pub const msg_id: u16 = 29590;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const VisionAttrRecommendInfos_field_number: u32 = 5;
+    pub const msg_id: u16 = 29292;
+    pub const ErrorCode_field_number: u32 = 10;
+    pub const VisionAttrRecommendInfos_field_number: u32 = 3;
 };
 pub const MainPhantomRecommendInfo = struct {
     pub const Usage_field_number: u32 = 1;
@@ -9985,13 +10269,13 @@ pub const MainPhantomRecommendInfo = struct {
     pub const FetterGroupId_field_number: u32 = 3;
 };
 pub const RoleVisionMainPhantomRequest = struct {
-    pub const msg_id: u16 = 15154;
-    pub const RoleId_field_number: u32 = 9;
+    pub const msg_id: u16 = 19478;
+    pub const RoleId_field_number: u32 = 11;
 };
 pub const RoleVisionMainPhantomResponse = struct {
-    pub const msg_id: u16 = 26732;
-    pub const ErrorCode_field_number: u32 = 10;
-    pub const RecommendInfo_field_number: u32 = 12;
+    pub const msg_id: u16 = 24100;
+    pub const ErrorCode_field_number: u32 = 2;
+    pub const RecommendInfo_field_number: u32 = 7;
 };
 pub const PassiveSkillInfo = struct {
     pub const SkillId_field_number: u32 = 1;
@@ -10002,8 +10286,8 @@ pub const RolePassiveSkillInfo = struct {
     pub const PassiveSkillInfoList_field_number: u32 = 2;
 };
 pub const PassiveSkillNotify = struct {
-    pub const msg_id: u16 = 17786;
-    pub const RolePassiveSkillInfoList_field_number: u32 = 1;
+    pub const msg_id: u16 = 25136;
+    pub const RolePassiveSkillInfoList_field_number: u32 = 8;
 };
 pub const PlayerTitleData = struct {
     pub const PlayerTitleId_field_number: u32 = 1;
@@ -10013,18 +10297,18 @@ pub const PlayerTitleData = struct {
     pub const ActivityServerRewardItemData_field_number: u32 = 5;
 };
 pub const DressPlayerTitleUpdateNotify = struct {
-    pub const msg_id: u16 = 19561;
+    pub const msg_id: u16 = 17507;
     pub const PlayerTitleId_field_number: u32 = 5;
-    pub const PlayerTitleExtraParam_field_number: u32 = 11;
+    pub const PlayerTitleExtraParam_field_number: u32 = 13;
 };
 pub const PlayerTitleDataRequest = struct {
-    pub const msg_id: u16 = 25420;
+    pub const msg_id: u16 = 25052;
 };
 pub const PlayerTitleDataResponse = struct {
-    pub const msg_id: u16 = 23404;
-    pub const PlayerTitleData_field_number: u32 = 1;
-    pub const ErrorCode_field_number: u32 = 12;
-    pub const PlayerTitleLimitInfos_field_number: u32 = 3;
+    pub const msg_id: u16 = 23458;
+    pub const PlayerTitleData_field_number: u32 = 12;
+    pub const ErrorCode_field_number: u32 = 7;
+    pub const PlayerTitleLimitInfos_field_number: u32 = 15;
 };
 pub const PlayerTitleLimitInfo = struct {
     pub const PlayerTitleId_field_number: u32 = 1;
@@ -10032,141 +10316,141 @@ pub const PlayerTitleLimitInfo = struct {
     pub const EndTime_field_number: u32 = 3;
 };
 pub const ChangePlayerTitleRequest = struct {
-    pub const msg_id: u16 = 28211;
-    pub const PlayerTitleId_field_number: u32 = 3;
+    pub const msg_id: u16 = 24573;
+    pub const PlayerTitleId_field_number: u32 = 2;
 };
 pub const ChangePlayerTitleResponse = struct {
-    pub const msg_id: u16 = 23826;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 27392;
+    pub const ErrorCode_field_number: u32 = 12;
 };
 pub const PlayerVarNotify = struct {
-    pub const msg_id: u16 = 27186;
-    pub const VarInfos_field_number: u32 = 2;
+    pub const msg_id: u16 = 18118;
+    pub const VarInfos_field_number: u32 = 8;
 };
 pub const PlayerMotionRequest = struct {
-    pub const msg_id: u16 = 17665;
-    pub const Motion_field_number: u32 = 5;
+    pub const msg_id: u16 = 19131;
+    pub const Motion_field_number: u32 = 7;
 };
 pub const PlayerMotionResponse = struct {
-    pub const msg_id: u16 = 29174;
-    pub const ErrorId_field_number: u32 = 8;
+    pub const msg_id: u16 = 25091;
+    pub const ErrorId_field_number: u32 = 5;
 };
 pub const JSPatchNotify = struct {
-    pub const msg_id: u16 = 19879;
-    pub const Content_field_number: u32 = 5;
+    pub const msg_id: u16 = 22407;
+    pub const Content_field_number: u32 = 4;
 };
 pub const QuestInfo = struct {
     pub const QuestId_field_number: u32 = 1;
     pub const Status_field_number: u32 = 2;
 };
 pub const QuestListNotify = struct {
-    pub const msg_id: u16 = 18320;
-    pub const Quests_field_number: u32 = 14;
+    pub const msg_id: u16 = 26332;
+    pub const Quests_field_number: u32 = 5;
 };
 pub const TraceQuestNotify = struct {
-    pub const msg_id: u16 = 25995;
-    pub const QuestId_field_number: u32 = 13;
+    pub const msg_id: u16 = 28362;
+    pub const QuestId_field_number: u32 = 14;
 };
 pub const TraceQuestRequest = struct {
-    pub const msg_id: u16 = 26774;
-    pub const TraceType_field_number: u32 = 13;
-    pub const QuestId_field_number: u32 = 10;
-    pub const Operate_field_number: u32 = 5;
+    pub const msg_id: u16 = 28781;
+    pub const TraceType_field_number: u32 = 6;
+    pub const QuestId_field_number: u32 = 9;
+    pub const Operate_field_number: u32 = 2;
 };
 pub const TraceQuestResponse = struct {
-    pub const msg_id: u16 = 15680;
-    pub const ErrorId_field_number: u32 = 14;
+    pub const msg_id: u16 = 19202;
+    pub const ErrorId_field_number: u32 = 9;
 };
 pub const QuestReadyListNotify = struct {
-    pub const msg_id: u16 = 29359;
-    pub const QuestId_field_number: u32 = 15;
+    pub const msg_id: u16 = 28423;
+    pub const QuestId_field_number: u32 = 5;
 };
 pub const QuestShowListNotify = struct {
-    pub const msg_id: u16 = 24184;
-    pub const QuestId_field_number: u32 = 4;
+    pub const msg_id: u16 = 24932;
+    pub const QuestId_field_number: u32 = 6;
 };
 pub const QuestFinishListNotify = struct {
-    pub const msg_id: u16 = 17785;
-    pub const QuestId_field_number: u32 = 2;
+    pub const msg_id: u16 = 23933;
+    pub const QuestId_field_number: u32 = 1;
 };
 pub const QuestRedDotRequest = struct {
-    pub const msg_id: u16 = 28280;
-    pub const QuestId_field_number: u32 = 14;
-    pub const Operate_field_number: u32 = 11;
+    pub const msg_id: u16 = 21613;
+    pub const QuestId_field_number: u32 = 3;
+    pub const Operate_field_number: u32 = 15;
 };
 pub const QuestRedDotResponse = struct {
-    pub const msg_id: u16 = 29563;
+    pub const msg_id: u16 = 20515;
     pub const ErrorId_field_number: u32 = 6;
 };
 pub const QuestRedDotNotify = struct {
-    pub const msg_id: u16 = 19285;
-    pub const QuestId_field_number: u32 = 12;
+    pub const msg_id: u16 = 17670;
+    pub const QuestId_field_number: u32 = 9;
 };
 pub const ConfirmQuestResourceRequest = struct {
-    pub const msg_id: u16 = 23000;
-    pub const QuestIds_field_number: u32 = 15;
+    pub const msg_id: u16 = 16007;
+    pub const QuestIds_field_number: u32 = 12;
 };
 pub const ConfirmQuestResourceResponse = struct {
-    pub const msg_id: u16 = 24175;
-    pub const ErrorId_field_number: u32 = 9;
+    pub const msg_id: u16 = 25509;
+    pub const ErrorId_field_number: u32 = 13;
 };
 pub const SetQuestFocusModeRequest = struct {
-    pub const msg_id: u16 = 16174;
-    pub const QuestId_field_number: u32 = 13;
+    pub const msg_id: u16 = 27843;
+    pub const QuestId_field_number: u32 = 1;
 };
 pub const SetQuestFocusModeResponse = struct {
-    pub const msg_id: u16 = 22593;
-    pub const ErrorCode_field_number: u32 = 10;
+    pub const msg_id: u16 = 20100;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const CancelQuestFocusModeRequest = struct {
-    pub const msg_id: u16 = 15853;
+    pub const msg_id: u16 = 16327;
     pub const QuestId_field_number: u32 = 13;
 };
 pub const CancelQuestFocusModeResponse = struct {
-    pub const msg_id: u16 = 28253;
-    pub const ErrorCode_field_number: u32 = 15;
-};
-pub const AcceptFocusWaitQuestRequest = struct {
-    pub const msg_id: u16 = 25258;
-    pub const QuestId_field_number: u32 = 13;
-};
-pub const AcceptFocusWaitQuestResponse = struct {
-    pub const msg_id: u16 = 23033;
+    pub const msg_id: u16 = 28959;
     pub const ErrorCode_field_number: u32 = 6;
 };
+pub const AcceptFocusWaitQuestRequest = struct {
+    pub const msg_id: u16 = 23365;
+    pub const QuestId_field_number: u32 = 2;
+};
+pub const AcceptFocusWaitQuestResponse = struct {
+    pub const msg_id: u16 = 26709;
+    pub const ErrorCode_field_number: u32 = 9;
+};
 pub const FocusQuestSetNotify = struct {
-    pub const msg_id: u16 = 28873;
+    pub const msg_id: u16 = 25402;
     pub const FocusQuestId_field_number: u32 = 7;
-    pub const Reason_field_number: u32 = 6;
+    pub const Reason_field_number: u32 = 12;
 };
 pub const FocusQuestChangeNotify = struct {
-    pub const msg_id: u16 = 16030;
-    pub const FocusQuestId_field_number: u32 = 9;
+    pub const msg_id: u16 = 26999;
+    pub const FocusQuestId_field_number: u32 = 10;
 };
 pub const SetFocusModeDeterConditionRequest = struct {
-    pub const msg_id: u16 = 23749;
-    pub const DisableId_field_number: u32 = 4;
+    pub const msg_id: u16 = 24904;
+    pub const DisableId_field_number: u32 = 6;
 };
 pub const SetFocusModeDeterConditionResponse = struct {
-    pub const msg_id: u16 = 15892;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 20475;
+    pub const ErrorCode_field_number: u32 = 7;
 };
 pub const ClientPullResourcePackageRequest = struct {
-    pub const msg_id: u16 = 28300;
-    pub const Holder_field_number: u32 = 11;
+    pub const msg_id: u16 = 24217;
+    pub const Holder_field_number: u32 = 2;
 };
 pub const ClientPullResourcePackageResponse = struct {
-    pub const msg_id: u16 = 28454;
-    pub const ErrorId_field_number: u32 = 13;
-    pub const FinishMp4QuestIds_field_number: u32 = 7;
-    pub const NeedConfirmQuestIds_field_number: u32 = 9;
+    pub const msg_id: u16 = 26898;
+    pub const ErrorId_field_number: u32 = 2;
+    pub const FinishMp4QuestIds_field_number: u32 = 6;
+    pub const NeedConfirmQuestIds_field_number: u32 = 15;
 };
 pub const QuestReviewDataRequest = struct {
-    pub const msg_id: u16 = 23616;
+    pub const msg_id: u16 = 17910;
 };
 pub const QuestReviewDataResponse = struct {
-    pub const msg_id: u16 = 25121;
-    pub const ErrorCode_field_number: u32 = 3;
+    pub const msg_id: u16 = 20134;
+    pub const ErrorCode_field_number: u32 = 13;
 };
 pub const QuestBranchInfo = struct {
     pub const QuestBranchInfos_field_number: u32 = 1;
@@ -10179,12 +10463,12 @@ pub const OneQuestBranchPageInfo = struct {
     pub const CompleteBranches_field_number: u32 = 3;
 };
 pub const QuestBranchRequest = struct {
-    pub const msg_id: u16 = 19642;
+    pub const msg_id: u16 = 25258;
 };
 pub const QuestBranchResponse = struct {
-    pub const msg_id: u16 = 20238;
+    pub const msg_id: u16 = 26825;
     pub const errorCode_field_number: u32 = 6;
-    pub const QuestBranchInfo_field_number: u32 = 9;
+    pub const QuestBranchInfo_field_number: u32 = 12;
 };
 pub const EntityAccessInfo = struct {
     pub const EntityId_field_number: u32 = 1;
@@ -10192,40 +10476,40 @@ pub const EntityAccessInfo = struct {
     pub const AcessRangeResults_field_number: u32 = 3;
 };
 pub const EntityAccessRangeRequest = struct {
-    pub const msg_id: u16 = 22475;
-    pub const EntityId_field_number: u32 = 9;
-    pub const EntitiesToCheck_field_number: u32 = 10;
-    pub const RangeType_field_number: u32 = 7;
+    pub const msg_id: u16 = 25863;
+    pub const EntityId_field_number: u32 = 2;
+    pub const EntitiesToCheck_field_number: u32 = 9;
+    pub const RangeType_field_number: u32 = 13;
 };
 pub const EntityAccessRangeResponse = struct {
-    pub const msg_id: u16 = 15094;
+    pub const msg_id: u16 = 17840;
     pub const ErrorCode_field_number: u32 = 2;
-    pub const EntityId_field_number: u32 = 8;
-    pub const Info_field_number: u32 = 14;
+    pub const EntityId_field_number: u32 = 9;
+    pub const Info_field_number: u32 = 11;
 };
 pub const PlayerAccessEffectAreaRequest = struct {
-    pub const msg_id: u16 = 20505;
-    pub const EntityId_field_number: u32 = 2;
+    pub const msg_id: u16 = 27774;
+    pub const EntityId_field_number: u32 = 5;
     pub const RangeType_field_number: u32 = 9;
 };
 pub const PlayerAccessEffectAreaResponse = struct {
-    pub const msg_id: u16 = 29671;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const EntityId_field_number: u32 = 7;
-    pub const Info_field_number: u32 = 1;
+    pub const msg_id: u16 = 17209;
+    pub const ErrorCode_field_number: u32 = 14;
+    pub const EntityId_field_number: u32 = 15;
+    pub const Info_field_number: u32 = 10;
 };
 pub const InitRangeRequest = struct {
-    pub const msg_id: u16 = 16207;
-    pub const EntityId_field_number: u32 = 4;
-    pub const EntitiesToRequest_field_number: u32 = 8;
+    pub const msg_id: u16 = 29172;
+    pub const EntityId_field_number: u32 = 7;
+    pub const EntitiesToRequest_field_number: u32 = 6;
     pub const IsPlayerInRange_field_number: u32 = 10;
 };
 pub const InitRangeResponse = struct {
-    pub const msg_id: u16 = 18075;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const EntityId_field_number: u32 = 14;
-    pub const Info_field_number: u32 = 12;
-    pub const PlayerAccessRangeResult_field_number: u32 = 8;
+    pub const msg_id: u16 = 18663;
+    pub const ErrorCode_field_number: u32 = 9;
+    pub const EntityId_field_number: u32 = 6;
+    pub const Info_field_number: u32 = 7;
+    pub const PlayerAccessRangeResult_field_number: u32 = 14;
 };
 pub const ExtraDeadInfo = struct {
     Message: ?union(enum) {
@@ -10233,23 +10517,23 @@ pub const ExtraDeadInfo = struct {
     pub const BtBloodBathedModeInfo_field_number: u32 = 1;
 };
 pub const PlayerDeadNotify = struct {
-    pub const msg_id: u16 = 23671;
-    pub const PlayerId_field_number: u32 = 5;
+    pub const msg_id: u16 = 29078;
+    pub const PlayerId_field_number: u32 = 13;
     pub const DelaySeconds_field_number: u32 = 8;
-    pub const IsAutoRevive_field_number: u32 = 15;
-    pub const ReviveId_field_number: u32 = 10;
-    pub const IsLogin_field_number: u32 = 11;
-    pub const IsShowRevive_field_number: u32 = 2;
-    pub const ExtraDeadInfos_field_number: u32 = 6;
+    pub const IsAutoRevive_field_number: u32 = 7;
+    pub const ReviveId_field_number: u32 = 1;
+    pub const IsLogin_field_number: u32 = 9;
+    pub const IsShowRevive_field_number: u32 = 11;
+    pub const ExtraDeadInfos_field_number: u32 = 5;
 };
 pub const DeathStatusInfo = struct {
     pub const GroupType_field_number: u32 = 1;
     pub const LivingStatus_field_number: u32 = 2;
 };
 pub const AliveStatusNotify = struct {
-    pub const msg_id: u16 = 26412;
-    pub const PlayerId_field_number: u32 = 3;
-    pub const Info_field_number: u32 = 7;
+    pub const msg_id: u16 = 22751;
+    pub const PlayerId_field_number: u32 = 5;
+    pub const Info_field_number: u32 = 13;
 };
 pub const BtBloodBathedModeInfo = struct {
     pub const BtType_field_number: u32 = 1;
@@ -10257,20 +10541,20 @@ pub const BtBloodBathedModeInfo = struct {
     pub const BtObjSetting_field_number: u32 = 3;
 };
 pub const RoguelikeCurrencyNotify = struct {
-    pub const msg_id: u16 = 29861;
-    pub const V2s_field_number: u32 = 12;
+    pub const msg_id: u16 = 19024;
+    pub const V2s_field_number: u32 = 9;
 };
 pub const SceneBlockSplitPlayerNeedBlockPush = struct {
-    pub const msg_id: u16 = 29579;
-    pub const PlayerNeedBlockId_field_number: u32 = 12;
+    pub const msg_id: u16 = 26153;
+    pub const PlayerNeedBlockId_field_number: u32 = 6;
 };
 pub const GetRewardTreasureBoxRequest = struct {
-    pub const msg_id: u16 = 20848;
-    pub const EntityId_field_number: u32 = 15;
+    pub const msg_id: u16 = 23897;
+    pub const EntityId_field_number: u32 = 13;
 };
 pub const GetRewardTreasureBoxResponse = struct {
-    pub const msg_id: u16 = 23102;
-    pub const ErrorCode_field_number: u32 = 15;
+    pub const msg_id: u16 = 20278;
+    pub const ErrorCode_field_number: u32 = 2;
 };
 pub const MobileButtonSetting = struct {
     pub const Id_field_number: u32 = 1;
@@ -10282,23 +10566,23 @@ pub const MobileButtonSetting = struct {
     pub const PanelLevel_field_number: u32 = 7;
 };
 pub const SettingNotify = struct {
-    pub const msg_id: u16 = 17038;
-    pub const MobileButtonSettings_field_number: u32 = 2;
+    pub const msg_id: u16 = 15126;
+    pub const MobileButtonSettings_field_number: u32 = 14;
 };
 pub const LanguageSettingUpdateRequest = struct {
-    pub const msg_id: u16 = 22740;
-    pub const Language_field_number: u32 = 15;
+    pub const msg_id: u16 = 16682;
+    pub const Language_field_number: u32 = 7;
 };
 pub const LanguageSettingUpdateResponse = struct {
-    pub const msg_id: u16 = 23816;
+    pub const msg_id: u16 = 26500;
     pub const ErrorCode_field_number: u32 = 1;
 };
 pub const ServerPlayStationPlayOnlyStateRequest = struct {
-    pub const msg_id: u16 = 29119;
+    pub const msg_id: u16 = 28686;
 };
 pub const ServerPlayStationPlayOnlyStateResponse = struct {
-    pub const msg_id: u16 = 23928;
-    pub const CrossPlayEnabled_field_number: u32 = 5;
+    pub const msg_id: u16 = 19462;
+    pub const CrossPlayEnabled_field_number: u32 = 11;
 };
 pub const CombinationKey = struct {
     pub const KeyNameList_field_number: u32 = 1;
@@ -10339,27 +10623,27 @@ pub const DeviceInputSetting = struct {
     pub const InputCombinationAxis_field_number: u32 = 10;
 };
 pub const InputSettingRequest = struct {
-    pub const msg_id: u16 = 28228;
+    pub const msg_id: u16 = 29973;
 };
 pub const InputSettingResponse = struct {
-    pub const msg_id: u16 = 20083;
-    pub const InputSettingData_field_number: u32 = 13;
+    pub const msg_id: u16 = 24882;
+    pub const InputSettingData_field_number: u32 = 14;
 };
 pub const InputSettingUpdateRequest = struct {
-    pub const msg_id: u16 = 20344;
-    pub const InputSettingData_field_number: u32 = 13;
+    pub const msg_id: u16 = 25729;
+    pub const InputSettingData_field_number: u32 = 3;
 };
 pub const InputSettingUpdateResponse = struct {
-    pub const msg_id: u16 = 20916;
-    pub const ErrorCode_field_number: u32 = 12;
+    pub const msg_id: u16 = 16404;
+    pub const ErrorCode_field_number: u32 = 10;
 };
 pub const XboxSettingRequest = struct {
-    pub const msg_id: u16 = 17199;
+    pub const msg_id: u16 = 28668;
 };
 pub const XboxSettingResponse = struct {
-    pub const msg_id: u16 = 16665;
-    pub const MatchXboxUser_field_number: u32 = 1;
-    pub const XboxBlockUserCreatedContentViewing_field_number: u32 = 10;
+    pub const msg_id: u16 = 23438;
+    pub const MatchXboxUser_field_number: u32 = 15;
+    pub const XboxBlockUserCreatedContentViewing_field_number: u32 = 1;
 };
 pub const SheriffCriminalInfo = struct {
     pub const CriminalId_field_number: u32 = 1;
@@ -10382,13 +10666,13 @@ pub const SheriffZoneInfo = struct {
     pub const ItemCount_field_number: u32 = 4;
 };
 pub const SheriffZoneInfoRequest = struct {
-    pub const msg_id: u16 = 20973;
-    pub const ZoneIds_field_number: u32 = 9;
+    pub const msg_id: u16 = 22828;
+    pub const ZoneIds_field_number: u32 = 8;
 };
 pub const SheriffZoneInfoResponse = struct {
-    pub const msg_id: u16 = 25351;
-    pub const errorCode_field_number: u32 = 12;
-    pub const ZoneInfos_field_number: u32 = 6;
+    pub const msg_id: u16 = 16096;
+    pub const errorCode_field_number: u32 = 8;
+    pub const ZoneInfos_field_number: u32 = 3;
 };
 pub const ShortMessageInfo = struct {
     pub const ConfigId_field_number: u32 = 1;
@@ -10400,21 +10684,21 @@ pub const ShortMessageInfo = struct {
     pub const IsFinish_field_number: u32 = 7;
 };
 pub const AllMsgRequest = struct {
-    pub const msg_id: u16 = 19425;
+    pub const msg_id: u16 = 27824;
 };
 pub const AllMsgResponse = struct {
-    pub const msg_id: u16 = 17966;
-    pub const ShortMessageInfos_field_number: u32 = 13;
-    pub const BubbleIds_field_number: u32 = 9;
-    pub const BubbleId_field_number: u32 = 12;
-    pub const ChatBgIds_field_number: u32 = 1;
-    pub const ChatBgId_field_number: u32 = 2;
-    pub const ErrCode_field_number: u32 = 14;
-    pub const PartnerChange_field_number: u32 = 4;
+    pub const msg_id: u16 = 19154;
+    pub const ShortMessageInfos_field_number: u32 = 10;
+    pub const BubbleIds_field_number: u32 = 11;
+    pub const BubbleId_field_number: u32 = 5;
+    pub const ChatBgIds_field_number: u32 = 9;
+    pub const ChatBgId_field_number: u32 = 4;
+    pub const ErrCode_field_number: u32 = 7;
+    pub const PartnerChange_field_number: u32 = 3;
     pub const ChatThemeId_field_number: u32 = 6;
-    pub const ChatThemeIds_field_number: u32 = 10;
-    pub const ChatCharmId_field_number: u32 = 11;
-    pub const ChatCharmIds_field_number: u32 = 15;
+    pub const ChatThemeIds_field_number: u32 = 2;
+    pub const ChatCharmId_field_number: u32 = 13;
+    pub const ChatCharmIds_field_number: u32 = 1;
 };
 pub const BattleFormation = struct {
     pub const SelectRoles_field_number: u32 = 1;
@@ -10432,17 +10716,17 @@ pub const SlashLevelPlayInfo = struct {
     pub const IsEasyPass_field_number: u32 = 8;
 };
 pub const SlashAndTowerInfoRequest = struct {
-    pub const msg_id: u16 = 21662;
+    pub const msg_id: u16 = 15711;
 };
 pub const SlashAndTowerInfoResponse = struct {
-    pub const msg_id: u16 = 29704;
-    pub const ErrorCode_field_number: u32 = 3;
-    pub const SlashLevelPlayInfo_field_number: u32 = 8;
-    pub const RewardsReceived_field_number: u32 = 14;
-    pub const CurSeasonEndTime_field_number: u32 = 12;
-    pub const UpdateSeason_field_number: u32 = 11;
-    pub const CurIsHaveRecord_field_number: u32 = 1;
-    pub const BuffCache_field_number: u32 = 10;
+    pub const msg_id: u16 = 25770;
+    pub const ErrorCode_field_number: u32 = 13;
+    pub const SlashLevelPlayInfo_field_number: u32 = 3;
+    pub const RewardsReceived_field_number: u32 = 8;
+    pub const CurSeasonEndTime_field_number: u32 = 6;
+    pub const UpdateSeason_field_number: u32 = 12;
+    pub const CurIsHaveRecord_field_number: u32 = 7;
+    pub const BuffCache_field_number: u32 = 11;
 };
 pub const TowerInfo = struct {
     pub const CurrentSeason_field_number: u32 = 1;
@@ -10476,29 +10760,29 @@ pub const TowerRolePb = struct {
     pub const SkillBranchId_field_number: u32 = 3;
 };
 pub const TowerRequest = struct {
-    pub const msg_id: u16 = 26406;
+    pub const msg_id: u16 = 25233;
 };
 pub const TowerResponse = struct {
-    pub const msg_id: u16 = 21047;
-    pub const TowerInfo_field_number: u32 = 2;
+    pub const msg_id: u16 = 22133;
+    pub const TowerInfo_field_number: u32 = 10;
 };
 pub const TowerSeasonUpdateRequest = struct {
-    pub const msg_id: u16 = 24072;
+    pub const msg_id: u16 = 18871;
 };
 pub const TowerSeasonUpdateResponse = struct {
-    pub const msg_id: u16 = 21534;
+    pub const msg_id: u16 = 19541;
     Towers: ?union(enum) {
     } = null,
-    pub const TowerInfo_field_number: u32 = 4;
+    pub const TowerInfo_field_number: u32 = 7;
     pub const MaxUnlockDifficulty_field_number: u32 = 13;
 };
 pub const MoonChasingTrackMoonHandbookRewardNotify = struct {
-    pub const msg_id: u16 = 28408;
+    pub const msg_id: u16 = 22695;
     pub const Ids_field_number: u32 = 15;
 };
 pub const MoonChasingTargetGetCountNotify = struct {
-    pub const msg_id: u16 = 19882;
-    pub const TargetGetCount_field_number: u32 = 5;
+    pub const msg_id: u16 = 25214;
+    pub const TargetGetCount_field_number: u32 = 8;
 };
 pub const TutorialInfo = struct {
     pub const Id_field_number: u32 = 1;
@@ -10506,30 +10790,30 @@ pub const TutorialInfo = struct {
     pub const GetAward_field_number: u32 = 3;
 };
 pub const TutorialInfoRequest = struct {
-    pub const msg_id: u16 = 15006;
+    pub const msg_id: u16 = 23765;
 };
 pub const TutorialInfoResponse = struct {
-    pub const msg_id: u16 = 22904;
-    pub const UnlockList_field_number: u32 = 2;
+    pub const msg_id: u16 = 24102;
+    pub const UnlockList_field_number: u32 = 11;
 };
 pub const TutorialReceiveRequest = struct {
-    pub const msg_id: u16 = 27270;
-    pub const Id_field_number: u32 = 1;
+    pub const msg_id: u16 = 19441;
+    pub const Id_field_number: u32 = 14;
 };
 pub const TutorialReceiveResponse = struct {
-    pub const msg_id: u16 = 18170;
-    pub const ErrorCode_field_number: u32 = 11;
-    pub const ErrorParams_field_number: u32 = 1;
+    pub const msg_id: u16 = 25417;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const ErrorParams_field_number: u32 = 6;
     pub const ItemMap_field_number: u32 = 3;
 };
 pub const TutorialUnlockRequest = struct {
-    pub const msg_id: u16 = 21852;
-    pub const Id_field_number: u32 = 1;
+    pub const msg_id: u16 = 29752;
+    pub const Id_field_number: u32 = 3;
 };
 pub const TutorialUnlockResponse = struct {
-    pub const msg_id: u16 = 26280;
-    pub const ErrorCode_field_number: u32 = 15;
-    pub const ErrorParams_field_number: u32 = 14;
+    pub const msg_id: u16 = 22003;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const ErrorParams_field_number: u32 = 11;
     pub const UnLockInfo_field_number: u32 = 12;
 };
 pub const WeaponConsumeItem = struct {
@@ -10538,47 +10822,47 @@ pub const WeaponConsumeItem = struct {
     pub const ItemId_field_number: u32 = 3;
 };
 pub const WeaponLevelUpRequest = struct {
-    pub const msg_id: u16 = 19242;
-    pub const IncId_field_number: u32 = 8;
-    pub const ConsumeList_field_number: u32 = 14;
+    pub const msg_id: u16 = 18952;
+    pub const IncId_field_number: u32 = 1;
+    pub const ConsumeList_field_number: u32 = 3;
 };
 pub const WeaponLevelUpResponse = struct {
-    pub const msg_id: u16 = 17061;
-    pub const ErrorCode_field_number: u32 = 3;
-    pub const IncId_field_number: u32 = 14;
-    pub const WeaponLevel_field_number: u32 = 9;
-    pub const WeaponExp_field_number: u32 = 1;
-    pub const ItemMap_field_number: u32 = 13;
+    pub const msg_id: u16 = 16863;
+    pub const ErrorCode_field_number: u32 = 1;
+    pub const IncId_field_number: u32 = 5;
+    pub const WeaponLevel_field_number: u32 = 6;
+    pub const WeaponExp_field_number: u32 = 15;
+    pub const ItemMap_field_number: u32 = 12;
 };
 pub const WeaponBreachRequest = struct {
-    pub const msg_id: u16 = 16833;
-    pub const IncId_field_number: u32 = 2;
+    pub const msg_id: u16 = 25896;
+    pub const IncId_field_number: u32 = 14;
 };
 pub const WeaponBreachResponse = struct {
-    pub const msg_id: u16 = 26514;
-    pub const ErrorCode_field_number: u32 = 13;
-    pub const IncId_field_number: u32 = 4;
-    pub const WeaponBreach_field_number: u32 = 12;
-};
-pub const WeaponResonUpRequest = struct {
-    pub const msg_id: u16 = 17476;
-    pub const IncId_field_number: u32 = 1;
-    pub const ConsumeList_field_number: u32 = 2;
-    pub const ConsumeItemList_field_number: u32 = 6;
-};
-pub const WeaponResonUpResponse = struct {
-    pub const msg_id: u16 = 21310;
+    pub const msg_id: u16 = 23056;
     pub const ErrorCode_field_number: u32 = 15;
     pub const IncId_field_number: u32 = 9;
-    pub const ResonLevel_field_number: u32 = 11;
+    pub const WeaponBreach_field_number: u32 = 4;
+};
+pub const WeaponResonUpRequest = struct {
+    pub const msg_id: u16 = 27855;
+    pub const IncId_field_number: u32 = 8;
+    pub const ConsumeList_field_number: u32 = 12;
+    pub const ConsumeItemList_field_number: u32 = 4;
+};
+pub const WeaponResonUpResponse = struct {
+    pub const msg_id: u16 = 17455;
+    pub const ErrorCode_field_number: u32 = 6;
+    pub const IncId_field_number: u32 = 11;
+    pub const ResonLevel_field_number: u32 = 4;
 };
 pub const WeeklyFrameworkInfoRequest = struct {
-    pub const msg_id: u16 = 29511;
+    pub const msg_id: u16 = 25857;
 };
 pub const WeeklyFrameworkInfoResponse = struct {
-    pub const msg_id: u16 = 22499;
-    pub const ErrorCode_field_number: u32 = 6;
-    pub const FrameworkInfo_field_number: u32 = 2;
+    pub const msg_id: u16 = 29281;
+    pub const ErrorCode_field_number: u32 = 4;
+    pub const FrameworkInfo_field_number: u32 = 9;
 };
 pub const WeeklyFrameworkInfo = struct {
     pub const ConfigId_field_number: u32 = 1;
@@ -10603,11 +10887,11 @@ pub const FloroFarmPlayData = struct {
     pub const HasRecord_field_number: u32 = 1;
 };
 pub const LobbyListRequest = struct {
-    pub const msg_id: u16 = 28398;
-    pub const IsFriend_field_number: u32 = 2;
+    pub const msg_id: u16 = 15481;
+    pub const IsFriend_field_number: u32 = 12;
 };
 pub const LobbyListResponse = struct {
-    pub const msg_id: u16 = 18705;
-    pub const ErrorCode_field_number: u32 = 2;
+    pub const msg_id: u16 = 16465;
+    pub const ErrorCode_field_number: u32 = 3;
     pub const ItemList_field_number: u32 = 8;
 };

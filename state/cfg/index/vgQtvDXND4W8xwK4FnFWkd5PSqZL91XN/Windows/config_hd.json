@@ -1,0 +1,38 @@
+{
+  "PackageVersion": "4.0.0",
+  "ChangeList": "9672083",
+  "CompatibleChangeLists": [],
+  "ResVersions": {
+    "launcher": {
+      "Name": "launcher",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "resource": {
+      "Name": "resource",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "en": {
+      "Name": "en",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "ja": {
+      "Name": "ja",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "ko": {
+      "Name": "ko",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    },
+    "zh": {
+      "Name": "zh",
+      "Version": "4.0.0",
+      "IndexSha1": {}
+    }
+  },
+  "UpdateTime": 1795866768
+}
