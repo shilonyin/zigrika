@@ -246,7 +246,7 @@ pub fn onApplySceneClientEntityIncIdRequest(
     }
 
     txn.respond(.{
-        .ErrorCode = 0,
+        .ErrorCode = .Success,
         .InstId = scene.instance_id,
         .ClientEntityInfo = client_entity_info_list,
     });

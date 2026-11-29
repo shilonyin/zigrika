@@ -628,10 +628,17 @@ pub const Registry = struct {
 
         const frame = frames[0];
         defer registry.gpa.free(frame.bytes);
-        _ = session.kcp.send(frame.bytes) catch {
-            registry.markClosing(io, session, .transport_error);
-            return true;
-        };
+        const chunk = 64 * 1024;
+        var off: usize = 0;
+        while (off < frame.bytes.len) {
+            const end = @min(off + chunk, frame.bytes.len);
+            _ = session.kcp.send(frame.bytes[off..end]) catch |err| {
+                std.log.scoped(.kcp_transport).err("kcp.send failed: {t}, frame_len: {d}", .{ err, frame.bytes.len });
+                registry.markClosing(io, session, .transport_error);
+                return true;
+            };
+            off = end;
+        }
         session.kcp.flush() catch {
             registry.markClosing(io, session, .send_failed);
             return true;

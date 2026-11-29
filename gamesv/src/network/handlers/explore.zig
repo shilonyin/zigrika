@@ -117,6 +117,7 @@ pub fn onExploreSkillRouletteSetRequest(
                 scene.explore_tools_info.active_motorcycle_skill = roulette.ExploreSkill;
             },
             .TrapDefense => {},
+            .Mecha => {},
         }
         try buff_timers.ensureAllRegistered(alloc.gpa, scene, assets, now_ms);
         buff_timers.syncAllLeftDurations(scene, now_ms);

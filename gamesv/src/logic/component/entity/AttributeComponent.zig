@@ -26,7 +26,10 @@ pub fn toProto(comp: Component, alloc: mem.Alloc) !pb.AttributeComponentPb {
         .RageModeId = comp.rage_mode_id,
     };
 
-    inline for (@typeInfo(pb.EAttributeType).@"enum".fields[0..ATTR_COUNT]) |field| {
+    const e = @typeInfo(pb.EAttributeType).@"enum";
+    inline for (e.fields) |field| {
+        if (field.value >= ATTR_COUNT) continue;
+
         try comp_pb.AttrData.append(alloc.arena, .{
             .AttributeType = @field(pb.EAttributeType, field.name),
             .CurrentValue = comp.attributes[field.value].base,

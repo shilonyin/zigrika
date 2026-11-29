@@ -1,5 +1,5 @@
 # zizzy
-Server Emulator for Wuthering Waves targeting 3.8 LIVE
+Server Emulator for Wuthering Waves targeting 4.0 BETA (3.8 LIVE in `lts`)
 ![title](assets/img/screenshot.png)
 
 # Features
